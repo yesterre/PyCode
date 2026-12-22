@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import cytoscape from 'cytoscape'
 import { useQuery } from '@tanstack/react-query'
-import { Link, useParams } from 'react-router-dom'
-import { getProject } from '../api/projects'
+import { Link, useLocation } from 'react-router-dom'
+import {Icon} from '../components/Icon'
 import { queryGraph, type GraphSearch } from '../api/graph'
 import type { GraphEdge, GraphNode, GraphResult } from '../api/types'
-import { useSnapshotSelection } from '../features/projects/useSnapshotSelection'
-import { Badge, Button, Card, EmptyState, ErrorState, Field, inputClass, SectionHeading, Spinner } from '../components/ui'
+import {useProjectSpace} from './WorkspacePage'
+import { Badge, Button, Card, EmptyState, ErrorState, Field, inputClass, SectionHeading, PageHeading, Spinner } from '../components/ui'
 
 export function graphElements(graph: GraphResult): cytoscape.ElementDefinition[] {
   return [
@@ -62,25 +62,39 @@ export function GraphCallSites({graph}: {graph: GraphResult}) {
 }
 
 function GraphCanvas({result}: {result: GraphResult}) {
+  const {ask} = useProjectSpace()
   const container = useRef<HTMLDivElement>(null)
   const [selected, setSelected] = useState<GraphNode | null>(null)
   const [selectedEdge, setSelectedEdge] = useState<number | null>(null)
   useEffect(() => {
     setSelected(null); setSelectedEdge(null)
     if (!container.current || result.nodes.length === 0) return
-    const graph = cytoscape({container: container.current, elements: graphElements(result),
-      layout: {name: 'breadthfirst', animate: false, fit: true, padding: 30},
+    const element = container.current
+    const graph = cytoscape({container: element, elements: graphElements(result),
+      layout: {name: 'breadthfirst', animate: false, fit: true, padding: 30, spacingFactor: 1.25},
       style: [
-        {selector: 'node', style: {'background-color': '#38bdf8', label: 'data(label)', color: '#e2e8f0',
-          'text-outline-color': '#10151d', 'text-outline-width': 2, 'font-size': 11, width: 25, height: 25}},
-        {selector: 'node[type = "file"]', style: {'background-color': '#34d399', shape: 'round-rectangle'}},
-        {selector: 'node[type = "class"]', style: {'background-color': '#c084fc'}},
-        {selector: 'node[type = "external"]', style: {'background-color': '#fbbf24'}},
-        {selector: 'edge', style: {width: 1.5, 'line-color': '#64748b', 'target-arrow-color': '#64748b',
+        {selector: 'node', style: {label: 'data(label)', shape: 'round-rectangle',
+          'font-size': 12, 'font-family': 'Consolas, monospace', 'text-valign': 'center',
+          'text-max-width': '145px', 'text-wrap': 'ellipsis', 'border-width': 1.5,
+          'border-color': '#7897f7', width: (node: cytoscape.NodeSingular) => Math.min(164, Math.max(72, String(node.data('label')).length * 7.5 + 24)), height: 38}},
+        {selector: 'node[type = "file"]', style: {'border-color': '#20b090'}},
+        {selector: 'node[type = "class"]', style: {'border-color': '#976bdf'}},
+        {selector: 'node[type = "external"]', style: {'border-color': '#dc983a'}},
+        {selector: 'edge', style: {width: 1.6, 'line-color': '#8495b6', 'target-arrow-color': '#8495b6',
           'target-arrow-shape': 'triangle', 'curve-style': 'bezier'}},
-        {selector: 'edge[type = "unresolved_call"]', style: {'line-style': 'dashed', 'line-color': '#fbbf24'}},
-        {selector: ':selected', style: {'border-width': 3, 'border-color': '#ffffff'}},
+        {selector: 'edge[type = "unresolved_call"]', style: {'line-style': 'dashed', 'line-color': '#df962f'}},
+        {selector: 'edge:selected', style: {'line-color': '#456aff', width: 3}},
+        {selector: 'node:selected', style: {'border-width': 3, 'border-color': '#456aff'}},
       ]})
+    function setTheme() {
+      const css = getComputedStyle(element)
+      graph.nodes().style({'background-color': css.getPropertyValue('--paper').trim(), color: css.getPropertyValue('--ink').trim()})
+    }
+    setTheme()
+    const theme = new MutationObserver(setTheme)
+    theme.observe(document.documentElement, {attributes: true, attributeFilter: ['class']})
+    const size = new ResizeObserver(() => {graph.resize(); graph.fit(undefined, 30)})
+    size.observe(element)
     graph.on('tap', 'node', event => {
       const id: string = event.target.id()
       setSelected(result.nodes.find(node => node.id === id) ?? null)
@@ -89,21 +103,25 @@ function GraphCanvas({result}: {result: GraphResult}) {
     graph.on('tap', 'edge', event => {
       setSelectedEdge(Number(String(event.target.id()).replace('edge-', ''))); setSelected(null)
     })
-    return () => {graph.destroy()}
+    return () => {size.disconnect(); theme.disconnect(); graph.destroy()}
   }, [result])
-  return <div className="grid gap-4 lg:grid-cols-[1fr_240px]"><div ref={container} aria-label="代码图谱" className="h-[520px] rounded-lg border border-slate-700 bg-slate-950" /><aside className="rounded-lg border border-slate-700 bg-slate-950/70 p-4 text-sm"><h3 className="mb-4 font-semibold">已选节点 / 关系</h3>
+  return <div className="graph-grid"><div ref={container} aria-label="代码图谱" className="network" />
+    <aside className="graph-details stack"><h3>节点与关系</h3>
     <Field label="选择关系"><select className={inputClass} value={selectedEdge ?? ''} onChange={event => {setSelected(null); setSelectedEdge(event.target.value === '' ? null : Number(event.target.value))}}><option value="">选择一条关系</option>{result.edges.map((edge, index) => <option key={index} value={index}>{edge.source} → {edge.target} · {edge.type}</option>)}</select></Field>
-    {selectedEdge != null && result.edges[selectedEdge] ? <GraphEdgeDetails edge={result.edges[selectedEdge]} /> : selected ? <div className="space-y-3 break-words"><Badge>{selected.type}</Badge><p className="font-medium">{selected.name}</p><p className="text-slate-400">{selected.path ?? '外部节点 / 无仓库路径'}</p>{selected.start_line != null && <p>定义行 {selected.start_line}–{selected.end_line}</p>}<p className="font-mono text-xs text-slate-500">{selected.id}</p></div> : <p className="text-slate-400">选择节点或关系后可查看详情。</p>}</aside></div>
+    {selectedEdge != null && result.edges[selectedEdge] ? <GraphEdgeDetails edge={result.edges[selectedEdge]} /> : selected ? <div className="space-y-3 break-words"><Badge>{selected.type}</Badge><p className="font-medium">{selected.name}</p><p className="text-slate-400">{selected.path ?? '外部节点 / 无仓库路径'}</p>{selected.start_line != null && <p>定义行 {selected.start_line}–{selected.end_line}</p>}<p className="font-mono text-xs text-slate-500">{selected.id}</p>
+      <Button variant="secondary" disabled={!ask} onClick={() => ask?.('请解释 ' + selected.name + ' 的职责和调用关系。', selected.type === 'file' ? selected.path ?? selected.name : selected.name)}>
+        <Icon name="spark" />分析此符号</Button></div> : <p className="text-slate-400">选择节点或关系后可查看详情。</p>}</aside></div>
 }
 
 export function GraphPage() {
-  const {projectId = ''} = useParams()
-  const project = useQuery({queryKey: ['project', projectId], queryFn: () => getProject(projectId)})
+  const {project, selection} = useProjectSpace()
+  const projectId = project.id
+  const {search: params} = useLocation()
   const [mode, setMode] = useState<'q'|'file_path'>('q')
   const [input, setInput] = useState('')
   const [nodeType, setNodeType] = useState('')
   const [submitted, setSubmitted] = useState<{projectId: string; snapshotId: string; search: GraphSearch} | null>(null)
-  const {snapshotId, snapshot, snapshots, ready, selectSnapshot} = useSnapshotSelection(projectId, project.data?.current_snapshot_id)
+  const {snapshotId, ready} = selection
   const search = submitted?.projectId === projectId && submitted.snapshotId === snapshotId ? submitted.search : null
   const graph = useQuery({queryKey: ['graph', projectId, snapshotId, search],
     queryFn: () => queryGraph(projectId, snapshotId!, search!), enabled: ready && !!search})
@@ -113,28 +131,36 @@ export function GraphPage() {
     if (!value || !ready || !snapshotId) return
     setSubmitted({projectId, snapshotId, search: {[mode]: value, ...(nodeType ? {node_type: nodeType} : {}), limit: 100}})
   }
-  return <main className="space-y-6"><Link to={`/projects/${projectId}`} className="text-sm text-cyan-300">← 返回项目</Link>
-    <SectionHeading title="代码图谱" subtitle="搜索符号或文件，查看有限范围内的局部关系图。" />
-    <GraphKnowledgeSummary graph={graph.data} />
-    {project.isLoading && <Spinner label="正在加载项目…" />}{project.error && <ErrorState error={project.error} />}
-    {snapshots.error && <ErrorState error={snapshots.error} />}{snapshot.error && <ErrorState error={snapshot.error} />}
-    {snapshot.isLoading && <Spinner label="正在加载快照…" />}
-    <Field label="Graph 快照"><select className={inputClass} value={snapshotId ?? ''} onChange={event => {selectSnapshot(event.target.value); setSubmitted(null)}}>
-      {!snapshotId && <option value="">暂无快照</option>}
-      {project.data?.current_snapshot_id && <option value={project.data.current_snapshot_id}>当前快照 {project.data.current_snapshot_id.slice(0, 8)}</option>}
-      {snapshots.data?.snapshots.filter(item => item.project_id === projectId && item.id !== project.data?.current_snapshot_id).map(item => <option key={item.id} value={item.id} disabled={item.status !== 'ready'}>历史快照 {item.id.slice(0, 8)} · {item.commit_sha.slice(0, 12)} · {item.status}</option>)}
-    </select></Field>
-    {snapshotId && !ready && <p role="status">所选快照尚未就绪，暂不能查询图谱。</p>}
-    {project.data && !snapshotId && <EmptyState title="暂无代码图谱" detail="请先构建仓库索引并生成当前快照。" />}
-    {snapshotId && <><Card><form onSubmit={submit} className="grid gap-4 sm:grid-cols-[160px_1fr_170px_auto] sm:items-end">
-      <Field label="搜索方式"><select className={inputClass} value={mode} onChange={e => {setMode(e.target.value as 'q'|'file_path'); setSubmitted(null)}}><option value="q">符号或文件</option><option value="file_path">精确文件路径</option></select></Field>
-      <Field label={mode === 'q' ? '搜索符号或文件' : '文件路径'}><input className={inputClass} value={input} required onChange={e => setInput(e.target.value)} placeholder={mode === 'q' ? 'main' : 'src/main.py'} /></Field>
-      <Field label="节点类型"><select className={inputClass} value={nodeType} onChange={e => setNodeType(e.target.value)}><option value="">全部类型</option><option value="file">文件</option><option value="class">类</option><option value="function">函数</option><option value="method">方法</option></select></Field>
-      <Button type="submit" disabled={!ready || graph.isFetching}>搜索图谱</Button>
-    </form></Card>
-    {!search && <EmptyState title="搜索后查看图谱" detail="页面不会自动下载完整图谱。" />}
-    {graph.isLoading && <Spinner label="正在加载局部图谱…" />}{graph.error && <ErrorState error={graph.error} />}
-    {ready && graph.data && <><Card><SectionHeading title="局部图谱" subtitle={`${graph.data.nodes.length} 个节点 · ${graph.data.edges.length} 条边`} />{graph.data.truncated && <p className="mb-4 rounded-lg bg-amber-400/10 p-3 text-sm text-amber-200">当前仅展示有限范围，请缩小搜索条件以获得更精确的结果。</p>}{graph.data.nodes.length ? <GraphCanvas result={graph.data} /> : <EmptyState title="没有图谱结果" />}</Card><GraphCallSites graph={graph.data} /></>}
-    </>}
-  </main>
+  const data = ready && graph.data?.snapshot_id === snapshotId ? graph.data : undefined
+  return <>
+    <PageHeading title="代码图谱" subtitle={project.name + ' · 按符号或路径探索局部静态关系。'} />
+    <div className="stack">
+      {!ready && <div className="notice between wrap">
+        {snapshotId ? '所选快照尚未就绪，暂不能查询图谱。' : '暂无代码图谱，请先构建仓库索引。'}
+        <Link className="btn" to={{pathname: '/projects/' + projectId + '/index', search: params}}>查看索引</Link>
+      </div>}
+      {snapshotId && <Card><form onSubmit={submit} className="graphform">
+        <select aria-label="搜索方式" value={mode} onChange={e => {setMode(e.target.value as 'q'|'file_path'); setSubmitted(null)}}>
+          <option value="q">符号或文件</option><option value="file_path">精确文件路径</option>
+        </select>
+        <input className="query" aria-label={mode === 'q' ? '搜索符号或文件' : '文件路径'} value={input} required
+          onChange={e => setInput(e.target.value)} placeholder={mode === 'q' ? '输入符号或文件名，例如 main' : 'src/main.py'} />
+        <select aria-label="节点类型" value={nodeType} onChange={e => setNodeType(e.target.value)}>
+          <option value="">全部类型</option><option value="file">文件</option><option value="class">类</option>
+          <option value="function">函数</option><option value="method">方法</option>
+        </select>
+        <Button type="submit" disabled={!ready || graph.isFetching}><Icon name="search" />搜索图谱</Button>
+      </form></Card>}
+      {ready && !search && <Card><EmptyState title="搜索后查看图谱" detail="按需加载局部图谱，最多返回 100 个节点。" /></Card>}
+      {graph.isLoading && <Spinner label="正在加载局部图谱…" />}
+      {graph.error && <ErrorState error={graph.error} />}
+      {graph.data && !data && ready && <p role="alert" className="notice">图谱与所选快照不一致，请重新查询。</p>}
+      {data && <><Card>
+        <SectionHeading title="局部图谱" subtitle={data.nodes.length + ' 个节点 · ' + data.edges.length + ' 条边'} />
+        {data.truncated && <p className="notice mb-3">结果已截断，请缩小搜索范围。</p>}
+        {data.nodes.length ? <GraphCanvas result={data} /> : <EmptyState title="没有图谱结果" />}
+        <div className="mt-4 space-y-2"><GraphKnowledgeSummary graph={data} /></div>
+      </Card><GraphCallSites graph={data} /></>}
+    </div>
+  </>
 }

@@ -101,6 +101,8 @@ it('Workspace preserves unrelated URL parameters when clearing and selecting a R
     created_at: '2026-11-09T00:00:00Z'}
   const fetchMock = vi.fn((url: string, options?: RequestInit) => {
     if (options?.method === 'POST') return Promise.resolve(json({run_id: 'new-run', task_id: 't', status: 'queued'}))
+    if (url.includes('/analysis-history?')) return Promise.resolve(json({items: [], has_more: false}))
+    if (url.includes('/projects?')) return Promise.resolve(json({projects: [project], has_more: false}))
     if (url.endsWith('/agent-runs/r')) return Promise.resolve(json({detail: {code: 'not_found', message: 'Missing run.'}}, 404))
     if (url.endsWith('/agent-runs/new-run')) return Promise.resolve(json({...run, id: 'new-run', status: 'completed', result: 'Done'}))
     if (url.endsWith('/trace')) return Promise.resolve(json({run_id: 'new-run', events: []}))

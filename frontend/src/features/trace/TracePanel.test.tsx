@@ -1,3 +1,4 @@
+import userEvent from '@testing-library/user-event'
 import { act, render, screen, waitFor } from '@testing-library/react'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { afterEach, expect, it, vi } from 'vitest'
@@ -122,6 +123,7 @@ it('restores durable Plan, Context, Tool and result for a completed run', async 
   ]})
   renderPanel()
   expect(await screen.findByText('Final answer')).toBeVisible()
+  await userEvent.click(screen.getByRole('button', {name: '执行轨迹'}))
   expect(await screen.findByText('Inspect entry')).toBeVisible()
   expect(screen.getByText('已包含证据上下文')).toBeVisible()
   expect(screen.getByText('Read main.py')).toBeVisible()
@@ -143,6 +145,7 @@ it.each([
       tool_name: 'retrieve_context', payload: {outcome, summary, duration_ms: 53}},
   ]} as never)
   renderPanel()
+  await userEvent.click(await screen.findByRole('button', {name: '执行轨迹'}))
   expect(await screen.findByText(summary)).toBeVisible()
   expect(screen.getAllByText('retrieve_context', {exact: true})).toHaveLength(1)
   expect(screen.getByText('耗时：53 ms')).toBeVisible()

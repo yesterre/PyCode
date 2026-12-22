@@ -4,7 +4,7 @@ import userEvent from '@testing-library/user-event'
 import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { afterEach, expect, it, vi } from 'vitest'
 import { ProjectsPage } from './ProjectsPage'
-import { WorkspacePage } from './WorkspacePage'
+import { IndexPage, WorkspacePage } from './WorkspacePage'
 import { GraphPage } from './GraphPage'
 import { AgentPanel, validTarget } from '../features/agent/AgentPanel'
 import { useIndexTask } from '../features/projects/useIndexTask'
@@ -41,6 +41,7 @@ it('archives, restores, separates caches and refreshes project details', async (
   const archive = await screen.findByRole('button', {name: '归档项目'})
   expect(archive.closest('a')).toBeNull()
   await userEvent.click(archive)
+  await userEvent.click(screen.getByRole('button', {name: '确认归档'}))
   expect(await screen.findByText('暂无项目')).toBeVisible()
   expect(client.getQueryData(['project', 'p'])).toMatchObject({archived_at: project.created_at})
   expect(invalidate).toHaveBeenCalledWith({queryKey: ['projects']})
@@ -48,6 +49,7 @@ it('archives, restores, separates caches and refreshes project details', async (
   await userEvent.click(screen.getByRole('button', {name: '已归档项目'}))
   expect(await screen.findByText('已归档 · 只读')).toBeVisible()
   await userEvent.click(screen.getByRole('button', {name: '恢复项目'}))
+  await userEvent.click(screen.getByRole('button', {name: '确认恢复'}))
   await waitFor(() => expect(client.getQueryData(['project', 'p'])).toMatchObject({archived_at: null}))
   await userEvent.click(screen.getByRole('button', {name: '正常项目'}))
   expect(await screen.findByRole('button', {name: '归档项目'})).toBeVisible()
@@ -61,6 +63,7 @@ it.each([false, true])('shows lifecycle errors without discarding the project (a
   mount(<ProjectsPage />)
   const label = archived ? '恢复项目' : '归档项目'
   await userEvent.click(await screen.findByRole('button', {name: label}))
+  await userEvent.click(screen.getByRole('button', {name: archived ? '确认恢复' : '确认归档'}))
   expect(await screen.findByRole('alert')).toHaveTextContent('Project is busy.')
   expect(screen.getByRole('link', {name: /Demo/})).toBeVisible()
   expect(screen.getByRole('button', {name: label})).toBeEnabled()
@@ -74,7 +77,9 @@ it('keeps lifecycle controls locked while a mutation is pending', async () => {
   vi.stubGlobal('fetch', fetchMock)
   mount(<ProjectsPage />)
   const button = await screen.findByRole('button', {name: '归档项目'})
-  fireEvent.click(button); fireEvent.click(button)
+  fireEvent.click(button)
+  const confirm = screen.getByRole('button', {name: '确认归档'})
+  fireEvent.click(confirm); fireEvent.click(confirm)
   expect(await screen.findByRole('button', {name: '正在更新…'})).toBeDisabled()
   expect(screen.getByRole('button', {name: '已归档项目'})).toBeDisabled()
   expect(fetchMock.mock.calls.filter(([, options]) => options?.method === 'POST')).toHaveLength(1)
@@ -95,6 +100,8 @@ it('resets pagination when changing archive filters', async () => {
 function mockWorkspace(archived = false, historicalStatus = 'ready') {
   const fetchMock = vi.fn((url: string, options?: RequestInit) => {
     if (options?.method === 'POST') return Promise.resolve(json({run_id: 'r', task_id: 't', status: 'queued'}))
+    if (url.includes('/analysis-history?')) return Promise.resolve(json({items: [], has_more: false}))
+    if (url.includes('/projects?')) return Promise.resolve(json({projects: archived ? [] : [project], has_more: false}))
     if (url.endsWith('/snapshots?limit=20')) return Promise.resolve(json({snapshots: [snapshot, {...oldSnapshot, status: historicalStatus}]}))
     if (url.endsWith('/snapshots/old')) return Promise.resolve(json({...oldSnapshot, status: historicalStatus}))
     if (url.endsWith('/snapshots/s')) return Promise.resolve(json(snapshot))
@@ -107,11 +114,14 @@ function mockWorkspace(archived = false, historicalStatus = 'ready') {
 
 it('selects historical snapshot details and binds the question to that snapshot and target', async () => {
   const fetchMock = mockWorkspace()
-  mount(<Routes><Route path="/projects/:projectId" element={<WorkspacePage />} /></Routes>, '/projects/p')
+  mount(<Routes><Route path="/projects/:projectId" element={<WorkspacePage />}><Route path="index" element={<IndexPage />} /></Route></Routes>, '/projects/p')
+  await userEvent.click(await screen.findByRole('link', {name: '快照与索引'}))
   await userEvent.click(await screen.findByRole('button', {name: '查看快照 old'}))
   expect(await screen.findByRole('heading', {name: '历史快照'})).toBeVisible()
   await screen.findByText('b'.repeat(40))
+  await userEvent.click(screen.getByRole('link', {name: '分析工作台'}))
   await userEvent.type(screen.getByLabelText('提问'), 'Inspect this version')
+  await userEvent.click(screen.getByRole('button', {name: '指定分析目标'}))
   await userEvent.type(screen.getByLabelText('分析目标（可选）'), 'src/a.py')
   await userEvent.click(screen.getByRole('button', {name: '开始分析'}))
   await waitFor(() => expect(fetchMock).toHaveBeenCalledWith('/api/v1/projects/p/questions', expect.objectContaining({
@@ -121,30 +131,34 @@ it('selects historical snapshot details and binds the question to that snapshot 
 
 it('keeps archived workspaces read only while preserving history and graph entries', async () => {
   const fetchMock = mockWorkspace(true)
-  mount(<Routes><Route path="/projects/:projectId" element={<WorkspacePage />} /></Routes>, '/projects/p')
+  mount(<Routes><Route path="/projects/:projectId" element={<WorkspacePage />}><Route path="index" element={<IndexPage />} /></Route></Routes>, '/projects/p')
   expect(await screen.findByText(/项目已归档，只读/)).toBeVisible()
+  await userEvent.click(screen.getByRole('link', {name: '快照与索引'}))
   expect(screen.getByRole('button', {name: '重新构建索引'})).toBeDisabled()
+  await userEvent.click(screen.getByRole('link', {name: '分析工作台'}))
   await userEvent.type(screen.getByLabelText('提问'), 'Inspect')
   expect(screen.getByRole('button', {name: '开始分析'})).toBeDisabled()
-  expect(screen.getByRole('link', {name: '查看历史记录'})).toBeVisible()
-  expect(screen.getByRole('link', {name: /打开代码图谱/})).toBeVisible()
+  expect(screen.getByRole('link', {name: '分析历史'})).toBeVisible()
+  expect(screen.getByRole('link', {name: '代码图谱'})).toBeVisible()
   expect(fetchMock.mock.calls.some(([, options]) => options?.method === 'POST')).toBe(false)
 })
 
 it('blocks questions for non-ready historical snapshots', async () => {
   mockWorkspace(false, 'failed')
-  mount(<Routes><Route path="/projects/:projectId" element={<WorkspacePage />} /></Routes>, '/projects/p')
+  mount(<Routes><Route path="/projects/:projectId" element={<WorkspacePage />}><Route path="index" element={<IndexPage />} /></Route></Routes>, '/projects/p')
+  await userEvent.click(await screen.findByRole('link', {name: '快照与索引'}))
   await userEvent.click(await screen.findByRole('button', {name: '查看快照 old'}))
   await screen.findByText('b'.repeat(40))
+  await userEvent.click(screen.getByRole('link', {name: '分析工作台'}))
   await userEvent.type(screen.getByLabelText('提问'), 'Inspect')
   expect(screen.getByRole('button', {name: '开始分析'})).toBeDisabled()
 })
 
 it('queries historical graph with exactly one encoded search mode', async () => {
   const fetchMock = mockWorkspace()
-  mount(<Routes><Route path="/projects/:projectId/graph" element={<GraphPage />} /></Routes>, '/projects/p/graph')
-  await screen.findByRole('option', {name: /历史快照 old/})
-  await userEvent.selectOptions(screen.getByLabelText('Graph 快照'), 'old')
+  mount(<Routes><Route path="/projects/:projectId" element={<WorkspacePage />}><Route path="graph" element={<GraphPage />} /></Route></Routes>, '/projects/p/graph')
+  await userEvent.click(await screen.findByRole('button', {name: '切换快照'}))
+  await userEvent.click(await screen.findByRole('button', {name: '查看快照 old'}))
   await waitFor(() => expect(screen.getByRole('button', {name: '搜索图谱'})).toBeEnabled())
   await userEvent.selectOptions(screen.getByLabelText('搜索方式'), 'file_path')
   await userEvent.type(screen.getByLabelText('文件路径'), 'src/a b.py')
@@ -163,6 +177,7 @@ it('reuses question keys after failure but changes them when the payload changes
   await waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(2))
   const keyAt = (index: number) => new Headers(fetchMock.mock.calls[index][1].headers).get('Idempotency-Key')
   expect(keyAt(1)).toBe(keyAt(0))
+  await userEvent.click(screen.getByRole('button', {name: '指定分析目标'}))
   await userEvent.type(screen.getByLabelText('分析目标（可选）'), 'main.py')
   await userEvent.click(screen.getByRole('button', {name: '开始分析'}))
   await waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(3))
@@ -181,6 +196,7 @@ it('shows a target validation error and sends no request for absolute paths', as
   vi.stubGlobal('fetch', fetchMock)
   mount(<AgentPanel projectId="p" snapshotId="s" onRun={vi.fn()} />)
   await userEvent.type(screen.getByLabelText('提问'), 'Inspect')
+  await userEvent.click(screen.getByRole('button', {name: '指定分析目标'}))
   await userEvent.type(screen.getByLabelText('分析目标（可选）'), 'C:/private.py')
   await userEvent.click(screen.getByRole('button', {name: '开始分析'}))
   expect(await screen.findByRole('alert')).toHaveTextContent('仓库相对路径或符号')
@@ -191,7 +207,7 @@ it('blocks graph queries for a failed current snapshot', async () => {
   const fetchMock = vi.fn((url: string) => Promise.resolve(json(url.endsWith('/snapshots?limit=20')
     ? {snapshots: [{...snapshot, status: 'failed'}]} : url.endsWith('/snapshots/s') ? {...snapshot, status: 'failed'} : project)))
   vi.stubGlobal('fetch', fetchMock)
-  mount(<Routes><Route path="/projects/:projectId/graph" element={<GraphPage />} /></Routes>, '/projects/p/graph')
+  mount(<Routes><Route path="/projects/:projectId" element={<WorkspacePage />}><Route path="graph" element={<GraphPage />} /></Route></Routes>, '/projects/p/graph')
   await screen.findByLabelText('搜索符号或文件')
   await userEvent.type(screen.getByLabelText('搜索符号或文件'), 'main')
   expect(screen.getByRole('button', {name: '搜索图谱'})).toBeDisabled()

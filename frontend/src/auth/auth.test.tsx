@@ -2,6 +2,7 @@ import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { afterEach, expect, it, vi } from 'vitest'
+import {AccountButton} from '../components/AppShell'
 import { AuthGate } from './AuthGate'
 import { accessToken, clearSession, setSession } from './session'
 import { request } from '../api/client'
@@ -13,7 +14,7 @@ it('logs in, verifies me with Bearer, and removes private cached data on logout'
   const client=new QueryClient({defaultOptions:{queries:{retry:false}}})
   const fetchMock=vi.fn().mockResolvedValueOnce(response({access_token:'test-only',expires_in:900})).mockResolvedValueOnce(response({id:'a',account_name:'alice'}))
   vi.stubGlobal('fetch',fetchMock)
-  render(<QueryClientProvider client={client}><AuthGate><p>Private content</p></AuthGate></QueryClientProvider>)
+  render(<QueryClientProvider client={client}><AuthGate><p>Private content</p><AccountButton /></AuthGate></QueryClientProvider>)
   await userEvent.type(screen.getByLabelText('账号'),'alice')
   await userEvent.type(screen.getByLabelText('密码'),'test password')
   await userEvent.click(screen.getByRole('button',{name:'登录'}))

@@ -49,9 +49,11 @@ describe('Unified questions', () => {
     const onRun = vi.fn()
     render(wrapper(<AgentPanel projectId="p" onRun={onRun} />))
     expect(screen.queryByRole('tablist')).not.toBeInTheDocument()
+    expect(screen.getAllByRole('textbox')).toHaveLength(1)
+    await userEvent.click(screen.getByRole('button', {name: '指定分析目标'}))
     expect(screen.getAllByRole('textbox')).toHaveLength(2)
     await userEvent.type(screen.getByLabelText('提问'), 'impact of main.py')
-    await userEvent.click(screen.getByRole('button'))
+    await userEvent.click(screen.getByRole('button', {name:'开始分析'}))
     await waitFor(() => expect(onRun).toHaveBeenCalledWith('run-1'))
     expect(fetchMock).toHaveBeenCalledWith('/api/v1/projects/p/questions', expect.objectContaining({method: 'POST', body: JSON.stringify({question: 'impact of main.py'})}))
     const options = fetchMock.mock.calls[0][1] as RequestInit

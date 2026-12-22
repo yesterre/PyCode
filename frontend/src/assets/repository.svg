@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" preserveAspectRatio="xMaxYMid meet" fill="none" aria-hidden="true">
+<defs>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".35" stop-color="white"/></linearGradient>
+<mask id="mist"><rect width="500" height="200" fill="url(#fade)"/></mask>
+<linearGradient id="crystal" x1="0" y1="0" x2=".86" y2="1"><stop stop-color="#b7e6ff"/><stop offset=".35" stop-color="#7baaff"/><stop offset=".7" stop-color="#5270fa"/><stop offset="1" stop-color="#6049e5"/></linearGradient>
+<linearGradient id="side"><stop stop-color="#8ccaff"/><stop offset=".49" stop-color="#5074fb"/><stop offset=".51" stop-color="#3646db"/><stop offset="1" stop-color="#6354fa"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2=".68" y2="1"><stop stop-color="white"/><stop offset=".55" stop-color="#e5f3ff"/><stop offset="1" stop-color="#bacbff"/></linearGradient>
+<linearGradient id="blueglass"><stop stop-color="#b4deff"/><stop offset=".5" stop-color="#86a7ff"/><stop offset=".51" stop-color="#7789f9"/><stop offset="1" stop-color="#94a9ff"/></linearGradient>
+<filter id="blur" x="-50%" y="-80%" width="200%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+<pattern id="grid" width="72" height="40" patternUnits="userSpaceOnUse"><path d="M0 20 36 0 72 20 36 40Z" stroke="#748fed" stroke-width=".75" opacity=".18"/><circle cx="36" r="1.4" fill="#95a8ff" opacity=".5"/></pattern>
+<path id="face" d="M-79 -5 -9 -43Q0 -48 9 -43L79 -5Q88 0 79 5L9 43Q0 48 -9 43L-79 5Q-88 0 -79 -5Z"/>
+<path id="thick" d="M-83.5 0V12Q-84 16 -79 18L-9 56Q0 61 9 56L79 18Q84 16 83.5 12V0Z"/>
+<g id="slab"><use href="#thick" fill="url(#blueglass)" stroke="#7893f7" stroke-width=".7"/><use href="#face" fill="url(#glass)" stroke="#fff" stroke-width="1.5"/><use href="#face" transform="scale(.88)" stroke="#96b7fb" stroke-width=".9"/></g>
+<g id="cube"><path d="M0 -17 20 -6V16L0 27 -20 16V-6Z" fill="#809eff"/><path d="M0 5 20 -6V16L0 27Z" fill="#5667ed"/><path d="M0 -17 20 -6 0 5 -20 -6Z" fill="url(#glass)" stroke="white"/><path d="M0 5V27" stroke="white" opacity=".55"/></g>
+<g id="beacon"><ellipse rx="8" ry="4" fill="#fff" stroke="#8399ff"/><ellipse rx="4.5" ry="2.4" fill="#6283ff"/></g>
+</defs>
+<g mask="url(#mist)"><rect width="500" height="200" fill="url(#grid)"/>
+<g stroke="#7896fd" stroke-width="1.3" opacity=".8" stroke-linejoin="round">
+<path d="M-10 36 98 95 159 61 250 111M-10 158 89 103 147 135 232 88M96 211 182 163 223 186 264 163M494 20 429 56 396 38 314 83M525 109 452 149 389 113 320 152M397 201 345 172 386 149 310 107"/>
+<path d="M104 -9 200 44 256 13 317 46M70 190 107 169 74 151 176 95M512 29 393 95 466 136M444 190 404 168 432 153" stroke-dasharray="4 4"/>
+</g><use href="#beacon" x="98" y="95"/><use href="#beacon" x="147" y="135"/><use href="#beacon" x="429" y="56"/><use href="#beacon" x="386" y="149"/><use href="#beacon" x="200" y="44"/><use href="#beacon" x="452" y="149"/>
+<ellipse cx="274" cy="145" rx="88" ry="28" filter="url(#blur)" fill="#5c6aec" opacity=".24"/>
+<g transform="translate(275 118)"><use href="#slab"/><use href="#face" fill="#667ffa" opacity=".28" transform="translate(0 -6) scale(.84)"/></g>
+<g transform="translate(275 93)"><use href="#slab"/><use href="#face" fill="#597bff" opacity=".3" transform="translate(0 -6) scale(.88)"/></g>
+<g transform="translate(275 66)"><use href="#thick" fill="url(#side)" stroke="#5568f5"/><use href="#face" fill="url(#crystal)" stroke="#e0f4ff" stroke-width="1.6"/><use href="#face" transform="scale(.91)" stroke="#b1ddff" stroke-width=".7" opacity=".7"/>
+<g transform="matrix(1.14 .05 -.22 .87 0 0)" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 -11 -26 0 -14 11M14 -11 26 0 14 11M6 -18 -6 18"/></g>
+<path d="M-67 18 -59 22M-53 25 -50 27" stroke="white" stroke-width="2" stroke-linecap="round"/></g>
+<use href="#cube" transform="translate(158 41) scale(.83)"/><use href="#cube" transform="translate(395 91) scale(.98)"/>
+<use href="#cube" transform="translate(182 149) scale(.55)"/><use href="#cube" transform="translate(357 27) scale(.36)"/>
+<path d="M127 35v-11m-5.5 5.5h11m220 111v-11m-5.5 5.5h11m99-56v-9m-4.5 4.5h9" stroke="#6c89fb" stroke-width="1.7" stroke-linecap="round"/>
+</g></svg>
