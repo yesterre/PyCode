@@ -1,0 +1,1167 @@
+{
+  "run": "20261223-static-01",
+  "repositories": {
+    "flask": {
+      "build": {
+        "commit": "85c5d93cbd049c4bd0679c36fd1ddcae8c37b642",
+        "files": 83,
+        "physical_lines": 17819,
+        "artifact_bytes": {
+          "chunks.json": 3646762,
+          "graph.json": 11576317,
+          "index.json": 217307
+        },
+        "warmup_seconds": 8.241570900077932,
+        "seconds": {
+          "n": 5,
+          "minimum": 6.033200999954715,
+          "median": 6.885685800109059,
+          "maximum": 7.749488200061023
+        },
+        "peak_rss_bytes": {
+          "n": 5,
+          "minimum": 122736640,
+          "median": 123596800,
+          "maximum": 124542976
+        },
+        "files_per_second": {
+          "n": 5,
+          "minimum": 10.710384719257513,
+          "median": 12.053991775036469,
+          "maximum": 13.757207823943375
+        },
+        "lines_per_second": {
+          "n": 5,
+          "minimum": 2299.377654366863,
+          "median": 2587.8322824021066,
+          "maximum": 2953.4901953596022
+        },
+        "stage_seconds": {
+          "scan_parse": {
+            "n": 5,
+            "minimum": 3.2392602999461815,
+            "median": 4.0510892000747845,
+            "maximum": 4.788848099997267
+          },
+          "graph": {
+            "n": 5,
+            "minimum": 0.421123499982059,
+            "median": 0.5455156000098214,
+            "maximum": 0.6785774000454694
+          },
+          "chunks": {
+            "n": 5,
+            "minimum": 0.27678920002654195,
+            "median": 0.3560122000053525,
+            "maximum": 0.4648454000707716
+          },
+          "persist": {
+            "n": 5,
+            "minimum": 1.6921217001508921,
+            "median": 1.822108200052753,
+            "maximum": 2.0378701998852193
+          }
+        }
+      },
+      "reuse_seconds": {
+        "n": 5,
+        "minimum": 3.913450099993497,
+        "median": 4.606120000011288,
+        "maximum": 5.326919300016016
+      },
+      "added_artifacts": 0
+    },
+    "pytest": {
+      "build": {
+        "commit": "5989efe3efec31a9d14f550d89903b6311dfc828",
+        "files": 260,
+        "physical_lines": 100090,
+        "artifact_bytes": {
+          "chunks.json": 15870725,
+          "graph.json": 66626656,
+          "index.json": 1471546
+        },
+        "warmup_seconds": 48.997260000091046,
+        "seconds": {
+          "n": 5,
+          "minimum": 39.942497199983336,
+          "median": 46.91462579998188,
+          "maximum": 52.338604300050065
+        },
+        "peak_rss_bytes": {
+          "n": 5,
+          "minimum": 599244800,
+          "median": 601440256,
+          "maximum": 602009600
+        },
+        "files_per_second": {
+          "n": 5,
+          "minimum": 4.967652528704349,
+          "median": 5.541981750179502,
+          "maximum": 6.509357657290102
+        },
+        "lines_per_second": {
+          "n": 5,
+          "minimum": 1912.3551599923778,
+          "median": 2133.449820674871,
+          "maximum": 2505.8523381467935
+        },
+        "stage_seconds": {
+          "scan_parse": {
+            "n": 5,
+            "minimum": 26.512966400012374,
+            "median": 30.52337399998214,
+            "maximum": 34.05497490009293
+          },
+          "graph": {
+            "n": 5,
+            "minimum": 3.57813779998105,
+            "median": 3.8437636999879032,
+            "maximum": 6.067847799975425
+          },
+          "chunks": {
+            "n": 5,
+            "minimum": 0.9282039999961853,
+            "median": 1.1665733000263572,
+            "maximum": 1.4816702000098303
+          },
+          "persist": {
+            "n": 5,
+            "minimum": 8.488254900090396,
+            "median": 9.572429599822499,
+            "maximum": 11.025678599951789
+          }
+        }
+      },
+      "reuse_seconds": {
+        "n": 5,
+        "minimum": 11.738359500071965,
+        "median": 12.907712699961849,
+        "maximum": 14.174319999990985
+      },
+      "added_artifacts": 0
+    },
+    "sqlfluff": {
+      "build": {
+        "commit": "db9801b7eb7fd014e765117f63ee1b0675fa9f87",
+        "files": 392,
+        "physical_lines": 145274,
+        "artifact_bytes": {
+          "chunks.json": 12924072,
+          "graph.json": 83847024,
+          "index.json": 905946
+        },
+        "warmup_seconds": 104.38685570005327,
+        "seconds": {
+          "n": 5,
+          "minimum": 87.02827939996496,
+          "median": 99.29347210004926,
+          "maximum": 112.83808200003114
+        },
+        "peak_rss_bytes": {
+          "n": 5,
+          "minimum": 635715584,
+          "median": 635908096,
+          "maximum": 636133376
+        },
+        "files_per_second": {
+          "n": 5,
+          "minimum": 3.474004458883764,
+          "median": 3.947892965259753,
+          "maximum": 4.504283006658613
+        },
+        "lines_per_second": {
+          "n": 5,
+          "minimum": 1287.455417754796,
+          "median": 1463.077047538636,
+          "maximum": 1669.273493646233
+        },
+        "stage_seconds": {
+          "scan_parse": {
+            "n": 5,
+            "minimum": 73.13937190000433,
+            "median": 81.91409829992335,
+            "maximum": 90.92084219993558
+          },
+          "graph": {
+            "n": 5,
+            "minimum": 3.7407753000734374,
+            "median": 4.605313200037926,
+            "maximum": 9.356896099983715
+          },
+          "chunks": {
+            "n": 5,
+            "minimum": 0.5521800999995321,
+            "median": 0.6587981000775471,
+            "maximum": 1.13712970004417
+          },
+          "persist": {
+            "n": 5,
+            "minimum": 7.686009399942122,
+            "median": 9.286852899938822,
+            "maximum": 11.230472000082955
+          }
+        }
+      },
+      "reuse_seconds": {
+        "n": 5,
+        "minimum": 28.61889120005071,
+        "median": 30.062295800074935,
+        "maximum": 30.56279639992863
+      },
+      "added_artifacts": 0
+    },
+    "xarray": {
+      "build": {
+        "commit": "40119bf35c53fc222934894d842cfc07b2e264bf",
+        "files": 233,
+        "physical_lines": 183957,
+        "artifact_bytes": {
+          "chunks.json": 24064948,
+          "graph.json": 141428442,
+          "index.json": 2265266
+        },
+        "warmup_seconds": 158.800777599914,
+        "seconds": {
+          "n": 5,
+          "minimum": 140.14584150002338,
+          "median": 186.30152769992128,
+          "maximum": 209.16924980003387
+        },
+        "peak_rss_bytes": {
+          "n": 5,
+          "minimum": 1224343552,
+          "median": 1225273344,
+          "maximum": 1225564160
+        },
+        "files_per_second": {
+          "n": 5,
+          "minimum": 1.1139304664655458,
+          "median": 1.2506607051301086,
+          "maximum": 1.6625537904380925
+        },
+        "lines_per_second": {
+          "n": 5,
+          "minimum": 879.4648361356327,
+          "median": 987.4154134490102,
+          "maximum": 1312.6111915348506
+        },
+        "stage_seconds": {
+          "scan_parse": {
+            "n": 5,
+            "minimum": 117.20515629998408,
+            "median": 140.18418530002236,
+            "maximum": 167.27268349996302
+          },
+          "graph": {
+            "n": 5,
+            "minimum": 3.3529766999417916,
+            "median": 15.009427099954337,
+            "maximum": 15.662459600018337
+          },
+          "chunks": {
+            "n": 5,
+            "minimum": 0.7081231999909505,
+            "median": 2.858163999975659,
+            "maximum": 2.877504999982193
+          },
+          "persist": {
+            "n": 5,
+            "minimum": 8.518127600080334,
+            "median": 23.541069200029597,
+            "maximum": 27.161032799980603
+          }
+        }
+      },
+      "reuse_seconds": {
+        "n": 5,
+        "minimum": 20.853544900077395,
+        "median": 23.390636199968867,
+        "maximum": 24.12471210001968
+      },
+      "added_artifacts": 0
+    }
+  },
+  "pycg": {
+    "overall": {
+      "cases": 696,
+      "failures": {
+        "UnboundLocalError": 6,
+        "SyntaxError": 6
+      },
+      "tp": 476,
+      "fp": 45,
+      "fn": 972,
+      "precision": 0.9136276391554703,
+      "recall": 0.3287292817679558,
+      "f1": 0.4834941594718131,
+      "excluded_truth": {
+        "lambda": 55,
+        "external": 639
+      },
+      "omitted_prediction_sites": {
+        "unknown": 1377,
+        "non_function_target": 164,
+        "ambiguous": 3
+      },
+      "special_method_truth": {
+        "tp": 0,
+        "fn": 302
+      }
+    },
+    "by_category": {
+      "args": {
+        "cases": 22,
+        "failures": {},
+        "tp": 27,
+        "fp": 0,
+        "fn": 33,
+        "precision": 1.0,
+        "recall": 0.45,
+        "f1": 0.6206896551724138,
+        "excluded_truth": {
+          "lambda": 1,
+          "external": 1
+        },
+        "omitted_prediction_sites": {
+          "unknown": 37,
+          "non_function_target": 1
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 2
+        }
+      },
+      "assignments": {
+        "cases": 17,
+        "failures": {},
+        "tp": 6,
+        "fp": 0,
+        "fn": 29,
+        "precision": 1.0,
+        "recall": 0.17142857142857143,
+        "f1": 0.2926829268292683,
+        "excluded_truth": {},
+        "omitted_prediction_sites": {
+          "non_function_target": 2,
+          "unknown": 32
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "async": {
+        "cases": 17,
+        "failures": {},
+        "tp": 33,
+        "fp": 1,
+        "fn": 15,
+        "precision": 0.9705882352941176,
+        "recall": 0.6875,
+        "f1": 0.8048780487804879,
+        "excluded_truth": {
+          "external": 35
+        },
+        "omitted_prediction_sites": {
+          "unknown": 42,
+          "non_function_target": 3
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 6
+        }
+      },
+      "builtins": {
+        "cases": 27,
+        "failures": {},
+        "tp": 17,
+        "fp": 0,
+        "fn": 47,
+        "precision": 1.0,
+        "recall": 0.265625,
+        "f1": 0.41975308641975306,
+        "excluded_truth": {
+          "external": 69,
+          "lambda": 2
+        },
+        "omitted_prediction_sites": {
+          "unknown": 84,
+          "non_function_target": 4
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 24
+        }
+      },
+      "classes": {
+        "cases": 53,
+        "failures": {},
+        "tp": 38,
+        "fp": 0,
+        "fn": 85,
+        "precision": 1.0,
+        "recall": 0.3089430894308943,
+        "f1": 0.4720496894409938,
+        "excluded_truth": {
+          "lambda": 1,
+          "external": 20
+        },
+        "omitted_prediction_sites": {
+          "non_function_target": 43,
+          "unknown": 86
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 36
+        }
+      },
+      "closures": {
+        "cases": 10,
+        "failures": {},
+        "tp": 13,
+        "fp": 0,
+        "fn": 16,
+        "precision": 1.0,
+        "recall": 0.4482758620689655,
+        "f1": 0.6190476190476191,
+        "excluded_truth": {
+          "lambda": 4,
+          "external": 2
+        },
+        "omitted_prediction_sites": {
+          "unknown": 21
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "comprehensions": {
+        "cases": 13,
+        "failures": {},
+        "tp": 2,
+        "fp": 0,
+        "fn": 18,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.18181818181818182,
+        "excluded_truth": {
+          "external": 4,
+          "lambda": 6
+        },
+        "omitted_prediction_sites": {
+          "unknown": 22
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "context_managers": {
+        "cases": 12,
+        "failures": {},
+        "tp": 9,
+        "fp": 2,
+        "fn": 37,
+        "precision": 0.8181818181818182,
+        "recall": 0.1956521739130435,
+        "f1": 0.3157894736842105,
+        "excluded_truth": {
+          "external": 12
+        },
+        "omitted_prediction_sites": {
+          "non_function_target": 10,
+          "unknown": 20
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 25
+        }
+      },
+      "control_flow": {
+        "cases": 27,
+        "failures": {},
+        "tp": 31,
+        "fp": 19,
+        "fn": 15,
+        "precision": 0.62,
+        "recall": 0.6739130434782609,
+        "f1": 0.6458333333333334,
+        "excluded_truth": {
+          "external": 11,
+          "lambda": 1
+        },
+        "omitted_prediction_sites": {
+          "unknown": 29,
+          "non_function_target": 2,
+          "ambiguous": 1
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "decorators": {
+        "cases": 24,
+        "failures": {},
+        "tp": 8,
+        "fp": 0,
+        "fn": 59,
+        "precision": 1.0,
+        "recall": 0.11940298507462686,
+        "f1": 0.21333333333333335,
+        "excluded_truth": {
+          "external": 14,
+          "lambda": 1
+        },
+        "omitted_prediction_sites": {
+          "unknown": 45,
+          "non_function_target": 3
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 3
+        }
+      },
+      "descriptors": {
+        "cases": 40,
+        "failures": {},
+        "tp": 51,
+        "fp": 0,
+        "fn": 98,
+        "precision": 1.0,
+        "recall": 0.3422818791946309,
+        "f1": 0.51,
+        "excluded_truth": {
+          "external": 89,
+          "lambda": 8
+        },
+        "omitted_prediction_sites": {
+          "non_function_target": 25,
+          "unknown": 138
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 30
+        }
+      },
+      "dicts": {
+        "cases": 34,
+        "failures": {},
+        "tp": 8,
+        "fp": 0,
+        "fn": 42,
+        "precision": 1.0,
+        "recall": 0.16,
+        "f1": 0.27586206896551724,
+        "excluded_truth": {
+          "external": 16,
+          "lambda": 1
+        },
+        "omitted_prediction_sites": {
+          "unknown": 52
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 3
+        }
+      },
+      "direct_calls": {
+        "cases": 4,
+        "failures": {},
+        "tp": 4,
+        "fp": 0,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714285714285714,
+        "excluded_truth": {},
+        "omitted_prediction_sites": {
+          "unknown": 7
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "dynamic": {
+        "cases": 29,
+        "failures": {},
+        "tp": 5,
+        "fp": 1,
+        "fn": 41,
+        "precision": 0.8333333333333334,
+        "recall": 0.10869565217391304,
+        "f1": 0.19230769230769232,
+        "excluded_truth": {
+          "external": 34
+        },
+        "omitted_prediction_sites": {
+          "unknown": 76,
+          "non_function_target": 4
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 1
+        }
+      },
+      "exceptions": {
+        "cases": 17,
+        "failures": {},
+        "tp": 27,
+        "fp": 8,
+        "fn": 12,
+        "precision": 0.7714285714285715,
+        "recall": 0.6923076923076923,
+        "f1": 0.7297297297297297,
+        "excluded_truth": {
+          "external": 14
+        },
+        "omitted_prediction_sites": {
+          "unknown": 19
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 8
+        }
+      },
+      "external": {
+        "cases": 22,
+        "failures": {},
+        "tp": 5,
+        "fp": 1,
+        "fn": 7,
+        "precision": 0.8333333333333334,
+        "recall": 0.4166666666666667,
+        "f1": 0.5555555555555556,
+        "excluded_truth": {
+          "external": 33
+        },
+        "omitted_prediction_sites": {
+          "unknown": 39,
+          "non_function_target": 1
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 1
+        }
+      },
+      "functions": {
+        "cases": 16,
+        "failures": {},
+        "tp": 21,
+        "fp": 2,
+        "fn": 9,
+        "precision": 0.9130434782608695,
+        "recall": 0.7,
+        "f1": 0.7924528301886793,
+        "excluded_truth": {
+          "external": 1
+        },
+        "omitted_prediction_sites": {
+          "unknown": 9,
+          "non_function_target": 1,
+          "ambiguous": 1
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "generators": {
+        "cases": 17,
+        "failures": {},
+        "tp": 17,
+        "fp": 0,
+        "fn": 29,
+        "precision": 1.0,
+        "recall": 0.3695652173913043,
+        "f1": 0.5396825396825397,
+        "excluded_truth": {
+          "external": 9
+        },
+        "omitted_prediction_sites": {
+          "unknown": 23,
+          "non_function_target": 4
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 14
+        }
+      },
+      "imports": {
+        "cases": 42,
+        "failures": {
+          "UnboundLocalError": 6
+        },
+        "tp": 45,
+        "fp": 3,
+        "fn": 16,
+        "precision": 0.9375,
+        "recall": 0.7377049180327869,
+        "f1": 0.8256880733944955,
+        "excluded_truth": {
+          "external": 9
+        },
+        "omitted_prediction_sites": {
+          "unknown": 23,
+          "non_function_target": 1
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 1
+        }
+      },
+      "kwargs": {
+        "cases": 6,
+        "failures": {},
+        "tp": 7,
+        "fp": 0,
+        "fn": 9,
+        "precision": 1.0,
+        "recall": 0.4375,
+        "f1": 0.6086956521739131,
+        "excluded_truth": {},
+        "omitted_prediction_sites": {
+          "unknown": 9
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "lambdas": {
+        "cases": 12,
+        "failures": {},
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "excluded_truth": {
+          "lambda": 25
+        },
+        "omitted_prediction_sites": {
+          "unknown": 27
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "lists": {
+        "cases": 28,
+        "failures": {},
+        "tp": 2,
+        "fp": 0,
+        "fn": 36,
+        "precision": 1.0,
+        "recall": 0.05263157894736842,
+        "f1": 0.1,
+        "excluded_truth": {
+          "external": 15,
+          "lambda": 1
+        },
+        "omitted_prediction_sites": {
+          "unknown": 48
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "match": {
+        "cases": 14,
+        "failures": {},
+        "tp": 6,
+        "fp": 0,
+        "fn": 20,
+        "precision": 1.0,
+        "recall": 0.23076923076923078,
+        "f1": 0.375,
+        "excluded_truth": {
+          "external": 1
+        },
+        "omitted_prediction_sites": {
+          "unknown": 16,
+          "non_function_target": 3
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 6
+        }
+      },
+      "metaclasses": {
+        "cases": 10,
+        "failures": {},
+        "tp": 4,
+        "fp": 0,
+        "fn": 19,
+        "precision": 1.0,
+        "recall": 0.17391304347826086,
+        "f1": 0.2962962962962963,
+        "excluded_truth": {
+          "external": 16
+        },
+        "omitted_prediction_sites": {
+          "unknown": 27
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 14
+        }
+      },
+      "mro": {
+        "cases": 23,
+        "failures": {},
+        "tp": 5,
+        "fp": 2,
+        "fn": 44,
+        "precision": 0.7142857142857143,
+        "recall": 0.10204081632653061,
+        "f1": 0.17857142857142858,
+        "excluded_truth": {
+          "external": 15,
+          "lambda": 2
+        },
+        "omitted_prediction_sites": {
+          "unknown": 77,
+          "non_function_target": 1
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 8
+        }
+      },
+      "new_syntax": {
+        "cases": 13,
+        "failures": {
+          "SyntaxError": 5
+        },
+        "tp": 3,
+        "fp": 1,
+        "fn": 20,
+        "precision": 0.75,
+        "recall": 0.13043478260869565,
+        "f1": 0.2222222222222222,
+        "excluded_truth": {
+          "external": 11
+        },
+        "omitted_prediction_sites": {
+          "unknown": 18
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 5
+        }
+      },
+      "operators": {
+        "cases": 30,
+        "failures": {},
+        "tp": 6,
+        "fp": 1,
+        "fn": 55,
+        "precision": 0.8571428571428571,
+        "recall": 0.09836065573770492,
+        "f1": 0.17647058823529413,
+        "excluded_truth": {
+          "external": 29
+        },
+        "omitted_prediction_sites": {
+          "non_function_target": 38,
+          "unknown": 51
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 55
+        }
+      },
+      "returns": {
+        "cases": 8,
+        "failures": {},
+        "tp": 11,
+        "fp": 0,
+        "fn": 13,
+        "precision": 1.0,
+        "recall": 0.4583333333333333,
+        "f1": 0.6285714285714286,
+        "excluded_truth": {
+          "external": 1
+        },
+        "omitted_prediction_sites": {
+          "non_function_target": 2,
+          "unknown": 13
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 1
+        }
+      },
+      "sets": {
+        "cases": 6,
+        "failures": {},
+        "tp": 0,
+        "fp": 0,
+        "fn": 8,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "excluded_truth": {
+          "external": 5
+        },
+        "omitted_prediction_sites": {
+          "unknown": 11
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "stdlib": {
+        "cases": 33,
+        "failures": {},
+        "tp": 21,
+        "fp": 0,
+        "fn": 37,
+        "precision": 1.0,
+        "recall": 0.3620689655172414,
+        "f1": 0.5316455696202531,
+        "excluded_truth": {
+          "external": 94
+        },
+        "omitted_prediction_sites": {
+          "unknown": 110,
+          "non_function_target": 3
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 14
+        }
+      },
+      "stdlib_classes": {
+        "cases": 19,
+        "failures": {},
+        "tp": 10,
+        "fp": 0,
+        "fn": 31,
+        "precision": 1.0,
+        "recall": 0.24390243902439024,
+        "f1": 0.39215686274509803,
+        "excluded_truth": {
+          "external": 34
+        },
+        "omitted_prediction_sites": {
+          "unknown": 63,
+          "non_function_target": 2
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 13
+        }
+      },
+      "strings": {
+        "cases": 17,
+        "failures": {
+          "SyntaxError": 1
+        },
+        "tp": 9,
+        "fp": 0,
+        "fn": 15,
+        "precision": 1.0,
+        "recall": 0.375,
+        "f1": 0.5454545454545454,
+        "excluded_truth": {
+          "external": 15,
+          "lambda": 2
+        },
+        "omitted_prediction_sites": {
+          "non_function_target": 8,
+          "unknown": 22
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 13
+        }
+      },
+      "tuples": {
+        "cases": 7,
+        "failures": {},
+        "tp": 1,
+        "fp": 0,
+        "fn": 8,
+        "precision": 1.0,
+        "recall": 0.1111111111111111,
+        "f1": 0.2,
+        "excluded_truth": {
+          "external": 1
+        },
+        "omitted_prediction_sites": {
+          "unknown": 8
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 0
+        }
+      },
+      "type_hints": {
+        "cases": 27,
+        "failures": {},
+        "tp": 19,
+        "fp": 4,
+        "fn": 43,
+        "precision": 0.8260869565217391,
+        "recall": 0.3064516129032258,
+        "f1": 0.4470588235294118,
+        "excluded_truth": {
+          "external": 29
+        },
+        "omitted_prediction_sites": {
+          "unknown": 73,
+          "non_function_target": 3,
+          "ambiguous": 1
+        },
+        "special_method_truth": {
+          "tp": 0,
+          "fn": 19
+        }
+      }
+    }
+  },
+  "f_t05": {
+    "synthetic": {
+      "labelled": 78,
+      "unique_targets": 54,
+      "must_stay_uncertain": 24,
+      "correct_bindings": 46,
+      "definite_bindings": 46,
+      "wrong_bindings": 0,
+      "recall": 0.8518518518518519,
+      "precision": 1.0,
+      "uncertain_called_unique": 0
+    },
+    "itsdangerous": {
+      "labelled": 17,
+      "unique_targets": 11,
+      "must_stay_uncertain": 6,
+      "correct_bindings": 10,
+      "definite_bindings": 13,
+      "wrong_bindings": 3,
+      "recall": 0.9090909090909091,
+      "precision": 0.7692307692307693,
+      "uncertain_called_unique": 3
+    }
+  },
+  "q_t03": {
+    "questions": 40,
+    "selected": {
+      "evidence_file": {
+        "numerator": 48,
+        "denominator": 56,
+        "value": 0.8571428571428571
+      },
+      "evidence_symbol": {
+        "numerator": 42,
+        "denominator": 49,
+        "value": 0.8571428571428571
+      },
+      "evidence_lines": {
+        "numerator": 43,
+        "denominator": 56,
+        "value": 0.7678571428571429
+      },
+      "file_recall": {
+        "numerator": 40,
+        "denominator": 48,
+        "value": 0.8333333333333334
+      },
+      "symbol_recall": {
+        "numerator": 42,
+        "denominator": 49,
+        "value": 0.8571428571428571
+      },
+      "line_coverage": {
+        "numerator": 253,
+        "denominator": 358,
+        "value": 0.7067039106145251
+      }
+    },
+    "fast_rendered": {
+      "evidence_file": {
+        "numerator": 48,
+        "denominator": 56,
+        "value": 0.8571428571428571
+      },
+      "evidence_symbol": {
+        "numerator": 42,
+        "denominator": 49,
+        "value": 0.8571428571428571
+      },
+      "evidence_lines": {
+        "numerator": 43,
+        "denominator": 56,
+        "value": 0.7678571428571429
+      },
+      "file_recall": {
+        "numerator": 40,
+        "denominator": 48,
+        "value": 0.8333333333333334
+      },
+      "symbol_recall": {
+        "numerator": 42,
+        "denominator": 49,
+        "value": 0.8571428571428571
+      },
+      "line_coverage": {
+        "numerator": 253,
+        "denominator": 358,
+        "value": 0.7067039106145251
+      }
+    },
+    "agent_rendered": {
+      "evidence_file": {
+        "numerator": 48,
+        "denominator": 56,
+        "value": 0.8571428571428571
+      },
+      "evidence_symbol": {
+        "numerator": 42,
+        "denominator": 49,
+        "value": 0.8571428571428571
+      },
+      "evidence_lines": {
+        "numerator": 43,
+        "denominator": 56,
+        "value": 0.7678571428571429
+      },
+      "file_recall": {
+        "numerator": 40,
+        "denominator": 48,
+        "value": 0.8333333333333334
+      },
+      "symbol_recall": {
+        "numerator": 42,
+        "denominator": 49,
+        "value": 0.8571428571428571
+      },
+      "line_coverage": {
+        "numerator": 253,
+        "denominator": 358,
+        "value": 0.7067039106145251
+      }
+    },
+    "evidence_address_validity": {
+      "numerator": 183,
+      "denominator": 183,
+      "value": 1.0
+    },
+    "evidence_source_consistency": {
+      "numerator": 183,
+      "denominator": 183,
+      "value": 1.0
+    }
+  },
+  "external_retrieval_trials": 0,
+  "paid_calls": 0
+}

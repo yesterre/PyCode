@@ -1,0 +1,71 @@
+{
+  "run": "20261223-b02-dev-01",
+  "vector_mode": "fake",
+  "questions": 8,
+  "combinations": 40,
+  "paid_calls": 0,
+  "groups": {
+    "A": {
+      "evidence_rows": 8,
+      "selected_channel_questions": {
+        "keyword": 8
+      },
+      "status": {
+        "ok": 7,
+        "degraded": 1
+      }
+    },
+    "B": {
+      "evidence_rows": 8,
+      "selected_channel_questions": {
+        "vector": 8
+      },
+      "status": {
+        "ok": 8
+      }
+    },
+    "C": {
+      "evidence_rows": 8,
+      "selected_channel_questions": {
+        "keyword": 8,
+        "graph": 2
+      },
+      "status": {
+        "degraded": 8
+      }
+    },
+    "D": {
+      "evidence_rows": 8,
+      "selected_channel_questions": {
+        "keyword": 8,
+        "vector": 4
+      },
+      "status": {
+        "ok": 7,
+        "degraded": 1
+      }
+    },
+    "E": {
+      "evidence_rows": 8,
+      "selected_channel_questions": {
+        "keyword": 8,
+        "vector": 4
+      },
+      "status": {
+        "degraded": 8
+      }
+    }
+  },
+  "production_replay": {
+    "questions": 8,
+    "vector_attempted": 1,
+    "status": {
+      "degraded": 8
+    }
+  },
+  "external_review": {
+    "questions": 32,
+    "second_review": 9,
+    "frozen": 0
+  }
+}
