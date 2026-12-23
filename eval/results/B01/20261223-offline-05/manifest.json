@@ -1,0 +1,172 @@
+{
+  "phase": "B01",
+  "run": "20261223-offline-05",
+  "date": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "status": "offline_pending_review",
+  "branch": "v3.0",
+  "head": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "initial_changes": [
+    "pre-existing .gitignore edit (docs_eval/)",
+    "untracked evaluation package"
+  ],
+  "production_files_changed": false,
+  "dependencies_installed": false,
+  "host": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "arch": "AMD64",
+    "logical_cpu": 12,
+    "installed_ram_bytes": 17179869184,
+    "git": "git version 2.54.0.windows.1",
+    "python": "3.12.9",
+    "packages": {
+      "openai": "1.109.1",
+      "rich": "15.0.0",
+      "pytest": "9.0.3",
+      "httpx": "0.28.1",
+      "alembic": "1.19.2",
+      "argon2-cffi": "25.1.0",
+      "celery": "5.6.3",
+      "fastapi": "0.141.1",
+      "psycopg": "3.3.5",
+      "pydantic": "2.13.4",
+      "PyJWT": "2.15.1",
+      "python-dotenv": "1.2.3",
+      "redis": "6.4.0",
+      "sqlalchemy": "2.0.52",
+      "uvicorn": "0.50.2"
+    },
+    "pip_check": "passed"
+  },
+  "docker": {
+    "cli": "29.10.1",
+    "server": "29.10.1",
+    "compose_version": "5.8.1",
+    "engine_cpus": 12,
+    "engine_memory_bytes": 8169078784,
+    "worker_pool": null,
+    "worker_concurrency": null,
+    "running_image_digests": null,
+    "compose": {
+      "config_only": true,
+      "current": {
+        "matches_dotenv": {
+          "backend": true,
+          "worker": true
+        },
+        "same_backend_worker_image": true,
+        "postgres_16_alpine": true,
+        "redis_7_alpine": true,
+        "hy3_tokenhub": true
+      },
+      "test_project_distinct": true,
+      "test_ports": [
+        28001,
+        28002
+      ],
+      "test_volumes_distinct": true,
+      "test_network_distinct": true,
+      "test_services_local": true,
+      "test_models_disabled": true,
+      "live_isolation_verified": false
+    }
+  },
+  "config": {
+    "embedding": {
+      "enabled": true,
+      "provider": "tencent_tokenhub",
+      "model": "kinfra-text-embedding-0.6b",
+      "batch_size": 64,
+      "max_input_chars": 1800,
+      "timeout_seconds": 60.0,
+      "max_retries": 2,
+      "dimension": 1024
+    },
+    "retrieval": {
+      "mode": "hybrid",
+      "vector_top_k": 6,
+      "token_budget": 131072,
+      "graph_depth": 2,
+      "graph_nodes": 32,
+      "graph_edge_checks": 128,
+      "graph_direction": "both"
+    },
+    "limits": {
+      "max_turns": 8,
+      "max_tool_calls": 8,
+      "max_model_calls": 16,
+      "max_query_embeddings": 8,
+      "max_runtime_seconds": 300.0,
+      "context_tokens": 131072,
+      "tool_output_chars": 32768
+    },
+    "admission": {
+      "window_seconds": 60,
+      "index_requests": 10,
+      "agent_requests": 20,
+      "analysis_requests": 30,
+      "active_tasks": 4
+    },
+    "llm_retries": 1,
+    "shell_matches_dotenv": true
+  },
+  "dataset_commit": "c13deac7a0d99b0ca2e593e004c4739475785b08",
+  "seed": "pycode-bench-v1",
+  "git_fsck_strict_passed": [
+    "dataset",
+    "flask",
+    "pytest",
+    "sqlfluff",
+    "xarray"
+  ],
+  "published_files_sha256_lf": {
+    "eval/protocol/PyCode_SWE-QA_抽样清单_v1.json": "99ed48d5b0308a0bae8073f36d3afe74e16c4c50f04bac7d30277c54eb1a2244",
+    "eval/protocol/PyCode_综合量化评测与性能压测计划.md": "648e69074e651ae57278a034630bfe6d3686b621145461fe475c1d0d28ddf440",
+    "eval/tools/b01_compose.py": "135426bd64c78b6dbdd8fe5df2bdfc14d0eb0568d30c76c1fa8d25bfa3de3492",
+    "eval/tools/b01_index.py": "25fd5a29ad2641bb61c79311a25788f42ae62993763f363cef29b9e5ec8c184e",
+    "eval/tools/b01_offline.py": "5ea1facc9a3836c69fb6ffd00d081846c230d0fcf9f75cd146d1638fd7f8e42b",
+    "eval/tools/b01_review.py": "a48926a9c45908f55d6f50bd0b9f4847271c49f2bd4bd0e72f3f658c426d7f50",
+    "eval/tools/b01_summary.py": "a9bbd431cb38c973562c536bb3e0a418eb050822750d1b5696011865cda59ca0",
+    "eval/tools/b01_trace.py": "a4306f89a7eb9df3d6e67700b07770565732e1e1b4e22900fe69d963fbb1064d"
+  },
+  "tests": [
+    {
+      "files": [
+        "tests/test_a02b_hybrid_retrieval.py",
+        "tests/test_a02b_vector_retrieval.py",
+        "tests/test_a04_preflight.py"
+      ],
+      "passed": 66,
+      "failed": 0,
+      "seconds": 3.49
+    },
+    {
+      "files": [
+        "tests/test_embedding.py"
+      ],
+      "passed": 56,
+      "failed": 0,
+      "seconds": 15.06
+    }
+  ],
+  "first_attempts": [
+    "WinError 5 on temporary fixture directories",
+    "PyCode smoke inventory included excluded node_modules fixture"
+  ],
+  "paid_calls": 0,
+  "live_usage": null,
+  "business_storage_accessed": false,
+  "containers_changed": false,
+  "load_tests": false,
+  "price_scenario": {
+    "url": "https://cloud.tencent.com/document/product/1823/130055",
+    "checked": "2026-12-23",
+    "currency": "CNY",
+    "unit_tokens": 1000000,
+    "embedding_input": 0.5,
+    "hy3_input": 1,
+    "hy3_output": 4,
+    "hy3_cache_hit": 0.25,
+    "approved_budget": null
+  }
+}

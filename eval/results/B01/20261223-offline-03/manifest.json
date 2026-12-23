@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "status": "partial_offline",
+  "target": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "source": "git archive of selected tracked test and source directories",
+  "platform": "Windows",
+  "python": "3.12.9",
+  "config_file_only": {
+    "embedding_enabled": true,
+    "retrieval_mode": "hybrid",
+    "vector_top_k": 6,
+    "embedding_batch_size": 64,
+    "max_active_tasks": 4
+  },
+  "script_sha256": "5ea1facc9a3836c69fb6ffd00d081846c230d0fcf9f75cd146d1638fd7f8e42b",
+  "test_files": [
+    "tests/test_a02b_hybrid_retrieval.py",
+    "tests/test_a02b_vector_retrieval.py",
+    "tests/test_a04_preflight.py"
+  ],
+  "pytest": {
+    "passed": 66,
+    "failed": 0,
+    "elapsed_s": 3.25
+  },
+  "mock_retrieval_probes": 4,
+  "paid_calls": 0,
+  "real_embedding_verified": false,
+  "real_llm_verified": false,
+  "load_tests_performed": false
+}
