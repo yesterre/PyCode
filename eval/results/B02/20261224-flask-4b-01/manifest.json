@@ -1,0 +1,24 @@
+{
+  "run": "20261224-flask-4b-01",
+  "date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "workspace_head": "b0c0c308d3c0407832f456be601dd495290aa72e",
+  "pycode_reference": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.9",
+  "baseline": "20261224-retrieval-01",
+  "request_cap": 57,
+  "automatic_retries": 0,
+  "embedding": {
+    "dimension": 2560,
+    "rows": 3109,
+    "commit": "85c5d93cbd049c4bd0679c36fd1ddcae8c37b642",
+    "fingerprint": "4d5c5252f12e1b4b1d0c160ee4db46586629294f9297c8b83a9db298c2a11ad0",
+    "model": "kinfra-text-embedding-4b"
+  },
+  "tools_sha256": {
+    "eval/tools/b02_live.py": "2c20dd926774dc6100b31893aa0a06b7ad79ec55902b6a7787752e09b50c5c5f",
+    "eval/tools/b02_retrieval.py": "c704c9b43a08dc69df8bc3ca19443d17aa3941a660611ee2087c4afa170c5748",
+    "eval/tools/b02_retrieval_summary.py": "2d557504efe8c05bc0f85bcf8064c502fa2df656775bb643c71f36969affd05a"
+  }
+}

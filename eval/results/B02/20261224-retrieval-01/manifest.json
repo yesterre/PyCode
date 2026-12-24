@@ -1,0 +1,17 @@
+{
+  "run": "20261224-retrieval-01",
+  "date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "workspace_head": "b0c0c308d3c0407832f456be601dd495290aa72e",
+  "pycode_reference": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "python": "3.12.9",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "baseline": "20261223-static-01",
+  "request_cap": 711,
+  "reference_policy": "provisional_codex_annotated",
+  "tools_sha256": {
+    "eval/tools/b02_live.py": "d0f74279ddc8b86a62d646e4845aab08167e87e4df43ea87890ce0ae94f94fca",
+    "eval/tools/b02_retrieval.py": "87709c03a4304706766844136e24f4149924a65a35ec914563dfaeb9d09dff7e",
+    "eval/tools/b02_retrieval_summary.py": "6322ef06f1b0ab0b00daaa40d7b4b202b0f61fcb78cd0eabbf3d77118ec703a3"
+  }
+}

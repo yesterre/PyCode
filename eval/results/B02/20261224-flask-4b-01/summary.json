@@ -1,0 +1,631 @@
+{
+  "questions": 8,
+  "necessary_units": 21,
+  "reviewed_questions": 1,
+  "label_status": "provisional_codex_annotated",
+  "groups": {
+    "A": {
+      "measured": 8,
+      "recall_at_6": 0.4375,
+      "visible_coverage": 0.4375,
+      "mrr_at_6": 0.3125,
+      "hit_at_1": 0.0,
+      "hit_at_3": 0.625,
+      "hit_at_6": 0.625,
+      "fuse_pack_ms": {
+        "p50": 20.7615,
+        "p95": 111.757
+      },
+      "render_ms": {
+        "p50": 0.15024997992441058,
+        "p95": 0.3695000195875764
+      },
+      "prompt_bytes": {
+        "p50": 22708.5,
+        "p95": 96930
+      },
+      "projected_input_bound": {
+        "p50": 35212.0,
+        "p95": 123470
+      },
+      "channels": {
+        "keyword": 8
+      },
+      "statuses": {
+        "ok": 6,
+        "degraded": 2
+      }
+    },
+    "B": {
+      "measured": 8,
+      "recall_at_6": 0.6875,
+      "visible_coverage": 0.5104166666666666,
+      "mrr_at_6": 0.5875,
+      "hit_at_1": 0.5,
+      "hit_at_3": 0.625,
+      "hit_at_6": 0.75,
+      "fuse_pack_ms": {
+        "p50": 3.1289999999999996,
+        "p95": 28.116
+      },
+      "render_ms": {
+        "p50": 0.061899947468191385,
+        "p95": 0.5091000348329544
+      },
+      "prompt_bytes": {
+        "p50": 9198.0,
+        "p95": 95995
+      },
+      "projected_input_bound": {
+        "p50": 17415.0,
+        "p95": 114222
+      },
+      "channels": {
+        "vector": 8
+      },
+      "statuses": {
+        "ok": 8
+      }
+    },
+    "C": {
+      "measured": 8,
+      "recall_at_6": 0.4375,
+      "visible_coverage": 0.4375,
+      "mrr_at_6": 0.3125,
+      "hit_at_1": 0.0,
+      "hit_at_3": 0.625,
+      "hit_at_6": 0.625,
+      "fuse_pack_ms": {
+        "p50": 67.723,
+        "p95": 100.078
+      },
+      "render_ms": {
+        "p50": 0.23455003974959254,
+        "p95": 0.5402000388130546
+      },
+      "prompt_bytes": {
+        "p50": 25761.0,
+        "p95": 93562
+      },
+      "projected_input_bound": {
+        "p50": 39549.5,
+        "p95": 121465
+      },
+      "channels": {
+        "keyword": 8,
+        "graph": 3
+      },
+      "statuses": {
+        "degraded": 8
+      }
+    },
+    "D": {
+      "measured": 8,
+      "recall_at_6": 0.5625,
+      "visible_coverage": 0.5625,
+      "mrr_at_6": 0.5208333333333334,
+      "hit_at_1": 0.375,
+      "hit_at_3": 0.625,
+      "hit_at_6": 0.75,
+      "fuse_pack_ms": {
+        "p50": 16.4735,
+        "p95": 132.616
+      },
+      "render_ms": {
+        "p50": 0.12790004257112741,
+        "p95": 0.5599999567493796
+      },
+      "prompt_bytes": {
+        "p50": 33451.5,
+        "p95": 92586
+      },
+      "projected_input_bound": {
+        "p50": 48872.0,
+        "p95": 118673
+      },
+      "channels": {
+        "keyword": 8,
+        "vector": 4
+      },
+      "statuses": {
+        "ok": 6,
+        "degraded": 2
+      }
+    },
+    "E": {
+      "measured": 8,
+      "recall_at_6": 0.5625,
+      "visible_coverage": 0.5625,
+      "mrr_at_6": 0.5208333333333334,
+      "hit_at_1": 0.375,
+      "hit_at_3": 0.625,
+      "hit_at_6": 0.75,
+      "fuse_pack_ms": {
+        "p50": 29.796,
+        "p95": 116.609
+      },
+      "render_ms": {
+        "p50": 0.3113499842584133,
+        "p95": 0.4019000334665179
+      },
+      "prompt_bytes": {
+        "p50": 35791.0,
+        "p95": 98280
+      },
+      "projected_input_bound": {
+        "p50": 51775.5,
+        "p95": 125106
+      },
+      "channels": {
+        "keyword": 8,
+        "vector": 4,
+        "graph": 2
+      },
+      "statuses": {
+        "degraded": 8
+      }
+    }
+  },
+  "paired": {
+    "B-A": {
+      "n": 8,
+      "mean_recall_difference": 0.25,
+      "wins": 5,
+      "ties": 1,
+      "losses": 2
+    },
+    "C-A": {
+      "n": 8,
+      "mean_recall_difference": 0.0,
+      "wins": 0,
+      "ties": 8,
+      "losses": 0
+    },
+    "D-A": {
+      "n": 8,
+      "mean_recall_difference": 0.125,
+      "wins": 1,
+      "ties": 7,
+      "losses": 0
+    },
+    "E-D": {
+      "n": 8,
+      "mean_recall_difference": 0.0,
+      "wins": 0,
+      "ties": 8,
+      "losses": 0
+    }
+  },
+  "common_vector_subset": {
+    "n": 8,
+    "groups": {
+      "A": {
+        "measured": 8,
+        "recall_at_6": 0.4375,
+        "visible_coverage": 0.4375,
+        "mrr_at_6": 0.3125,
+        "hit_at_1": 0.0,
+        "hit_at_3": 0.625,
+        "hit_at_6": 0.625,
+        "fuse_pack_ms": {
+          "p50": 20.7615,
+          "p95": 111.757
+        },
+        "render_ms": {
+          "p50": 0.15024997992441058,
+          "p95": 0.3695000195875764
+        },
+        "prompt_bytes": {
+          "p50": 22708.5,
+          "p95": 96930
+        },
+        "projected_input_bound": {
+          "p50": 35212.0,
+          "p95": 123470
+        },
+        "channels": {
+          "keyword": 8
+        },
+        "statuses": {
+          "ok": 6,
+          "degraded": 2
+        }
+      },
+      "B": {
+        "measured": 8,
+        "recall_at_6": 0.6875,
+        "visible_coverage": 0.5104166666666666,
+        "mrr_at_6": 0.5875,
+        "hit_at_1": 0.5,
+        "hit_at_3": 0.625,
+        "hit_at_6": 0.75,
+        "fuse_pack_ms": {
+          "p50": 3.1289999999999996,
+          "p95": 28.116
+        },
+        "render_ms": {
+          "p50": 0.061899947468191385,
+          "p95": 0.5091000348329544
+        },
+        "prompt_bytes": {
+          "p50": 9198.0,
+          "p95": 95995
+        },
+        "projected_input_bound": {
+          "p50": 17415.0,
+          "p95": 114222
+        },
+        "channels": {
+          "vector": 8
+        },
+        "statuses": {
+          "ok": 8
+        }
+      },
+      "C": {
+        "measured": 8,
+        "recall_at_6": 0.4375,
+        "visible_coverage": 0.4375,
+        "mrr_at_6": 0.3125,
+        "hit_at_1": 0.0,
+        "hit_at_3": 0.625,
+        "hit_at_6": 0.625,
+        "fuse_pack_ms": {
+          "p50": 67.723,
+          "p95": 100.078
+        },
+        "render_ms": {
+          "p50": 0.23455003974959254,
+          "p95": 0.5402000388130546
+        },
+        "prompt_bytes": {
+          "p50": 25761.0,
+          "p95": 93562
+        },
+        "projected_input_bound": {
+          "p50": 39549.5,
+          "p95": 121465
+        },
+        "channels": {
+          "keyword": 8,
+          "graph": 3
+        },
+        "statuses": {
+          "degraded": 8
+        }
+      },
+      "D": {
+        "measured": 8,
+        "recall_at_6": 0.5625,
+        "visible_coverage": 0.5625,
+        "mrr_at_6": 0.5208333333333334,
+        "hit_at_1": 0.375,
+        "hit_at_3": 0.625,
+        "hit_at_6": 0.75,
+        "fuse_pack_ms": {
+          "p50": 16.4735,
+          "p95": 132.616
+        },
+        "render_ms": {
+          "p50": 0.12790004257112741,
+          "p95": 0.5599999567493796
+        },
+        "prompt_bytes": {
+          "p50": 33451.5,
+          "p95": 92586
+        },
+        "projected_input_bound": {
+          "p50": 48872.0,
+          "p95": 118673
+        },
+        "channels": {
+          "keyword": 8,
+          "vector": 4
+        },
+        "statuses": {
+          "ok": 6,
+          "degraded": 2
+        }
+      },
+      "E": {
+        "measured": 8,
+        "recall_at_6": 0.5625,
+        "visible_coverage": 0.5625,
+        "mrr_at_6": 0.5208333333333334,
+        "hit_at_1": 0.375,
+        "hit_at_3": 0.625,
+        "hit_at_6": 0.75,
+        "fuse_pack_ms": {
+          "p50": 29.796,
+          "p95": 116.609
+        },
+        "render_ms": {
+          "p50": 0.3113499842584133,
+          "p95": 0.4019000334665179
+        },
+        "prompt_bytes": {
+          "p50": 35791.0,
+          "p95": 98280
+        },
+        "projected_input_bound": {
+          "p50": 51775.5,
+          "p95": 125106
+        },
+        "channels": {
+          "keyword": 8,
+          "vector": 4,
+          "graph": 2
+        },
+        "statuses": {
+          "degraded": 8
+        }
+      }
+    },
+    "paired": {
+      "B-A": {
+        "n": 8,
+        "mean_recall_difference": 0.25,
+        "wins": 5,
+        "ties": 1,
+        "losses": 2
+      },
+      "C-A": {
+        "n": 8,
+        "mean_recall_difference": 0.0,
+        "wins": 0,
+        "ties": 8,
+        "losses": 0
+      },
+      "D-A": {
+        "n": 8,
+        "mean_recall_difference": 0.125,
+        "wins": 1,
+        "ties": 7,
+        "losses": 0
+      },
+      "E-D": {
+        "n": 8,
+        "mean_recall_difference": 0.0,
+        "wins": 0,
+        "ties": 8,
+        "losses": 0
+      }
+    }
+  },
+  "by_repo": {
+    "flask": {
+      "groups": {
+        "A": {
+          "measured": 8,
+          "recall_at_6": 0.4375,
+          "visible_coverage": 0.4375,
+          "mrr_at_6": 0.3125,
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.625,
+          "hit_at_6": 0.625,
+          "fuse_pack_ms": {
+            "p50": 20.7615,
+            "p95": 111.757
+          },
+          "render_ms": {
+            "p50": 0.15024997992441058,
+            "p95": 0.3695000195875764
+          },
+          "prompt_bytes": {
+            "p50": 22708.5,
+            "p95": 96930
+          },
+          "projected_input_bound": {
+            "p50": 35212.0,
+            "p95": 123470
+          },
+          "channels": {
+            "keyword": 8
+          },
+          "statuses": {
+            "ok": 6,
+            "degraded": 2
+          }
+        },
+        "B": {
+          "measured": 8,
+          "recall_at_6": 0.6875,
+          "visible_coverage": 0.5104166666666666,
+          "mrr_at_6": 0.5875,
+          "hit_at_1": 0.5,
+          "hit_at_3": 0.625,
+          "hit_at_6": 0.75,
+          "fuse_pack_ms": {
+            "p50": 3.1289999999999996,
+            "p95": 28.116
+          },
+          "render_ms": {
+            "p50": 0.061899947468191385,
+            "p95": 0.5091000348329544
+          },
+          "prompt_bytes": {
+            "p50": 9198.0,
+            "p95": 95995
+          },
+          "projected_input_bound": {
+            "p50": 17415.0,
+            "p95": 114222
+          },
+          "channels": {
+            "vector": 8
+          },
+          "statuses": {
+            "ok": 8
+          }
+        },
+        "C": {
+          "measured": 8,
+          "recall_at_6": 0.4375,
+          "visible_coverage": 0.4375,
+          "mrr_at_6": 0.3125,
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.625,
+          "hit_at_6": 0.625,
+          "fuse_pack_ms": {
+            "p50": 67.723,
+            "p95": 100.078
+          },
+          "render_ms": {
+            "p50": 0.23455003974959254,
+            "p95": 0.5402000388130546
+          },
+          "prompt_bytes": {
+            "p50": 25761.0,
+            "p95": 93562
+          },
+          "projected_input_bound": {
+            "p50": 39549.5,
+            "p95": 121465
+          },
+          "channels": {
+            "keyword": 8,
+            "graph": 3
+          },
+          "statuses": {
+            "degraded": 8
+          }
+        },
+        "D": {
+          "measured": 8,
+          "recall_at_6": 0.5625,
+          "visible_coverage": 0.5625,
+          "mrr_at_6": 0.5208333333333334,
+          "hit_at_1": 0.375,
+          "hit_at_3": 0.625,
+          "hit_at_6": 0.75,
+          "fuse_pack_ms": {
+            "p50": 16.4735,
+            "p95": 132.616
+          },
+          "render_ms": {
+            "p50": 0.12790004257112741,
+            "p95": 0.5599999567493796
+          },
+          "prompt_bytes": {
+            "p50": 33451.5,
+            "p95": 92586
+          },
+          "projected_input_bound": {
+            "p50": 48872.0,
+            "p95": 118673
+          },
+          "channels": {
+            "keyword": 8,
+            "vector": 4
+          },
+          "statuses": {
+            "ok": 6,
+            "degraded": 2
+          }
+        },
+        "E": {
+          "measured": 8,
+          "recall_at_6": 0.5625,
+          "visible_coverage": 0.5625,
+          "mrr_at_6": 0.5208333333333334,
+          "hit_at_1": 0.375,
+          "hit_at_3": 0.625,
+          "hit_at_6": 0.75,
+          "fuse_pack_ms": {
+            "p50": 29.796,
+            "p95": 116.609
+          },
+          "render_ms": {
+            "p50": 0.3113499842584133,
+            "p95": 0.4019000334665179
+          },
+          "prompt_bytes": {
+            "p50": 35791.0,
+            "p95": 98280
+          },
+          "projected_input_bound": {
+            "p50": 51775.5,
+            "p95": 125106
+          },
+          "channels": {
+            "keyword": 8,
+            "vector": 4,
+            "graph": 2
+          },
+          "statuses": {
+            "degraded": 8
+          }
+        }
+      },
+      "paired": {
+        "B-A": {
+          "n": 8,
+          "mean_recall_difference": 0.25,
+          "wins": 5,
+          "ties": 1,
+          "losses": 2
+        },
+        "C-A": {
+          "n": 8,
+          "mean_recall_difference": 0.0,
+          "wins": 0,
+          "ties": 8,
+          "losses": 0
+        },
+        "D-A": {
+          "n": 8,
+          "mean_recall_difference": 0.125,
+          "wins": 1,
+          "ties": 7,
+          "losses": 0
+        },
+        "E-D": {
+          "n": 8,
+          "mean_recall_difference": 0.0,
+          "wins": 0,
+          "ties": 8,
+          "losses": 0
+        }
+      }
+    }
+  },
+  "replay": {
+    "vector_attempted": 2,
+    "vector_selected": 2,
+    "skipped": {
+      "exact_symbol": 6
+    },
+    "diagnostics": {
+      "graph_relations_unknown": 4,
+      "graph_expansion_limited": 5,
+      "evidence_budget_limited": 1
+    },
+    "cached_retrieval_ms": {
+      "p50": 1309.5810000000001,
+      "p95": 3219.262
+    }
+  },
+  "cost": {
+    "embedding_attempts": 57,
+    "reported_usage_requests": 57,
+    "prompt_tokens": 143493,
+    "total_tokens": 143493,
+    "failures": {},
+    "known_failure_http_status": {},
+    "generation_calls": 0
+  },
+  "shared_candidate_ms": {
+    "lexical": {
+      "p50": 1292.8892000345513,
+      "p95": 3252.4474998936057
+    },
+    "cosine": {
+      "p50": 658.6263500503264,
+      "p95": 1062.7380999503657
+    },
+    "embedding_request": {
+      "p50": 463.77765003126115,
+      "p95": 479.2648999718949
+    }
+  }
+}

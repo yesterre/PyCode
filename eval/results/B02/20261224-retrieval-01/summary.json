@@ -1,0 +1,748 @@
+{
+  "questions": 32,
+  "necessary_units": 71,
+  "reviewed_questions": 9,
+  "label_status": "provisional_codex_annotated",
+  "groups": {
+    "A": {
+      "measured": 32,
+      "recall_at_6": 0.3854166666666667,
+      "visible_coverage": 0.3854166666666667,
+      "mrr_at_6": 0.29010416666666666,
+      "hit_at_1": 0.15625,
+      "hit_at_3": 0.40625,
+      "hit_at_6": 0.46875,
+      "fuse_pack_ms": {
+        "p50": 29.0345,
+        "p95": 371.085
+      },
+      "render_ms": {
+        "p50": 0.16644998686388135,
+        "p95": 0.5591999506577849
+      },
+      "prompt_bytes": {
+        "p50": 14474.5,
+        "p95": 96930
+      },
+      "projected_input_bound": {
+        "p50": 23878.5,
+        "p95": 117086
+      },
+      "channels": {
+        "keyword": 32
+      },
+      "statuses": {
+        "ok": 27,
+        "degraded": 5
+      }
+    },
+    "B": {
+      "measured": 0,
+      "fuse_pack_ms": null,
+      "render_ms": null,
+      "prompt_bytes": null,
+      "projected_input_bound": null,
+      "channels": {},
+      "statuses": {}
+    },
+    "C": {
+      "measured": 32,
+      "recall_at_6": 0.3854166666666667,
+      "visible_coverage": 0.3854166666666667,
+      "mrr_at_6": 0.2875,
+      "hit_at_1": 0.15625,
+      "hit_at_3": 0.375,
+      "hit_at_6": 0.46875,
+      "fuse_pack_ms": {
+        "p50": 202.267,
+        "p95": 1705.426
+      },
+      "render_ms": {
+        "p50": 0.3640999784693122,
+        "p95": 1.1651000240817666
+      },
+      "prompt_bytes": {
+        "p50": 18234.0,
+        "p95": 93562
+      },
+      "projected_input_bound": {
+        "p50": 30069.5,
+        "p95": 122067
+      },
+      "channels": {
+        "keyword": 32,
+        "graph": 10
+      },
+      "statuses": {
+        "degraded": 32
+      }
+    },
+    "D": {
+      "measured": 0,
+      "fuse_pack_ms": null,
+      "render_ms": null,
+      "prompt_bytes": null,
+      "projected_input_bound": null,
+      "channels": {},
+      "statuses": {}
+    },
+    "E": {
+      "measured": 0,
+      "fuse_pack_ms": null,
+      "render_ms": null,
+      "prompt_bytes": null,
+      "projected_input_bound": null,
+      "channels": {},
+      "statuses": {}
+    }
+  },
+  "paired": {
+    "B-A": {
+      "n": 0,
+      "mean_recall_difference": null,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0
+    },
+    "C-A": {
+      "n": 32,
+      "mean_recall_difference": 0.0,
+      "wins": 0,
+      "ties": 32,
+      "losses": 0
+    },
+    "D-A": {
+      "n": 0,
+      "mean_recall_difference": null,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0
+    },
+    "E-D": {
+      "n": 0,
+      "mean_recall_difference": null,
+      "wins": 0,
+      "ties": 0,
+      "losses": 0
+    }
+  },
+  "common_vector_subset": {
+    "n": 0,
+    "groups": {
+      "A": {
+        "measured": 0,
+        "fuse_pack_ms": null,
+        "render_ms": null,
+        "prompt_bytes": null,
+        "projected_input_bound": null,
+        "channels": {},
+        "statuses": {}
+      },
+      "B": {
+        "measured": 0,
+        "fuse_pack_ms": null,
+        "render_ms": null,
+        "prompt_bytes": null,
+        "projected_input_bound": null,
+        "channels": {},
+        "statuses": {}
+      },
+      "C": {
+        "measured": 0,
+        "fuse_pack_ms": null,
+        "render_ms": null,
+        "prompt_bytes": null,
+        "projected_input_bound": null,
+        "channels": {},
+        "statuses": {}
+      },
+      "D": {
+        "measured": 0,
+        "fuse_pack_ms": null,
+        "render_ms": null,
+        "prompt_bytes": null,
+        "projected_input_bound": null,
+        "channels": {},
+        "statuses": {}
+      },
+      "E": {
+        "measured": 0,
+        "fuse_pack_ms": null,
+        "render_ms": null,
+        "prompt_bytes": null,
+        "projected_input_bound": null,
+        "channels": {},
+        "statuses": {}
+      }
+    },
+    "paired": {
+      "B-A": {
+        "n": 0,
+        "mean_recall_difference": null,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0
+      },
+      "C-A": {
+        "n": 0,
+        "mean_recall_difference": null,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0
+      },
+      "D-A": {
+        "n": 0,
+        "mean_recall_difference": null,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0
+      },
+      "E-D": {
+        "n": 0,
+        "mean_recall_difference": null,
+        "wins": 0,
+        "ties": 0,
+        "losses": 0
+      }
+    }
+  },
+  "by_repo": {
+    "flask": {
+      "groups": {
+        "A": {
+          "measured": 8,
+          "recall_at_6": 0.4375,
+          "visible_coverage": 0.4375,
+          "mrr_at_6": 0.3125,
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.625,
+          "hit_at_6": 0.625,
+          "fuse_pack_ms": {
+            "p50": 13.006,
+            "p95": 371.085
+          },
+          "render_ms": {
+            "p50": 0.20319997565820813,
+            "p95": 1.5098999720066786
+          },
+          "prompt_bytes": {
+            "p50": 22708.5,
+            "p95": 96930
+          },
+          "projected_input_bound": {
+            "p50": 35212.0,
+            "p95": 123470
+          },
+          "channels": {
+            "keyword": 8
+          },
+          "statuses": {
+            "ok": 6,
+            "degraded": 2
+          }
+        },
+        "B": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        },
+        "C": {
+          "measured": 8,
+          "recall_at_6": 0.4375,
+          "visible_coverage": 0.4375,
+          "mrr_at_6": 0.3125,
+          "hit_at_1": 0.0,
+          "hit_at_3": 0.625,
+          "hit_at_6": 0.625,
+          "fuse_pack_ms": {
+            "p50": 31.802500000000002,
+            "p95": 727.816
+          },
+          "render_ms": {
+            "p50": 0.39730005664750934,
+            "p95": 1.858699950389564
+          },
+          "prompt_bytes": {
+            "p50": 25761.0,
+            "p95": 93562
+          },
+          "projected_input_bound": {
+            "p50": 39549.5,
+            "p95": 121465
+          },
+          "channels": {
+            "keyword": 8,
+            "graph": 3
+          },
+          "statuses": {
+            "degraded": 8
+          }
+        },
+        "D": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        },
+        "E": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        }
+      },
+      "paired": {
+        "B-A": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        },
+        "C-A": {
+          "n": 8,
+          "mean_recall_difference": 0.0,
+          "wins": 0,
+          "ties": 8,
+          "losses": 0
+        },
+        "D-A": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        },
+        "E-D": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    },
+    "pytest": {
+      "groups": {
+        "A": {
+          "measured": 8,
+          "recall_at_6": 0.5,
+          "visible_coverage": 0.5,
+          "mrr_at_6": 0.3541666666666667,
+          "hit_at_1": 0.25,
+          "hit_at_3": 0.5,
+          "hit_at_6": 0.5,
+          "fuse_pack_ms": {
+            "p50": 66.3655,
+            "p95": 141.146
+          },
+          "render_ms": {
+            "p50": 0.23434998001903296,
+            "p95": 0.46609994024038315
+          },
+          "prompt_bytes": {
+            "p50": 8800.0,
+            "p95": 15384
+          },
+          "projected_input_bound": {
+            "p50": 17316.5,
+            "p95": 28056
+          },
+          "channels": {
+            "keyword": 8
+          },
+          "statuses": {
+            "ok": 8
+          }
+        },
+        "B": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        },
+        "C": {
+          "measured": 8,
+          "recall_at_6": 0.5,
+          "visible_coverage": 0.5,
+          "mrr_at_6": 0.34375,
+          "hit_at_1": 0.25,
+          "hit_at_3": 0.375,
+          "hit_at_6": 0.5,
+          "fuse_pack_ms": {
+            "p50": 215.5555,
+            "p95": 1705.426
+          },
+          "render_ms": {
+            "p50": 0.5782999796792865,
+            "p95": 1.1651000240817666
+          },
+          "prompt_bytes": {
+            "p50": 12584.0,
+            "p95": 86662
+          },
+          "projected_input_bound": {
+            "p50": 22978.5,
+            "p95": 122067
+          },
+          "channels": {
+            "keyword": 8,
+            "graph": 3
+          },
+          "statuses": {
+            "degraded": 8
+          }
+        },
+        "D": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        },
+        "E": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        }
+      },
+      "paired": {
+        "B-A": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        },
+        "C-A": {
+          "n": 8,
+          "mean_recall_difference": 0.0,
+          "wins": 0,
+          "ties": 8,
+          "losses": 0
+        },
+        "D-A": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        },
+        "E-D": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    },
+    "sqlfluff": {
+      "groups": {
+        "A": {
+          "measured": 8,
+          "recall_at_6": 0.25,
+          "visible_coverage": 0.25,
+          "mrr_at_6": 0.15,
+          "hit_at_1": 0.125,
+          "hit_at_3": 0.125,
+          "hit_at_6": 0.25,
+          "fuse_pack_ms": {
+            "p50": 24.110500000000002,
+            "p95": 426.888
+          },
+          "render_ms": {
+            "p50": 0.22079999325796962,
+            "p95": 0.44490001164376736
+          },
+          "prompt_bytes": {
+            "p50": 23210.5,
+            "p95": 97103
+          },
+          "projected_input_bound": {
+            "p50": 31957.0,
+            "p95": 117086
+          },
+          "channels": {
+            "keyword": 8
+          },
+          "statuses": {
+            "ok": 6,
+            "degraded": 2
+          }
+        },
+        "B": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        },
+        "C": {
+          "measured": 8,
+          "recall_at_6": 0.25,
+          "visible_coverage": 0.25,
+          "mrr_at_6": 0.15,
+          "hit_at_1": 0.125,
+          "hit_at_3": 0.125,
+          "hit_at_6": 0.25,
+          "fuse_pack_ms": {
+            "p50": 152.293,
+            "p95": 756.121
+          },
+          "render_ms": {
+            "p50": 0.2649499801918864,
+            "p95": 0.5787999834865332
+          },
+          "prompt_bytes": {
+            "p50": 28007.5,
+            "p95": 98264
+          },
+          "projected_input_bound": {
+            "p50": 38173.0,
+            "p95": 118690
+          },
+          "channels": {
+            "keyword": 8,
+            "graph": 1
+          },
+          "statuses": {
+            "degraded": 8
+          }
+        },
+        "D": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        },
+        "E": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        }
+      },
+      "paired": {
+        "B-A": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        },
+        "C-A": {
+          "n": 8,
+          "mean_recall_difference": 0.0,
+          "wins": 0,
+          "ties": 8,
+          "losses": 0
+        },
+        "D-A": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        },
+        "E-D": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    },
+    "xarray": {
+      "groups": {
+        "A": {
+          "measured": 8,
+          "recall_at_6": 0.3541666666666667,
+          "visible_coverage": 0.3541666666666667,
+          "mrr_at_6": 0.34375,
+          "hit_at_1": 0.25,
+          "hit_at_3": 0.375,
+          "hit_at_6": 0.5,
+          "fuse_pack_ms": {
+            "p50": 76.8485,
+            "p95": 150.641
+          },
+          "render_ms": {
+            "p50": 0.12809998588636518,
+            "p95": 0.5591999506577849
+          },
+          "prompt_bytes": {
+            "p50": 13984.5,
+            "p95": 31619
+          },
+          "projected_input_bound": {
+            "p50": 22987.0,
+            "p95": 41286
+          },
+          "channels": {
+            "keyword": 8
+          },
+          "statuses": {
+            "ok": 7,
+            "degraded": 1
+          }
+        },
+        "B": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        },
+        "C": {
+          "measured": 8,
+          "recall_at_6": 0.3541666666666667,
+          "visible_coverage": 0.3541666666666667,
+          "mrr_at_6": 0.34375,
+          "hit_at_1": 0.25,
+          "hit_at_3": 0.375,
+          "hit_at_6": 0.5,
+          "fuse_pack_ms": {
+            "p50": 234.8865,
+            "p95": 4057.108
+          },
+          "render_ms": {
+            "p50": 0.33650000113993883,
+            "p95": 0.47829991672188044
+          },
+          "prompt_bytes": {
+            "p50": 20438.5,
+            "p95": 93046
+          },
+          "projected_input_bound": {
+            "p50": 30629.0,
+            "p95": 130192
+          },
+          "channels": {
+            "keyword": 8,
+            "graph": 3
+          },
+          "statuses": {
+            "degraded": 8
+          }
+        },
+        "D": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        },
+        "E": {
+          "measured": 0,
+          "fuse_pack_ms": null,
+          "render_ms": null,
+          "prompt_bytes": null,
+          "projected_input_bound": null,
+          "channels": {},
+          "statuses": {}
+        }
+      },
+      "paired": {
+        "B-A": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        },
+        "C-A": {
+          "n": 8,
+          "mean_recall_difference": 0.0,
+          "wins": 0,
+          "ties": 8,
+          "losses": 0
+        },
+        "D-A": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        },
+        "E-D": {
+          "n": 0,
+          "mean_recall_difference": null,
+          "wins": 0,
+          "ties": 0,
+          "losses": 0
+        }
+      }
+    }
+  },
+  "replay": {
+    "vector_attempted": 4,
+    "vector_selected": 0,
+    "skipped": {
+      "exact_symbol": 28
+    },
+    "diagnostics": {
+      "graph_relations_unknown": 26,
+      "vector_artifact_unavailable": 4,
+      "graph_expansion_limited": 23,
+      "evidence_budget_limited": 6
+    },
+    "cached_retrieval_ms": {
+      "p50": 8468.698499999999,
+      "p95": 29766.551
+    }
+  },
+  "cost": {
+    "embedding_attempts": 124,
+    "reported_usage_requests": 121,
+    "prompt_tokens": 446077,
+    "total_tokens": 446077,
+    "failures": {
+      "embedding_invalid_input": 3
+    },
+    "known_failure_http_status": {
+      "402": 1
+    },
+    "generation_calls": 0
+  },
+  "shared_candidate_ms": {
+    "lexical": {
+      "p50": 7247.3034000140615,
+      "p95": 30981.946600019
+    },
+    "cosine": null,
+    "embedding_request": null
+  }
+}
