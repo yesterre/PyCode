@@ -1,0 +1,31 @@
+{
+  "run": "20261224-b03-01",
+  "date": "2026-12-24",
+  "timezone": "Asia/Shanghai",
+  "pycode_reference": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "working_head_at_report": "29febc027ccc70a60aa9c2e4748e5bfc1f0ce782",
+  "python": "3.12.9",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "docker_vm": {
+    "logical_cpus": 12,
+    "memory_bytes": 8169078784
+  },
+  "isolated_network": true,
+  "backend_image_id": "sha256:035273d9f911d0a74d1b7543bceeb95584224fa71100e4f2ef56b9d2873d53af",
+  "worker_pool": "prefork",
+  "worker_concurrency": [
+    1,
+    2,
+    4
+  ],
+  "accounts": 24,
+  "external_model_calls": 0,
+  "tools_sha256": {
+    "eval/tools/b03_confirm.py": "1a359bbca933056bc8ccde75e68742ef141bd5170e4722d5ad18632a09d208b7",
+    "eval/tools/b03_fixture.py": "5eea50d3259da99dc05374f0c7560d09de7369916717d3d999d417db8d1f04bb",
+    "eval/tools/b03_load.py": "b64bd1ebbaee4d8ddc309cddd8c68b206c12b5486a1e0fbf0623fb1007e7cbed",
+    "eval/tools/b03_monitor.py": "5b75bc09e5b81e7cbf5725282dbc783c98c4a23c850a2a3f975dbbeebca15843",
+    "eval/tools/b03_stack.py": "758d174cade098737ca72c1b8774624281d369bf4d18e77bd279ccfe9b33d1e8",
+    "eval/tools/b03_summary.py": "d765f4e0a70c4c44975cdd4a30d2abbf6c72a9a3241727d64546c1120def7231"
+  }
+}

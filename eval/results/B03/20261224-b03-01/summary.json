@@ -1,0 +1,5904 @@
+{
+  "run": "20261224-b03-01",
+  "reference": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "read": {
+    "1": {
+      "rounds": [
+        {
+          "concurrency": 1,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 56.00833333333333,
+          "groups": {
+            "graph": {
+              "n": 1344,
+              "p50_ms": 12.540000025182962,
+              "p95_ms": 17.85950001794845,
+              "statuses": {
+                "200": 1344
+              }
+            },
+            "history": {
+              "n": 2016,
+              "p50_ms": 10.748200002126396,
+              "p95_ms": 54.75559993647039,
+              "statuses": {
+                "200": 2016
+              }
+            },
+            "projects": {
+              "n": 2017,
+              "p50_ms": 10.625700000673532,
+              "p95_ms": 54.50229998677969,
+              "statuses": {
+                "200": 2017
+              }
+            },
+            "task": {
+              "n": 1344,
+              "p50_ms": 10.02909999806434,
+              "p95_ms": 53.729299921542406,
+              "statuses": {
+                "200": 1344
+              }
+            }
+          },
+          "statuses": {
+            "200": 6721
+          }
+        },
+        {
+          "concurrency": 1,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 56.36666666666667,
+          "groups": {
+            "graph": {
+              "n": 1354,
+              "p50_ms": 12.930499971844256,
+              "p95_ms": 18.2368999812752,
+              "statuses": {
+                "200": 1354
+              }
+            },
+            "history": {
+              "n": 2030,
+              "p50_ms": 10.950800031423569,
+              "p95_ms": 54.64599991682917,
+              "statuses": {
+                "200": 2030
+              }
+            },
+            "projects": {
+              "n": 2028,
+              "p50_ms": 10.825900011695921,
+              "p95_ms": 53.87409997638315,
+              "statuses": {
+                "200": 2028
+              }
+            },
+            "task": {
+              "n": 1352,
+              "p50_ms": 9.840800077654421,
+              "p95_ms": 53.81149996537715,
+              "statuses": {
+                "200": 1352
+              }
+            }
+          },
+          "statuses": {
+            "200": 6764
+          }
+        },
+        {
+          "concurrency": 1,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 56.975,
+          "groups": {
+            "graph": {
+              "n": 1368,
+              "p50_ms": 12.993999989703298,
+              "p95_ms": 17.841099994257092,
+              "statuses": {
+                "200": 1368
+              }
+            },
+            "history": {
+              "n": 2050,
+              "p50_ms": 10.9148999908939,
+              "p95_ms": 54.94960001669824,
+              "statuses": {
+                "200": 2050
+              }
+            },
+            "projects": {
+              "n": 2051,
+              "p50_ms": 10.676900041289628,
+              "p95_ms": 54.05070004053414,
+              "statuses": {
+                "200": 2051
+              }
+            },
+            "task": {
+              "n": 1368,
+              "p50_ms": 9.982199990190566,
+              "p95_ms": 53.82919998373836,
+              "statuses": {
+                "200": 1368
+              }
+            }
+          },
+          "statuses": {
+            "200": 6837
+          }
+        }
+      ],
+      "median_rps": 56.36666666666667,
+      "pooled_latency": {
+        "n": 20322,
+        "p50_ms": 11.217200080864131,
+        "p95_ms": 53.53639996610582
+      },
+      "pooled_by_endpoint": {
+        "graph": {
+          "n": 4066,
+          "p50_ms": 12.83530006185174,
+          "p95_ms": 17.95850007329136
+        },
+        "history": {
+          "n": 6096,
+          "p50_ms": 10.86609996855259,
+          "p95_ms": 54.75559993647039
+        },
+        "projects": {
+          "n": 6096,
+          "p50_ms": 10.706000030040741,
+          "p95_ms": 54.14709995966405
+        },
+        "task": {
+          "n": 4064,
+          "p50_ms": 9.961900068446994,
+          "p95_ms": 53.81149996537715
+        }
+      },
+      "total_requests": 20322,
+      "non_200": 0,
+      "max_db_checked_out": 1,
+      "peak_backend_rss_bytes": 197812224
+    },
+    "5": {
+      "rounds": [
+        {
+          "concurrency": 5,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 98.275,
+          "groups": {
+            "graph": {
+              "n": 2358,
+              "p50_ms": 42.11769998073578,
+              "p95_ms": 67.54799990449101,
+              "statuses": {
+                "200": 2358
+              }
+            },
+            "history": {
+              "n": 3539,
+              "p50_ms": 53.5662000766024,
+              "p95_ms": 79.1602999670431,
+              "statuses": {
+                "200": 3539
+              }
+            },
+            "projects": {
+              "n": 3538,
+              "p50_ms": 60.76670007314533,
+              "p95_ms": 83.73119996394962,
+              "statuses": {
+                "200": 3538
+              }
+            },
+            "task": {
+              "n": 2358,
+              "p50_ms": 68.77310003619641,
+              "p95_ms": 85.02820006106049,
+              "statuses": {
+                "200": 2358
+              }
+            }
+          },
+          "statuses": {
+            "200": 11793
+          }
+        },
+        {
+          "concurrency": 5,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 93.86666666666666,
+          "groups": {
+            "graph": {
+              "n": 2254,
+              "p50_ms": 45.735000050626695,
+              "p95_ms": 72.93049991130829,
+              "statuses": {
+                "200": 2254
+              }
+            },
+            "history": {
+              "n": 3378,
+              "p50_ms": 55.01080001704395,
+              "p95_ms": 81.48409996647388,
+              "statuses": {
+                "200": 3378
+              }
+            },
+            "projects": {
+              "n": 3378,
+              "p50_ms": 63.23949992656708,
+              "p95_ms": 85.63830005005002,
+              "statuses": {
+                "200": 3378
+              }
+            },
+            "task": {
+              "n": 2254,
+              "p50_ms": 71.4177000336349,
+              "p95_ms": 88.94409995991737,
+              "statuses": {
+                "200": 2254
+              }
+            }
+          },
+          "statuses": {
+            "200": 11264
+          }
+        },
+        {
+          "concurrency": 5,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 93.15,
+          "groups": {
+            "graph": {
+              "n": 2235,
+              "p50_ms": 46.78800003603101,
+              "p95_ms": 74.25029994919896,
+              "statuses": {
+                "200": 2235
+              }
+            },
+            "history": {
+              "n": 3354,
+              "p50_ms": 55.50110002513975,
+              "p95_ms": 83.22489995043725,
+              "statuses": {
+                "200": 3354
+              }
+            },
+            "projects": {
+              "n": 3354,
+              "p50_ms": 63.422300037927926,
+              "p95_ms": 86.52220002841204,
+              "statuses": {
+                "200": 3354
+              }
+            },
+            "task": {
+              "n": 2235,
+              "p50_ms": 71.57799997366965,
+              "p95_ms": 88.88900000602007,
+              "statuses": {
+                "200": 2235
+              }
+            }
+          },
+          "statuses": {
+            "200": 11178
+          }
+        }
+      ],
+      "median_rps": 93.86666666666666,
+      "pooled_latency": {
+        "n": 34235,
+        "p50_ms": 58.81810002028942,
+        "p95_ms": 84.0370999649167
+      },
+      "pooled_by_endpoint": {
+        "graph": {
+          "n": 6847,
+          "p50_ms": 44.825199991464615,
+          "p95_ms": 71.39019994065166
+        },
+        "history": {
+          "n": 10271,
+          "p50_ms": 54.70120010431856,
+          "p95_ms": 80.56460006628186
+        },
+        "projects": {
+          "n": 10270,
+          "p50_ms": 62.4457000521943,
+          "p95_ms": 85.1113999960944
+        },
+        "task": {
+          "n": 6847,
+          "p50_ms": 70.89739991351962,
+          "p95_ms": 88.16170005593449
+        }
+      },
+      "total_requests": 34235,
+      "non_200": 0,
+      "max_db_checked_out": 5,
+      "peak_backend_rss_bytes": 197812224
+    },
+    "10": {
+      "rounds": [
+        {
+          "concurrency": 10,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 82.29166666666667,
+          "groups": {
+            "graph": {
+              "n": 1975,
+              "p50_ms": 136.0295000486076,
+              "p95_ms": 196.9002999830991,
+              "statuses": {
+                "200": 1975
+              }
+            },
+            "history": {
+              "n": 2961,
+              "p50_ms": 118.81480005104095,
+              "p95_ms": 152.23170001991093,
+              "statuses": {
+                "200": 2961
+              }
+            },
+            "projects": {
+              "n": 2963,
+              "p50_ms": 116.94029998034239,
+              "p95_ms": 152.3223000112921,
+              "statuses": {
+                "200": 2963
+              }
+            },
+            "task": {
+              "n": 1976,
+              "p50_ms": 108.06499992031604,
+              "p95_ms": 141.49619999807328,
+              "statuses": {
+                "200": 1976
+              }
+            }
+          },
+          "statuses": {
+            "200": 9875
+          }
+        },
+        {
+          "concurrency": 10,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 88.80833333333334,
+          "groups": {
+            "graph": {
+              "n": 2132,
+              "p50_ms": 122.8269999846816,
+              "p95_ms": 173.98029996547848,
+              "statuses": {
+                "200": 2132
+              }
+            },
+            "history": {
+              "n": 3195,
+              "p50_ms": 111.04800004977733,
+              "p95_ms": 140.95300005283207,
+              "statuses": {
+                "200": 3195
+              }
+            },
+            "projects": {
+              "n": 3198,
+              "p50_ms": 109.001399949193,
+              "p95_ms": 139.89089999813586,
+              "statuses": {
+                "200": 3198
+              }
+            },
+            "task": {
+              "n": 2132,
+              "p50_ms": 101.1409000493586,
+              "p95_ms": 130.28889999259263,
+              "statuses": {
+                "200": 2132
+              }
+            }
+          },
+          "statuses": {
+            "200": 10657
+          }
+        },
+        {
+          "concurrency": 10,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 83.49166666666666,
+          "groups": {
+            "graph": {
+              "n": 2003,
+              "p50_ms": 133.1969000166282,
+              "p95_ms": 188.89310001395643,
+              "statuses": {
+                "200": 2003
+              }
+            },
+            "history": {
+              "n": 3006,
+              "p50_ms": 116.31670000497252,
+              "p95_ms": 150.50970006268471,
+              "statuses": {
+                "200": 3006
+              }
+            },
+            "projects": {
+              "n": 3006,
+              "p50_ms": 115.7658000010997,
+              "p95_ms": 150.9624000173062,
+              "statuses": {
+                "200": 3006
+              }
+            },
+            "task": {
+              "n": 2004,
+              "p50_ms": 106.16709990426898,
+              "p95_ms": 140.69420006126165,
+              "statuses": {
+                "200": 2004
+              }
+            }
+          },
+          "statuses": {
+            "200": 10019
+          }
+        }
+      ],
+      "median_rps": 83.49166666666666,
+      "pooled_latency": {
+        "n": 30551,
+        "p50_ms": 115.46919995453209,
+        "p95_ms": 158.52840000297874
+      },
+      "pooled_by_endpoint": {
+        "graph": {
+          "n": 6110,
+          "p50_ms": 130.71049994323403,
+          "p95_ms": 187.62039998546243
+        },
+        "history": {
+          "n": 9162,
+          "p50_ms": 115.66550005227327,
+          "p95_ms": 147.98410004004836
+        },
+        "projects": {
+          "n": 9167,
+          "p50_ms": 114.05839992221445,
+          "p95_ms": 148.13310001045465
+        },
+        "task": {
+          "n": 6112,
+          "p50_ms": 104.63549999985844,
+          "p95_ms": 137.7878999337554
+        }
+      },
+      "total_requests": 30551,
+      "non_200": 0,
+      "max_db_checked_out": 8,
+      "peak_backend_rss_bytes": 197812224
+    },
+    "20": {
+      "rounds": [
+        {
+          "concurrency": 20,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 83.44166666666666,
+          "groups": {
+            "graph": {
+              "n": 2002,
+              "p50_ms": 338.41490000486374,
+              "p95_ms": 426.78790003992617,
+              "statuses": {
+                "200": 2002
+              }
+            },
+            "history": {
+              "n": 3004,
+              "p50_ms": 213.5138000594452,
+              "p95_ms": 270.4027999425307,
+              "statuses": {
+                "200": 3004
+              }
+            },
+            "projects": {
+              "n": 3005,
+              "p50_ms": 211.44879993516952,
+              "p95_ms": 267.69489992875606,
+              "statuses": {
+                "200": 3005
+              }
+            },
+            "task": {
+              "n": 2002,
+              "p50_ms": 200.04810008686036,
+              "p95_ms": 252.15810001827776,
+              "statuses": {
+                "200": 2002
+              }
+            }
+          },
+          "statuses": {
+            "200": 10013
+          }
+        },
+        {
+          "concurrency": 20,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 83.2,
+          "groups": {
+            "graph": {
+              "n": 1996,
+              "p50_ms": 338.34480005316436,
+              "p95_ms": 440.483299898915,
+              "statuses": {
+                "200": 1996
+              }
+            },
+            "history": {
+              "n": 2996,
+              "p50_ms": 213.31069990992546,
+              "p95_ms": 273.59800005797297,
+              "statuses": {
+                "200": 2996
+              }
+            },
+            "projects": {
+              "n": 2996,
+              "p50_ms": 209.91510001476854,
+              "p95_ms": 272.0096999546513,
+              "statuses": {
+                "200": 2996
+              }
+            },
+            "task": {
+              "n": 1996,
+              "p50_ms": 199.4088999927044,
+              "p95_ms": 258.9859999716282,
+              "statuses": {
+                "200": 1996
+              }
+            }
+          },
+          "statuses": {
+            "200": 9984
+          }
+        },
+        {
+          "concurrency": 20,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 85.13333333333334,
+          "groups": {
+            "graph": {
+              "n": 2044,
+              "p50_ms": 329.7969000414014,
+              "p95_ms": 429.5921000884846,
+              "statuses": {
+                "200": 2044
+              }
+            },
+            "history": {
+              "n": 3064,
+              "p50_ms": 208.26150011271238,
+              "p95_ms": 270.8662999793887,
+              "statuses": {
+                "200": 3064
+              }
+            },
+            "projects": {
+              "n": 3064,
+              "p50_ms": 205.18970000557601,
+              "p95_ms": 265.7729999627918,
+              "statuses": {
+                "200": 3064
+              }
+            },
+            "task": {
+              "n": 2044,
+              "p50_ms": 193.16190003883094,
+              "p95_ms": 259.5513000851497,
+              "statuses": {
+                "200": 2044
+              }
+            }
+          },
+          "statuses": {
+            "200": 10216
+          }
+        }
+      ],
+      "median_rps": 83.44166666666666,
+      "pooled_latency": {
+        "n": 30213,
+        "p50_ms": 216.0354999359697,
+        "p95_ms": 368.33810003008693
+      },
+      "pooled_by_endpoint": {
+        "graph": {
+          "n": 6042,
+          "p50_ms": 335.60770004987717,
+          "p95_ms": 433.3662000717595
+        },
+        "history": {
+          "n": 9064,
+          "p50_ms": 212.05030009150505,
+          "p95_ms": 271.72239997889847
+        },
+        "projects": {
+          "n": 9065,
+          "p50_ms": 208.41419999487698,
+          "p95_ms": 268.1383000453934
+        },
+        "task": {
+          "n": 6042,
+          "p50_ms": 197.1425999654457,
+          "p95_ms": 256.78240007255226
+        }
+      },
+      "total_requests": 30213,
+      "non_200": 0,
+      "max_db_checked_out": 15,
+      "peak_backend_rss_bytes": 197812224
+    },
+    "50": {
+      "rounds": [
+        {
+          "concurrency": 50,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 88.43333333333334,
+          "groups": {
+            "graph": {
+              "n": 2122,
+              "p50_ms": 741.2825999781489,
+              "p95_ms": 908.6769999703392,
+              "statuses": {
+                "200": 2122
+              }
+            },
+            "history": {
+              "n": 3185,
+              "p50_ms": 515.0900000007823,
+              "p95_ms": 647.9254000587389,
+              "statuses": {
+                "200": 3185
+              }
+            },
+            "projects": {
+              "n": 3183,
+              "p50_ms": 515.9426000900567,
+              "p95_ms": 652.0446999929845,
+              "statuses": {
+                "200": 3183
+              }
+            },
+            "task": {
+              "n": 2122,
+              "p50_ms": 495.83279993385077,
+              "p95_ms": 638.6198999825865,
+              "statuses": {
+                "200": 2122
+              }
+            }
+          },
+          "statuses": {
+            "200": 10612
+          }
+        },
+        {
+          "concurrency": 50,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 90.23333333333333,
+          "groups": {
+            "graph": {
+              "n": 2166,
+              "p50_ms": 727.3866001050919,
+              "p95_ms": 886.582100065425,
+              "statuses": {
+                "200": 2166
+              }
+            },
+            "history": {
+              "n": 3249,
+              "p50_ms": 503.8303999463096,
+              "p95_ms": 637.6604000106454,
+              "statuses": {
+                "200": 3249
+              }
+            },
+            "projects": {
+              "n": 3249,
+              "p50_ms": 503.4191000740975,
+              "p95_ms": 640.1306999614462,
+              "statuses": {
+                "200": 3249
+              }
+            },
+            "task": {
+              "n": 2164,
+              "p50_ms": 484.78069994598627,
+              "p95_ms": 612.5708000035957,
+              "statuses": {
+                "200": 2164
+              }
+            }
+          },
+          "statuses": {
+            "200": 10828
+          }
+        },
+        {
+          "concurrency": 50,
+          "mode": "read",
+          "warmup_seconds": 30,
+          "measured_seconds": 120,
+          "stopped": false,
+          "rps": 86.0,
+          "groups": {
+            "graph": {
+              "n": 2064,
+              "p50_ms": 764.9067000020295,
+              "p95_ms": 941.9224000303075,
+              "statuses": {
+                "200": 2064
+              }
+            },
+            "history": {
+              "n": 3096,
+              "p50_ms": 527.5372000178322,
+              "p95_ms": 668.1417999789119,
+              "statuses": {
+                "200": 3096
+              }
+            },
+            "projects": {
+              "n": 3096,
+              "p50_ms": 524.234400014393,
+              "p95_ms": 676.8869000952691,
+              "statuses": {
+                "200": 3096
+              }
+            },
+            "task": {
+              "n": 2064,
+              "p50_ms": 505.9399000601843,
+              "p95_ms": 648.7054000608623,
+              "statuses": {
+                "200": 2064
+              }
+            }
+          },
+          "statuses": {
+            "200": 10320
+          }
+        }
+      ],
+      "median_rps": 88.43333333333334,
+      "pooled_latency": {
+        "n": 31760,
+        "p50_ms": 530.6616999441758,
+        "p95_ms": 810.9168999362737
+      },
+      "pooled_by_endpoint": {
+        "graph": {
+          "n": 6352,
+          "p50_ms": 743.5377000365406,
+          "p95_ms": 916.417200001888
+        },
+        "history": {
+          "n": 9530,
+          "p50_ms": 515.2575999964029,
+          "p95_ms": 652.027599979192
+        },
+        "projects": {
+          "n": 9528,
+          "p50_ms": 513.1919999839738,
+          "p95_ms": 656.0836000135168
+        },
+        "task": {
+          "n": 6350,
+          "p50_ms": 495.63359993044287,
+          "p95_ms": 636.1585999839008
+        }
+      },
+      "total_requests": 31760,
+      "non_200": 0,
+      "max_db_checked_out": 15,
+      "peak_backend_rss_bytes": 197812224
+    }
+  },
+  "login": {
+    "1": {
+      "rounds": [
+        {
+          "concurrency": 1,
+          "mode": "login",
+          "warmup_seconds": 10,
+          "measured_seconds": 30,
+          "stopped": false,
+          "rps": 5.333333333333333,
+          "groups": {
+            "login": {
+              "n": 160,
+              "p50_ms": 178.12090006191283,
+              "p95_ms": 258.66759999189526,
+              "statuses": {
+                "200": 160
+              }
+            }
+          },
+          "statuses": {
+            "200": 160
+          }
+        },
+        {
+          "concurrency": 1,
+          "mode": "login",
+          "warmup_seconds": 10,
+          "measured_seconds": 30,
+          "stopped": false,
+          "rps": 5.733333333333333,
+          "groups": {
+            "login": {
+              "n": 172,
+              "p50_ms": 159.16449995711446,
+              "p95_ms": 244.79419994167984,
+              "statuses": {
+                "200": 172
+              }
+            }
+          },
+          "statuses": {
+            "200": 172
+          }
+        },
+        {
+          "concurrency": 1,
+          "mode": "login",
+          "warmup_seconds": 10,
+          "measured_seconds": 30,
+          "stopped": false,
+          "rps": 5.933333333333334,
+          "groups": {
+            "login": {
+              "n": 178,
+              "p50_ms": 162.79349999967963,
+              "p95_ms": 216.76890004891902,
+              "statuses": {
+                "200": 178
+              }
+            }
+          },
+          "statuses": {
+            "200": 178
+          }
+        }
+      ],
+      "median_rps": 5.733333333333333,
+      "pooled_latency": {
+        "n": 510,
+        "p50_ms": 168.27450005803257,
+        "p95_ms": 230.4048000369221
+      },
+      "pooled_by_endpoint": {
+        "login": {
+          "n": 510,
+          "p50_ms": 168.27450005803257,
+          "p95_ms": 230.4048000369221
+        }
+      },
+      "total_requests": 510,
+      "non_200": 0,
+      "max_db_checked_out": 0,
+      "peak_backend_rss_bytes": 226603008
+    },
+    "2": {
+      "rounds": [
+        {
+          "concurrency": 2,
+          "mode": "login",
+          "warmup_seconds": 10,
+          "measured_seconds": 30,
+          "stopped": false,
+          "rps": 9.666666666666666,
+          "groups": {
+            "login": {
+              "n": 290,
+              "p50_ms": 196.08480005990714,
+              "p95_ms": 271.820499910973,
+              "statuses": {
+                "200": 290
+              }
+            }
+          },
+          "statuses": {
+            "200": 290
+          }
+        },
+        {
+          "concurrency": 2,
+          "mode": "login",
+          "warmup_seconds": 10,
+          "measured_seconds": 30,
+          "stopped": false,
+          "rps": 10.066666666666666,
+          "groups": {
+            "login": {
+              "n": 302,
+              "p50_ms": 189.9777000071481,
+              "p95_ms": 249.7995999874547,
+              "statuses": {
+                "200": 302
+              }
+            }
+          },
+          "statuses": {
+            "200": 302
+          }
+        },
+        {
+          "concurrency": 2,
+          "mode": "login",
+          "warmup_seconds": 10,
+          "measured_seconds": 30,
+          "stopped": false,
+          "rps": 10.0,
+          "groups": {
+            "login": {
+              "n": 300,
+              "p50_ms": 190.55880000814795,
+              "p95_ms": 262.05390004906803,
+              "statuses": {
+                "200": 300
+              }
+            }
+          },
+          "statuses": {
+            "200": 300
+          }
+        }
+      ],
+      "median_rps": 10.0,
+      "pooled_latency": {
+        "n": 892,
+        "p50_ms": 191.88150006812066,
+        "p95_ms": 260.67250000778586
+      },
+      "pooled_by_endpoint": {
+        "login": {
+          "n": 892,
+          "p50_ms": 191.88150006812066,
+          "p95_ms": 260.67250000778586
+        }
+      },
+      "total_requests": 892,
+      "non_200": 0,
+      "max_db_checked_out": 0,
+      "peak_backend_rss_bytes": 292573184
+    },
+    "4": {
+      "rounds": [
+        {
+          "concurrency": 4,
+          "mode": "login",
+          "warmup_seconds": 10,
+          "measured_seconds": 30,
+          "stopped": false,
+          "rps": 13.633333333333333,
+          "groups": {
+            "login": {
+              "n": 409,
+              "p50_ms": 284.7738000564277,
+              "p95_ms": 375.32530003227293,
+              "statuses": {
+                "200": 409
+              }
+            }
+          },
+          "statuses": {
+            "200": 409
+          }
+        },
+        {
+          "concurrency": 4,
+          "mode": "login",
+          "warmup_seconds": 10,
+          "measured_seconds": 30,
+          "stopped": false,
+          "rps": 13.933333333333334,
+          "groups": {
+            "login": {
+              "n": 418,
+              "p50_ms": 278.8879000581801,
+              "p95_ms": 352.49830002430826,
+              "statuses": {
+                "200": 418
+              }
+            }
+          },
+          "statuses": {
+            "200": 418
+          }
+        },
+        {
+          "concurrency": 4,
+          "mode": "login",
+          "warmup_seconds": 10,
+          "measured_seconds": 30,
+          "stopped": false,
+          "rps": 12.133333333333333,
+          "groups": {
+            "login": {
+              "n": 364,
+              "p50_ms": 321.5349999954924,
+              "p95_ms": 440.27440005447716,
+              "statuses": {
+                "200": 364
+              }
+            }
+          },
+          "statuses": {
+            "200": 364
+          }
+        }
+      ],
+      "median_rps": 13.633333333333333,
+      "pooled_latency": {
+        "n": 1191,
+        "p50_ms": 292.43330005556345,
+        "p95_ms": 391.8205000227317
+      },
+      "pooled_by_endpoint": {
+        "login": {
+          "n": 1191,
+          "p50_ms": 292.43330005556345,
+          "p95_ms": 391.8205000227317
+        }
+      },
+      "total_requests": 1191,
+      "non_200": 0,
+      "max_db_checked_out": 1,
+      "peak_backend_rss_bytes": 426815488
+    }
+  },
+  "capacity": {
+    "capacity-c1": {
+      "agent-0.5-1": {
+        "scenario": "agent",
+        "target_rps": 0.05395733531969299,
+        "observed_rps": 0.07498768477260002,
+        "accepted_rps": 0.07498768477260002,
+        "successful_per_minute": 4.499261086356001,
+        "completed_during_sampling": 2,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00656919996254,
+        "submitted": 3,
+        "accepted": 3,
+        "completed": 3,
+        "statuses": {
+          "202": 3
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 3
+        },
+        "routes": {
+          "agent": 3
+        },
+        "submit": {
+          "n": 3,
+          "p50_ms": 92.3248000908643,
+          "p95_ms": 121.17830000352114
+        },
+        "queue": {
+          "n": 3,
+          "p50_ms": 55.72795867919922,
+          "p95_ms": 61.691999435424805
+        },
+        "execution": {
+          "n": 3,
+          "p50_ms": 9315.031051635742,
+          "p95_ms": 9882.718086242676
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 259.37049998901784,
+          "p95_ms": 259.37049998901784
+        },
+        "mean_service_seconds": 9.474706093470255,
+        "max_queue": 0,
+        "drain_seconds": 7.316705500008538,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-0.5-2": {
+        "scenario": "agent",
+        "target_rps": 0.05395733531969299,
+        "observed_rps": 0.07498141323226166,
+        "accepted_rps": 0.07498141323226166,
+        "successful_per_minute": 4.4988847939357,
+        "completed_during_sampling": 2,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00991540006362,
+        "submitted": 3,
+        "accepted": 3,
+        "completed": 3,
+        "statuses": {
+          "202": 3
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 3
+        },
+        "routes": {
+          "agent": 3
+        },
+        "submit": {
+          "n": 3,
+          "p50_ms": 133.92309995833784,
+          "p95_ms": 198.3534999890253
+        },
+        "queue": {
+          "n": 3,
+          "p50_ms": 96.1160659790039,
+          "p95_ms": 154.48522567749023
+        },
+        "execution": {
+          "n": 3,
+          "p50_ms": 10655.648946762085,
+          "p95_ms": 11353.727102279663
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 291.9922999572009,
+          "p95_ms": 291.9922999572009
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 10.530338684717814,
+        "max_queue": 0,
+        "drain_seconds": 6.820526199997403,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-0.5-3": {
+        "scenario": "agent",
+        "target_rps": 0.05395733531969299,
+        "observed_rps": 0.07498917400048544,
+        "accepted_rps": 0.07498917400048544,
+        "successful_per_minute": 4.499350440029126,
+        "completed_during_sampling": 2,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00577469996642,
+        "submitted": 3,
+        "accepted": 3,
+        "completed": 3,
+        "statuses": {
+          "202": 3
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 3
+        },
+        "routes": {
+          "agent": 3
+        },
+        "submit": {
+          "n": 3,
+          "p50_ms": 95.51410004496574,
+          "p95_ms": 137.43610004894435
+        },
+        "queue": {
+          "n": 3,
+          "p50_ms": 61.06710433959961,
+          "p95_ms": 105.28707504272461
+        },
+        "execution": {
+          "n": 3,
+          "p50_ms": 9256.269931793213,
+          "p95_ms": 9447.764158248901
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 285.1084000431001,
+          "p95_ms": 285.1084000431001
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 9.302639325459799,
+        "max_queue": 0,
+        "drain_seconds": 6.923040900030173,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-0.8-1": {
+        "scenario": "agent",
+        "target_rps": 0.08633173651150879,
+        "observed_rps": 0.09999929000487337,
+        "accepted_rps": 0.09999929000487337,
+        "successful_per_minute": 5.999957400292402,
+        "completed_during_sampling": 3,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00028400006704,
+        "submitted": 4,
+        "accepted": 4,
+        "completed": 4,
+        "statuses": {
+          "202": 4
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 4
+        },
+        "routes": {
+          "agent": 4
+        },
+        "submit": {
+          "n": 4,
+          "p50_ms": 85.33130004070699,
+          "p95_ms": 142.17549993190914
+        },
+        "queue": {
+          "n": 4,
+          "p50_ms": 58.26306343078613,
+          "p95_ms": 111.92512512207031
+        },
+        "execution": {
+          "n": 4,
+          "p50_ms": 9246.083974838257,
+          "p95_ms": 9321.873903274536
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 242.10969998966902,
+          "p95_ms": 242.10969998966902
+        },
+        "mean_service_seconds": 9.229888439178467,
+        "max_queue": 0,
+        "drain_seconds": 4.109053699998185,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-0.8-2": {
+        "scenario": "agent",
+        "target_rps": 0.08633173651150879,
+        "observed_rps": 0.09998214368897172,
+        "accepted_rps": 0.09998214368897172,
+        "successful_per_minute": 5.998928621338304,
+        "completed_during_sampling": 3,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00714380003046,
+        "submitted": 4,
+        "accepted": 4,
+        "completed": 4,
+        "statuses": {
+          "202": 4
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 4
+        },
+        "routes": {
+          "agent": 4
+        },
+        "submit": {
+          "n": 4,
+          "p50_ms": 97.65579993836582,
+          "p95_ms": 135.86559996474534
+        },
+        "queue": {
+          "n": 4,
+          "p50_ms": 62.69407272338867,
+          "p95_ms": 107.12289810180664
+        },
+        "execution": {
+          "n": 4,
+          "p50_ms": 9340.23904800415,
+          "p95_ms": 10871.370077133179
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 262.30559998657554,
+          "p95_ms": 262.30559998657554
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 9.724911272525787,
+        "max_queue": 0,
+        "drain_seconds": 5.980939700035378,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-0.8-3": {
+        "scenario": "agent",
+        "target_rps": 0.08633173651150879,
+        "observed_rps": 0.0999832308122927,
+        "accepted_rps": 0.0999832308122927,
+        "successful_per_minute": 5.998993848737562,
+        "completed_during_sampling": 3,
+        "planned_seconds": 40,
+        "actual_seconds": 40.0067088000942,
+        "submitted": 4,
+        "accepted": 4,
+        "completed": 4,
+        "statuses": {
+          "202": 4
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 4
+        },
+        "routes": {
+          "agent": 4
+        },
+        "submit": {
+          "n": 4,
+          "p50_ms": 153.0347999650985,
+          "p95_ms": 374.16969996411353
+        },
+        "queue": {
+          "n": 4,
+          "p50_ms": 79.93388175964355,
+          "p95_ms": 234.26294326782227
+        },
+        "execution": {
+          "n": 4,
+          "p50_ms": 10239.018201828003,
+          "p95_ms": 11246.267080307007
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 985.1218999829143,
+          "p95_ms": 985.1218999829143
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 10.357317328453064,
+        "max_queue": 0,
+        "drain_seconds": 5.35555769992061,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-1.0-1": {
+        "scenario": "agent",
+        "target_rps": 0.10791467063938598,
+        "observed_rps": 0.12497794420495283,
+        "accepted_rps": 0.12497794420495283,
+        "successful_per_minute": 7.49867665229717,
+        "completed_during_sampling": 4,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00705909996759,
+        "submitted": 5,
+        "accepted": 5,
+        "completed": 5,
+        "statuses": {
+          "202": 5
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 5
+        },
+        "routes": {
+          "agent": 5
+        },
+        "submit": {
+          "n": 5,
+          "p50_ms": 136.54249999672174,
+          "p95_ms": 193.85639997199178
+        },
+        "queue": {
+          "n": 5,
+          "p50_ms": 116.65511131286621,
+          "p95_ms": 272.6449966430664
+        },
+        "execution": {
+          "n": 5,
+          "p50_ms": 9123.371839523315,
+          "p95_ms": 9331.929922103882
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 347.7676999755204,
+          "p95_ms": 347.7676999755204
+        },
+        "mean_service_seconds": 9.18242130279541,
+        "max_queue": 0,
+        "drain_seconds": 6.766556499991566,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-1.2-1": {
+        "scenario": "agent",
+        "target_rps": 0.12949760476726319,
+        "observed_rps": 0.1499888996966684,
+        "accepted_rps": 0.1499888996966684,
+        "successful_per_minute": 8.999333981800103,
+        "completed_during_sampling": 4,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00296029995661,
+        "submitted": 6,
+        "accepted": 6,
+        "completed": 6,
+        "statuses": {
+          "202": 6
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 6
+        },
+        "routes": {
+          "agent": 6
+        },
+        "submit": {
+          "n": 6,
+          "p50_ms": 80.19380003679544,
+          "p95_ms": 275.3014999907464
+        },
+        "queue": {
+          "n": 6,
+          "p50_ms": 3434.4019889831543,
+          "p95_ms": 7978.666067123413
+        },
+        "execution": {
+          "n": 6,
+          "p50_ms": 9191.144943237305,
+          "p95_ms": 9531.733989715576
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 283.4189001005143,
+          "p95_ms": 283.4189001005143
+        },
+        "mean_service_seconds": 9.26790734132131,
+        "max_queue": 0,
+        "drain_seconds": 16.141843599965796,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "agent-base": {
+        "scenario": "agent",
+        "target_rps": 0.07352941176470588,
+        "observed_rps": 0.09375836705520187,
+        "accepted_rps": 0.09375836705520187,
+        "successful_per_minute": 5.625502023312112,
+        "completed_during_sampling": 2,
+        "planned_seconds": 32,
+        "actual_seconds": 31.997144300024956,
+        "submitted": 3,
+        "accepted": 3,
+        "completed": 3,
+        "statuses": {
+          "202": 3
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 3
+        },
+        "routes": {
+          "agent": 3
+        },
+        "submit": {
+          "n": 3,
+          "p50_ms": 76.9463999895379,
+          "p95_ms": 86.87480003573
+        },
+        "queue": {
+          "n": 3,
+          "p50_ms": 51.856040954589844,
+          "p95_ms": 66.98393821716309
+        },
+        "execution": {
+          "n": 3,
+          "p50_ms": 9357.439994812012,
+          "p95_ms": 9367.929935455322
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 238.41079999692738,
+          "p95_ms": 238.41079999692738
+        },
+        "mean_service_seconds": 9.2665806611379,
+        "max_queue": 0,
+        "drain_seconds": 4.915860500070266
+      },
+      "fast-0.5-1": {
+        "scenario": "fast",
+        "target_rps": 0.2027898986001191,
+        "observed_rps": 0.22489818240846401,
+        "accepted_rps": 0.22489818240846401,
+        "successful_per_minute": 13.493890944507841,
+        "completed_during_sampling": 8,
+        "planned_seconds": 40,
+        "actual_seconds": 40.018109099939466,
+        "submitted": 9,
+        "accepted": 9,
+        "completed": 9,
+        "statuses": {
+          "202": 9
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 9
+        },
+        "routes": {
+          "fast": 9
+        },
+        "submit": {
+          "n": 9,
+          "p50_ms": 88.3075000019744,
+          "p95_ms": 160.9655999345705
+        },
+        "queue": {
+          "n": 9,
+          "p50_ms": 59.535980224609375,
+          "p95_ms": 130.95498085021973
+        },
+        "execution": {
+          "n": 9,
+          "p50_ms": 2422.9509830474854,
+          "p95_ms": 2692.0790672302246
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 313.55959991924465,
+          "p95_ms": 313.55959991924465
+        },
+        "mean_service_seconds": 2.47151435746087,
+        "max_queue": 0,
+        "drain_seconds": 2.120186800020747,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "fast-0.5-2": {
+        "scenario": "fast",
+        "target_rps": 0.2027898986001191,
+        "observed_rps": 0.22493184789893456,
+        "accepted_rps": 0.22493184789893456,
+        "successful_per_minute": 13.495910873936072,
+        "completed_during_sampling": 8,
+        "planned_seconds": 40,
+        "actual_seconds": 40.01211960008368,
+        "submitted": 9,
+        "accepted": 9,
+        "completed": 9,
+        "statuses": {
+          "202": 9
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 9
+        },
+        "routes": {
+          "fast": 9
+        },
+        "submit": {
+          "n": 9,
+          "p50_ms": 90.88000003248453,
+          "p95_ms": 122.68170004244894
+        },
+        "queue": {
+          "n": 9,
+          "p50_ms": 63.48586082458496,
+          "p95_ms": 83.2359790802002
+        },
+        "execution": {
+          "n": 9,
+          "p50_ms": 2459.0790271759033,
+          "p95_ms": 2554.4049739837646
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 211.9703000644222,
+          "p95_ms": 211.9703000644222
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.4491825103759766,
+        "max_queue": 0,
+        "drain_seconds": 2.1744851999683306,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "fast-0.5-3": {
+        "scenario": "fast",
+        "target_rps": 0.2027898986001191,
+        "observed_rps": 0.22491988353752768,
+        "accepted_rps": 0.22491988353752768,
+        "successful_per_minute": 13.49519301225166,
+        "completed_during_sampling": 8,
+        "planned_seconds": 40,
+        "actual_seconds": 40.01424799999222,
+        "submitted": 9,
+        "accepted": 9,
+        "completed": 9,
+        "statuses": {
+          "202": 9
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 9
+        },
+        "routes": {
+          "fast": 9
+        },
+        "submit": {
+          "n": 9,
+          "p50_ms": 111.79950006771833,
+          "p95_ms": 147.38009998109192
+        },
+        "queue": {
+          "n": 9,
+          "p50_ms": 70.73211669921875,
+          "p95_ms": 95.70193290710449
+        },
+        "execution": {
+          "n": 9,
+          "p50_ms": 2505.0809383392334,
+          "p95_ms": 2603.553056716919
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 358.7309999857098,
+          "p95_ms": 358.7309999857098
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.5131606525845,
+        "max_queue": 0,
+        "drain_seconds": 2.175357299973257,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "fast-0.8-1": {
+        "scenario": "fast",
+        "target_rps": 0.32446383776019055,
+        "observed_rps": 0.32501802793757884,
+        "accepted_rps": 0.32501802793757884,
+        "successful_per_minute": 19.50108167625473,
+        "completed_during_sampling": 13,
+        "planned_seconds": 40,
+        "actual_seconds": 39.997781299985945,
+        "submitted": 13,
+        "accepted": 13,
+        "completed": 13,
+        "statuses": {
+          "202": 13
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 13
+        },
+        "routes": {
+          "fast": 13
+        },
+        "submit": {
+          "n": 13,
+          "p50_ms": 77.9080999782309,
+          "p95_ms": 101.86900000553578
+        },
+        "queue": {
+          "n": 13,
+          "p50_ms": 50.868988037109375,
+          "p95_ms": 66.4370059967041
+        },
+        "execution": {
+          "n": 13,
+          "p50_ms": 2419.7771549224854,
+          "p95_ms": 2495.713949203491
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 191.954999929294,
+          "p95_ms": 301.5159999486059
+        },
+        "mean_service_seconds": 2.417745920327994,
+        "max_queue": 0,
+        "drain_seconds": 0.00022320006974041462,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "fast-0.8-2": {
+        "scenario": "fast",
+        "target_rps": 0.32446383776019055,
+        "observed_rps": 0.3249392006256606,
+        "accepted_rps": 0.3249392006256606,
+        "successful_per_minute": 19.496352037539637,
+        "completed_during_sampling": 12,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00748440006282,
+        "submitted": 13,
+        "accepted": 13,
+        "completed": 13,
+        "statuses": {
+          "202": 13
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 13
+        },
+        "routes": {
+          "fast": 13
+        },
+        "submit": {
+          "n": 13,
+          "p50_ms": 138.17569997627288,
+          "p95_ms": 1000.570899923332
+        },
+        "queue": {
+          "n": 13,
+          "p50_ms": 86.25411987304688,
+          "p95_ms": 2244.128942489624
+        },
+        "execution": {
+          "n": 13,
+          "p50_ms": 2775.339126586914,
+          "p95_ms": 4068.0198669433594
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 375.1486000837758,
+          "p95_ms": 627.8180000372231
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.9650807564075174,
+        "max_queue": 0,
+        "drain_seconds": 2.962268899893388,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "fast-0.8-3": {
+        "scenario": "fast",
+        "target_rps": 0.32446383776019055,
+        "observed_rps": 0.32502604271132474,
+        "accepted_rps": 0.32502604271132474,
+        "successful_per_minute": 19.501562562679485,
+        "completed_during_sampling": 12,
+        "planned_seconds": 40,
+        "actual_seconds": 39.996795000042766,
+        "submitted": 13,
+        "accepted": 13,
+        "completed": 13,
+        "statuses": {
+          "202": 13
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 13
+        },
+        "routes": {
+          "fast": 13
+        },
+        "submit": {
+          "n": 13,
+          "p50_ms": 180.36090000532568,
+          "p95_ms": 347.00780001003295
+        },
+        "queue": {
+          "n": 13,
+          "p50_ms": 300.8589744567871,
+          "p95_ms": 608.0729961395264
+        },
+        "execution": {
+          "n": 13,
+          "p50_ms": 2956.1588764190674,
+          "p95_ms": 3434.5099925994873
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 425.70379993412644,
+          "p95_ms": 995.4982000635937
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.9348174792069655,
+        "max_queue": 0,
+        "drain_seconds": 0.24230099993292242,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "fast-1.0-1": {
+        "scenario": "fast",
+        "target_rps": 0.4055797972002382,
+        "observed_rps": 0.4249010532913955,
+        "accepted_rps": 0.4249010532913955,
+        "successful_per_minute": 25.49406319748373,
+        "completed_during_sampling": 15,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00931480003055,
+        "submitted": 17,
+        "accepted": 17,
+        "completed": 17,
+        "statuses": {
+          "202": 17
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 17
+        },
+        "routes": {
+          "fast": 17
+        },
+        "submit": {
+          "n": 17,
+          "p50_ms": 87.20030006952584,
+          "p95_ms": 267.12670002598315
+        },
+        "queue": {
+          "n": 17,
+          "p50_ms": 609.9309921264648,
+          "p95_ms": 917.6130294799805
+        },
+        "execution": {
+          "n": 17,
+          "p50_ms": 2430.9470653533936,
+          "p95_ms": 2737.170934677124
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 209.76539992261678,
+          "p95_ms": 878.1715999357402
+        },
+        "mean_service_seconds": 2.4516091486986946,
+        "max_queue": 0,
+        "drain_seconds": 2.80721610004548,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "fast-1.0-2": {
+        "scenario": "fast",
+        "target_rps": 0.4055797972002382,
+        "observed_rps": 0.42502122237297707,
+        "accepted_rps": 0.42502122237297707,
+        "successful_per_minute": 25.501273342378624,
+        "completed_during_sampling": 11,
+        "planned_seconds": 40,
+        "actual_seconds": 39.998002699925564,
+        "submitted": 17,
+        "accepted": 17,
+        "completed": 17,
+        "statuses": {
+          "202": 17
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 17
+        },
+        "routes": {
+          "fast": 17
+        },
+        "submit": {
+          "n": 17,
+          "p50_ms": 271.0491999750957,
+          "p95_ms": 649.8628000263125
+        },
+        "queue": {
+          "n": 17,
+          "p50_ms": 8185.378074645996,
+          "p95_ms": 13532.655000686646
+        },
+        "execution": {
+          "n": 17,
+          "p50_ms": 3126.6798973083496,
+          "p95_ms": 4891.006946563721
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 1616.3531000493094,
+          "p95_ms": 10586.074000108056
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 3.145404072368846,
+        "max_queue": 4,
+        "drain_seconds": 15.783289700048044,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 5
+      },
+      "fast-1.0-3": {
+        "scenario": "fast",
+        "target_rps": 0.4055797972002382,
+        "observed_rps": 0.4250546397104587,
+        "accepted_rps": 0.4250546397104587,
+        "successful_per_minute": 25.50327838262752,
+        "completed_during_sampling": 14,
+        "planned_seconds": 40,
+        "actual_seconds": 39.994858100079,
+        "submitted": 17,
+        "accepted": 17,
+        "completed": 17,
+        "statuses": {
+          "202": 17
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 17
+        },
+        "routes": {
+          "fast": 17
+        },
+        "submit": {
+          "n": 17,
+          "p50_ms": 126.34169997181743,
+          "p95_ms": 261.11139997374266
+        },
+        "queue": {
+          "n": 17,
+          "p50_ms": 2671.565055847168,
+          "p95_ms": 3172.1251010894775
+        },
+        "execution": {
+          "n": 17,
+          "p50_ms": 2515.7220363616943,
+          "p95_ms": 3279.2129516601562
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 541.0555000416934,
+          "p95_ms": 2840.6318000052124
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.5983871431911694,
+        "max_queue": 1,
+        "drain_seconds": 5.467420300003141,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 2
+      },
+      "fast-1.2-1": {
+        "scenario": "fast",
+        "target_rps": 0.4866957566402858,
+        "observed_rps": 0.5000268126881907,
+        "accepted_rps": 0.5000268126881907,
+        "successful_per_minute": 30.00160876129144,
+        "completed_during_sampling": 15,
+        "planned_seconds": 40,
+        "actual_seconds": 39.99785509996582,
+        "submitted": 20,
+        "accepted": 20,
+        "completed": 20,
+        "statuses": {
+          "202": 20
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 20
+        },
+        "routes": {
+          "fast": 20
+        },
+        "submit": {
+          "n": 20,
+          "p50_ms": 97.44570008479059,
+          "p95_ms": 261.2887000432238
+        },
+        "queue": {
+          "n": 20,
+          "p50_ms": 4488.835096359253,
+          "p95_ms": 8522.512197494507
+        },
+        "execution": {
+          "n": 20,
+          "p50_ms": 2462.144136428833,
+          "p95_ms": 2727.440118789673
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 289.31770008057356,
+          "p95_ms": 5125.28569996357
+        },
+        "mean_service_seconds": 2.4814823389053347,
+        "max_queue": 3,
+        "drain_seconds": 10.684704800019972,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 4
+      },
+      "fast-base": {
+        "scenario": "fast",
+        "target_rps": 0.29411764705882354,
+        "observed_rps": 0.3125284576700398,
+        "accepted_rps": 0.3125284576700398,
+        "successful_per_minute": 18.751707460202386,
+        "completed_during_sampling": 9,
+        "planned_seconds": 32,
+        "actual_seconds": 31.9970861999318,
+        "submitted": 10,
+        "accepted": 10,
+        "completed": 10,
+        "statuses": {
+          "202": 10
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 10
+        },
+        "routes": {
+          "fast": 10
+        },
+        "submit": {
+          "n": 10,
+          "p50_ms": 98.12229999806732,
+          "p95_ms": 182.44180001784116
+        },
+        "queue": {
+          "n": 10,
+          "p50_ms": 53.76696586608887,
+          "p95_ms": 132.5550079345703
+        },
+        "execution": {
+          "n": 10,
+          "p50_ms": 2397.9570865631104,
+          "p95_ms": 2822.8390216827393
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 215.33999999519438,
+          "p95_ms": 215.33999999519438
+        },
+        "mean_service_seconds": 2.4656060457229616,
+        "max_queue": 0,
+        "drain_seconds": 1.6043954000342637
+      }
+    },
+    "capacity-c1-d5": {
+      "agent-base": {
+        "scenario": "agent",
+        "target_rps": 0.029411764705882353,
+        "observed_rps": 0.04444078538765077,
+        "accepted_rps": 0.04444078538765077,
+        "successful_per_minute": 2.6664471232590463,
+        "completed_during_sampling": 1,
+        "planned_seconds": 45,
+        "actual_seconds": 45.00370510003995,
+        "submitted": 2,
+        "accepted": 2,
+        "completed": 2,
+        "statuses": {
+          "202": 2
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 2
+        },
+        "routes": {
+          "agent": 2
+        },
+        "submit": {
+          "n": 2,
+          "p50_ms": 71.21429999824613,
+          "p95_ms": 89.2899000318721
+        },
+        "queue": {
+          "n": 2,
+          "p50_ms": 47.779083251953125,
+          "p95_ms": 63.63391876220703
+        },
+        "execution": {
+          "n": 2,
+          "p50_ms": 21118.786096572876,
+          "p95_ms": 21383.949995040894
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 204.59280000068247,
+          "p95_ms": 204.59280000068247
+        },
+        "mean_service_seconds": 21.251368045806885,
+        "max_queue": 0,
+        "drain_seconds": 10.886645099963062
+      },
+      "fast-base": {
+        "scenario": "fast",
+        "target_rps": 0.11764705882352941,
+        "observed_rps": 0.13333892053052726,
+        "accepted_rps": 0.13333892053052726,
+        "successful_per_minute": 8.000335231831635,
+        "completed_during_sampling": 5,
+        "planned_seconds": 45,
+        "actual_seconds": 44.998114399961196,
+        "submitted": 6,
+        "accepted": 6,
+        "completed": 6,
+        "statuses": {
+          "202": 6
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 6
+        },
+        "routes": {
+          "fast": 6
+        },
+        "submit": {
+          "n": 6,
+          "p50_ms": 161.58489999361336,
+          "p95_ms": 409.164399956353
+        },
+        "queue": {
+          "n": 6,
+          "p50_ms": 129.65703010559082,
+          "p95_ms": 448.47893714904785
+        },
+        "execution": {
+          "n": 6,
+          "p50_ms": 5863.309144973755,
+          "p95_ms": 7565.744161605835
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 866.2539999932051,
+          "p95_ms": 866.2539999932051
+        },
+        "mean_service_seconds": 6.08894419670105,
+        "max_queue": 0,
+        "drain_seconds": 3.0541760000633076
+      }
+    },
+    "capacity-c1-mixed": {
+      "mixed-0.5-1": {
+        "scenario": "mixed",
+        "target_rps": 0.07266170573211457,
+        "observed_rps": 0.07497864626896272,
+        "accepted_rps": 0.07497864626896272,
+        "successful_per_minute": 4.498718776137763,
+        "completed_during_sampling": 3,
+        "planned_seconds": 40,
+        "actual_seconds": 40.01139190001413,
+        "submitted": 3,
+        "accepted": 3,
+        "completed": 3,
+        "statuses": {
+          "202": 3
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 3
+        },
+        "routes": {
+          "fast": 2,
+          "agent": 1
+        },
+        "submit": {
+          "n": 3,
+          "p50_ms": 262.5209999969229,
+          "p95_ms": 302.0875999936834
+        },
+        "queue": {
+          "n": 3,
+          "p50_ms": 201.45702362060547,
+          "p95_ms": 213.71698379516602
+        },
+        "execution": {
+          "n": 3,
+          "p50_ms": 3152.459144592285,
+          "p95_ms": 10887.77780532837
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 615.0282000890002,
+          "p95_ms": 615.0282000890002
+        },
+        "mean_service_seconds": 5.650840679804484,
+        "max_queue": 0,
+        "drain_seconds": 0.0003529000096023083,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "mixed-0.8-1": {
+        "scenario": "mixed",
+        "target_rps": 0.11625872917138332,
+        "observed_rps": 0.12500089625633848,
+        "accepted_rps": 0.12500089625633848,
+        "successful_per_minute": 7.50005377538031,
+        "completed_during_sampling": 5,
+        "planned_seconds": 40,
+        "actual_seconds": 39.999713200028054,
+        "submitted": 5,
+        "accepted": 5,
+        "completed": 5,
+        "statuses": {
+          "202": 5
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 5
+        },
+        "routes": {
+          "fast": 4,
+          "agent": 1
+        },
+        "submit": {
+          "n": 5,
+          "p50_ms": 273.6960001057014,
+          "p95_ms": 326.12489990424365
+        },
+        "queue": {
+          "n": 5,
+          "p50_ms": 197.03197479248047,
+          "p95_ms": 3145.42293548584
+        },
+        "execution": {
+          "n": 5,
+          "p50_ms": 3270.352840423584,
+          "p95_ms": 11372.713088989258
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 712.3278999933973,
+          "p95_ms": 712.3278999933973
+        },
+        "mean_service_seconds": 4.807874155044556,
+        "max_queue": 0,
+        "drain_seconds": 0.0005608999636024237,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "mixed-1.0-1": {
+        "scenario": "mixed",
+        "target_rps": 0.14532341146422914,
+        "observed_rps": 0.14992478198741846,
+        "accepted_rps": 0.14992478198741846,
+        "successful_per_minute": 8.995486919245106,
+        "completed_during_sampling": 5,
+        "planned_seconds": 40,
+        "actual_seconds": 40.02006819995586,
+        "submitted": 6,
+        "accepted": 6,
+        "completed": 6,
+        "statuses": {
+          "202": 6
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 6
+        },
+        "routes": {
+          "fast": 4,
+          "agent": 2
+        },
+        "submit": {
+          "n": 6,
+          "p50_ms": 224.82930007390678,
+          "p95_ms": 329.26630007568747
+        },
+        "queue": {
+          "n": 6,
+          "p50_ms": 209.69510078430176,
+          "p95_ms": 4607.097148895264
+        },
+        "execution": {
+          "n": 6,
+          "p50_ms": 2997.0040321350098,
+          "p95_ms": 11148.925065994263
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 712.354600080289,
+          "p95_ms": 712.354600080289
+        },
+        "mean_service_seconds": 5.6897581815719604,
+        "max_queue": 0,
+        "drain_seconds": 6.276445199968293,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "mixed-1.2-1": {
+        "scenario": "mixed",
+        "target_rps": 0.17438809375707495,
+        "observed_rps": 0.17494683365720085,
+        "accepted_rps": 0.17494683365720085,
+        "successful_per_minute": 10.49681001943205,
+        "completed_during_sampling": 6,
+        "planned_seconds": 40,
+        "actual_seconds": 40.0121560000116,
+        "submitted": 7,
+        "accepted": 7,
+        "completed": 7,
+        "statuses": {
+          "202": 7
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 7
+        },
+        "routes": {
+          "fast": 5,
+          "agent": 2
+        },
+        "submit": {
+          "n": 7,
+          "p50_ms": 273.5712999710813,
+          "p95_ms": 319.76049998775125
+        },
+        "queue": {
+          "n": 7,
+          "p50_ms": 921.7309951782227,
+          "p95_ms": 5942.4309730529785
+        },
+        "execution": {
+          "n": 7,
+          "p50_ms": 3105.799913406372,
+          "p95_ms": 11317.362070083618
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 586.4949999377131,
+          "p95_ms": 586.4949999377131
+        },
+        "mean_service_seconds": 5.168004240308489,
+        "max_queue": 1,
+        "drain_seconds": 2.489760300028138,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 2
+      },
+      "mixed-1.2-2": {
+        "scenario": "mixed",
+        "target_rps": 0.17438809375707495,
+        "observed_rps": 0.1749597098403678,
+        "accepted_rps": 0.1749597098403678,
+        "successful_per_minute": 10.497582590422068,
+        "completed_during_sampling": 6,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00921130005736,
+        "submitted": 7,
+        "accepted": 7,
+        "completed": 7,
+        "statuses": {
+          "202": 7
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 7
+        },
+        "routes": {
+          "fast": 5,
+          "agent": 2
+        },
+        "submit": {
+          "n": 7,
+          "p50_ms": 104.28329999558628,
+          "p95_ms": 241.15620006341487
+        },
+        "queue": {
+          "n": 7,
+          "p50_ms": 72.4799633026123,
+          "p95_ms": 3915.11607170105
+        },
+        "execution": {
+          "n": 7,
+          "p50_ms": 2493.062973022461,
+          "p95_ms": 9546.173810958862
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 286.60829993896186,
+          "p95_ms": 286.60829993896186
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 4.482496976852417,
+        "max_queue": 0,
+        "drain_seconds": 0.9802734999684617,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "mixed-1.2-3": {
+        "scenario": "mixed",
+        "target_rps": 0.17438809375707495,
+        "observed_rps": 0.1750136309365294,
+        "accepted_rps": 0.1750136309365294,
+        "successful_per_minute": 10.500817856191764,
+        "completed_during_sampling": 6,
+        "planned_seconds": 40,
+        "actual_seconds": 39.99688460002653,
+        "submitted": 7,
+        "accepted": 7,
+        "completed": 7,
+        "statuses": {
+          "202": 7
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 7
+        },
+        "routes": {
+          "fast": 5,
+          "agent": 2
+        },
+        "submit": {
+          "n": 7,
+          "p50_ms": 90.20259999670088,
+          "p95_ms": 262.7287999494001
+        },
+        "queue": {
+          "n": 7,
+          "p50_ms": 59.838056564331055,
+          "p95_ms": 3877.422094345093
+        },
+        "execution": {
+          "n": 7,
+          "p50_ms": 2565.5717849731445,
+          "p95_ms": 9462.239027023315
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 297.5705999415368,
+          "p95_ms": 297.5705999415368
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 4.461216654096331,
+        "max_queue": 0,
+        "drain_seconds": 0.9761742999544367,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "mixed-base": {
+        "scenario": "mixed",
+        "target_rps": 0.08992889219948833,
+        "observed_rps": 0.09465905623512443,
+        "accepted_rps": 0.09465905623512443,
+        "successful_per_minute": 5.679543374107466,
+        "completed_during_sampling": 10,
+        "planned_seconds": 105.63901953697204,
+        "actual_seconds": 105.64229559991509,
+        "submitted": 10,
+        "accepted": 10,
+        "completed": 10,
+        "statuses": {
+          "202": 10
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 10
+        },
+        "routes": {
+          "fast": 7,
+          "agent": 3
+        },
+        "submit": {
+          "n": 10,
+          "p50_ms": 342.22900005988777,
+          "p95_ms": 8612.147100036964
+        },
+        "queue": {
+          "n": 10,
+          "p50_ms": 528.6819934844971,
+          "p95_ms": 10265.981912612915
+        },
+        "execution": {
+          "n": 10,
+          "p50_ms": 3962.5110626220703,
+          "p95_ms": 13842.41795539856
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 12890.216800034977,
+          "p95_ms": 12890.216800034977
+        },
+        "mean_service_seconds": 6.881203722953797,
+        "max_queue": 0,
+        "drain_seconds": 0.001216400065459311
+      }
+    },
+    "capacity-c2": {
+      "agent-0.5-1": {
+        "scenario": "agent",
+        "target_rps": 0.1085545078961469,
+        "observed_rps": 0.12499708288055704,
+        "accepted_rps": 0.12499708288055704,
+        "successful_per_minute": 7.499824972833422,
+        "completed_during_sampling": 4,
+        "planned_seconds": 40,
+        "actual_seconds": 40.000933500006795,
+        "submitted": 5,
+        "accepted": 5,
+        "completed": 5,
+        "statuses": {
+          "202": 5
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 5
+        },
+        "routes": {
+          "agent": 5
+        },
+        "submit": {
+          "n": 5,
+          "p50_ms": 109.67699997127056,
+          "p95_ms": 144.51190002728254
+        },
+        "queue": {
+          "n": 5,
+          "p50_ms": 68.29285621643066,
+          "p95_ms": 105.50594329833984
+        },
+        "execution": {
+          "n": 5,
+          "p50_ms": 9306.156873703003,
+          "p95_ms": 9440.13500213623
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 202.57019996643066,
+          "p95_ms": 202.57019996643066
+        },
+        "mean_service_seconds": 9.278433847427369,
+        "max_queue": 0,
+        "drain_seconds": 6.121153600048274,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-0.8-1": {
+        "scenario": "agent",
+        "target_rps": 0.17368721263383505,
+        "observed_rps": 0.17503497592637496,
+        "accepted_rps": 0.17503497592637496,
+        "successful_per_minute": 10.502098555582497,
+        "completed_during_sampling": 6,
+        "planned_seconds": 40,
+        "actual_seconds": 39.99200710002333,
+        "submitted": 7,
+        "accepted": 7,
+        "completed": 7,
+        "statuses": {
+          "202": 7
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 7
+        },
+        "routes": {
+          "agent": 7
+        },
+        "submit": {
+          "n": 7,
+          "p50_ms": 84.06559994909912,
+          "p95_ms": 273.80599989555776
+        },
+        "queue": {
+          "n": 7,
+          "p50_ms": 52.46710777282715,
+          "p95_ms": 140.76900482177734
+        },
+        "execution": {
+          "n": 7,
+          "p50_ms": 9184.96298789978,
+          "p95_ms": 9415.812969207764
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 227.00429998803884,
+          "p95_ms": 227.00429998803884
+        },
+        "mean_service_seconds": 9.185348340443202,
+        "max_queue": 0,
+        "drain_seconds": 3.780120400013402,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-0.8-2": {
+        "scenario": "agent",
+        "target_rps": 0.17368721263383505,
+        "observed_rps": 0.17491271287180282,
+        "accepted_rps": 0.17491271287180282,
+        "successful_per_minute": 10.49476277230817,
+        "completed_during_sampling": 6,
+        "planned_seconds": 40,
+        "actual_seconds": 40.019961299956776,
+        "submitted": 7,
+        "accepted": 7,
+        "completed": 7,
+        "statuses": {
+          "202": 7
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 7
+        },
+        "routes": {
+          "agent": 7
+        },
+        "submit": {
+          "n": 7,
+          "p50_ms": 102.37229999620467,
+          "p95_ms": 156.58229996915907
+        },
+        "queue": {
+          "n": 7,
+          "p50_ms": 75.22916793823242,
+          "p95_ms": 118.47305297851562
+        },
+        "execution": {
+          "n": 7,
+          "p50_ms": 9388.301134109497,
+          "p95_ms": 9670.40205001831
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 248.1136000715196,
+          "p95_ms": 248.1136000715196
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 9.40366506576538,
+        "max_queue": 0,
+        "drain_seconds": 4.171197999967262,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-0.8-3": {
+        "scenario": "agent",
+        "target_rps": 0.17368721263383505,
+        "observed_rps": 0.17502630645397868,
+        "accepted_rps": 0.17502630645397868,
+        "successful_per_minute": 10.50157838723872,
+        "completed_during_sampling": 6,
+        "planned_seconds": 40,
+        "actual_seconds": 39.99398799997289,
+        "submitted": 7,
+        "accepted": 7,
+        "completed": 7,
+        "statuses": {
+          "202": 7
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 7
+        },
+        "routes": {
+          "agent": 7
+        },
+        "submit": {
+          "n": 7,
+          "p50_ms": 138.93649994861335,
+          "p95_ms": 230.98350001964718
+        },
+        "queue": {
+          "n": 7,
+          "p50_ms": 83.15300941467285,
+          "p95_ms": 118.7429428100586
+        },
+        "execution": {
+          "n": 7,
+          "p50_ms": 9473.342895507812,
+          "p95_ms": 9747.734069824219
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 393.6530000064522,
+          "p95_ms": 393.6530000064522
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 9.508725200380598,
+        "max_queue": 0,
+        "drain_seconds": 4.571269099949859,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "agent-1.0-1": {
+        "scenario": "agent",
+        "target_rps": 0.2171090157922938,
+        "observed_rps": 0.22506106694453337,
+        "accepted_rps": 0.22506106694453337,
+        "successful_per_minute": 13.503664016672001,
+        "completed_during_sampling": 7,
+        "planned_seconds": 40,
+        "actual_seconds": 39.989146600011736,
+        "submitted": 9,
+        "accepted": 9,
+        "completed": 9,
+        "statuses": {
+          "202": 9
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 9
+        },
+        "routes": {
+          "agent": 9
+        },
+        "submit": {
+          "n": 9,
+          "p50_ms": 74.86239995341748,
+          "p95_ms": 171.07139993458986
+        },
+        "queue": {
+          "n": 9,
+          "p50_ms": 1146.618127822876,
+          "p95_ms": 2418.200969696045
+        },
+        "execution": {
+          "n": 9,
+          "p50_ms": 9663.04087638855,
+          "p95_ms": 10130.285024642944
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 222.1060999436304,
+          "p95_ms": 222.1060999436304
+        },
+        "mean_service_seconds": 9.712964322831896,
+        "max_queue": 0,
+        "drain_seconds": 8.713645799900405,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "agent-1.2-1": {
+        "scenario": "agent",
+        "target_rps": 0.26053081895075253,
+        "observed_rps": 0.2750454629525518,
+        "accepted_rps": 0.2750454629525518,
+        "successful_per_minute": 16.502727777153105,
+        "completed_during_sampling": 7,
+        "planned_seconds": 40,
+        "actual_seconds": 39.99338829994667,
+        "submitted": 11,
+        "accepted": 11,
+        "completed": 11,
+        "statuses": {
+          "202": 11
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 11
+        },
+        "routes": {
+          "agent": 11
+        },
+        "submit": {
+          "n": 11,
+          "p50_ms": 94.23119993880391,
+          "p95_ms": 231.27130011562258
+        },
+        "queue": {
+          "n": 11,
+          "p50_ms": 3436.2730979919434,
+          "p95_ms": 8520.79701423645
+        },
+        "execution": {
+          "n": 11,
+          "p50_ms": 9190.729141235352,
+          "p95_ms": 9915.745973587036
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 228.7359000183642,
+          "p95_ms": 8650.98679997027
+        },
+        "mean_service_seconds": 9.281159314242277,
+        "max_queue": 1,
+        "drain_seconds": 16.377906600013375,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 2
+      },
+      "agent-base": {
+        "scenario": "agent",
+        "target_rps": 0.07352941176470588,
+        "observed_rps": 0.09374367259495513,
+        "accepted_rps": 0.09374367259495513,
+        "successful_per_minute": 5.624620355697307,
+        "completed_during_sampling": 2,
+        "planned_seconds": 32,
+        "actual_seconds": 32.002159900031984,
+        "submitted": 3,
+        "accepted": 3,
+        "completed": 3,
+        "statuses": {
+          "202": 3
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 3
+        },
+        "routes": {
+          "agent": 3
+        },
+        "submit": {
+          "n": 3,
+          "p50_ms": 96.11789998598397,
+          "p95_ms": 221.1191999958828
+        },
+        "queue": {
+          "n": 3,
+          "p50_ms": 71.26092910766602,
+          "p95_ms": 132.57884979248047
+        },
+        "execution": {
+          "n": 3,
+          "p50_ms": 9168.943881988525,
+          "p95_ms": 9323.657035827637
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 237.03279998153448,
+          "p95_ms": 237.03279998153448
+        },
+        "mean_service_seconds": 9.2119619846344,
+        "max_queue": 0,
+        "drain_seconds": 4.582688499940559
+      },
+      "fast-0.5-1": {
+        "scenario": "fast",
+        "target_rps": 0.36963692739797616,
+        "observed_rps": 0.374946134301126,
+        "accepted_rps": 0.374946134301126,
+        "successful_per_minute": 22.496768058067563,
+        "completed_during_sampling": 14,
+        "planned_seconds": 40,
+        "actual_seconds": 40.005746499984525,
+        "submitted": 15,
+        "accepted": 15,
+        "completed": 15,
+        "statuses": {
+          "202": 15
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 15
+        },
+        "routes": {
+          "fast": 15
+        },
+        "submit": {
+          "n": 15,
+          "p50_ms": 91.25810000114143,
+          "p95_ms": 360.3254999034107
+        },
+        "queue": {
+          "n": 15,
+          "p50_ms": 56.43796920776367,
+          "p95_ms": 193.65501403808594
+        },
+        "execution": {
+          "n": 15,
+          "p50_ms": 2513.5810375213623,
+          "p95_ms": 3014.310836791992
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 241.88750004395843,
+          "p95_ms": 242.07999999634922
+        },
+        "mean_service_seconds": 2.571017694473267,
+        "max_queue": 0,
+        "drain_seconds": 0.8089013000717387,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "fast-0.8-1": {
+        "scenario": "fast",
+        "target_rps": 0.5914190838367619,
+        "observed_rps": 0.6001259274239732,
+        "accepted_rps": 0.6001259274239732,
+        "successful_per_minute": 36.00755564543839,
+        "completed_during_sampling": 23,
+        "planned_seconds": 40,
+        "actual_seconds": 39.99160660000052,
+        "submitted": 24,
+        "accepted": 24,
+        "completed": 24,
+        "statuses": {
+          "202": 24
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 24
+        },
+        "routes": {
+          "fast": 24
+        },
+        "submit": {
+          "n": 24,
+          "p50_ms": 82.52009993884712,
+          "p95_ms": 137.36920000519603
+        },
+        "queue": {
+          "n": 24,
+          "p50_ms": 55.21416664123535,
+          "p95_ms": 107.76090621948242
+        },
+        "execution": {
+          "n": 24,
+          "p50_ms": 2391.5841579437256,
+          "p95_ms": 2650.722026824951
+        },
+        "first_trace_sample": {
+          "n": 3,
+          "p50_ms": 269.86460003536195,
+          "p95_ms": 359.4766999594867
+        },
+        "mean_service_seconds": 2.44025049606959,
+        "max_queue": 0,
+        "drain_seconds": 1.5546364000765607,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "fast-1.0-1": {
+        "scenario": "fast",
+        "target_rps": 0.7392738547959523,
+        "observed_rps": 0.7497968950177132,
+        "accepted_rps": 0.7497968950177132,
+        "successful_per_minute": 44.98781370106279,
+        "completed_during_sampling": 28,
+        "planned_seconds": 40,
+        "actual_seconds": 40.010835199966095,
+        "submitted": 30,
+        "accepted": 30,
+        "completed": 30,
+        "statuses": {
+          "202": 30
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 30
+        },
+        "routes": {
+          "fast": 30
+        },
+        "submit": {
+          "n": 30,
+          "p50_ms": 87.80950005166233,
+          "p95_ms": 180.92070007696748
+        },
+        "queue": {
+          "n": 30,
+          "p50_ms": 55.29189109802246,
+          "p95_ms": 545.9859371185303
+        },
+        "execution": {
+          "n": 30,
+          "p50_ms": 2405.458927154541,
+          "p95_ms": 3075.8049488067627
+        },
+        "first_trace_sample": {
+          "n": 3,
+          "p50_ms": 256.3375000609085,
+          "p95_ms": 264.3326000543311
+        },
+        "mean_service_seconds": 2.48550132115682,
+        "max_queue": 0,
+        "drain_seconds": 2.2768363000359386,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "fast-1.0-2": {
+        "scenario": "fast",
+        "target_rps": 0.7392738547959523,
+        "observed_rps": 0.7496882402710556,
+        "accepted_rps": 0.7496882402710556,
+        "successful_per_minute": 44.98129441626334,
+        "completed_during_sampling": 28,
+        "planned_seconds": 40,
+        "actual_seconds": 40.016634100000374,
+        "submitted": 30,
+        "accepted": 30,
+        "completed": 30,
+        "statuses": {
+          "202": 30
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 30
+        },
+        "routes": {
+          "fast": 30
+        },
+        "submit": {
+          "n": 30,
+          "p50_ms": 99.06379994936287,
+          "p95_ms": 236.79389990866184
+        },
+        "queue": {
+          "n": 30,
+          "p50_ms": 71.54393196105957,
+          "p95_ms": 662.2309684753418
+        },
+        "execution": {
+          "n": 30,
+          "p50_ms": 2459.1779708862305,
+          "p95_ms": 3133.4919929504395
+        },
+        "first_trace_sample": {
+          "n": 3,
+          "p50_ms": 318.78189998678863,
+          "p95_ms": 634.7450000466779
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.5250743627548218,
+        "max_queue": 0,
+        "drain_seconds": 1.8694650999968871,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "fast-1.0-3": {
+        "scenario": "fast",
+        "target_rps": 0.7392738547959523,
+        "observed_rps": 0.7497926017435815,
+        "accepted_rps": 0.7497926017435815,
+        "successful_per_minute": 44.98755610461489,
+        "completed_during_sampling": 27,
+        "planned_seconds": 40,
+        "actual_seconds": 40.011064299964346,
+        "submitted": 30,
+        "accepted": 30,
+        "completed": 30,
+        "statuses": {
+          "202": 30
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 30
+        },
+        "routes": {
+          "fast": 30
+        },
+        "submit": {
+          "n": 30,
+          "p50_ms": 135.118400095962,
+          "p95_ms": 387.8659000620246
+        },
+        "queue": {
+          "n": 30,
+          "p50_ms": 1017.7500247955322,
+          "p95_ms": 2130.4538249969482
+        },
+        "execution": {
+          "n": 30,
+          "p50_ms": 2534.6078872680664,
+          "p95_ms": 3211.6429805755615
+        },
+        "first_trace_sample": {
+          "n": 3,
+          "p50_ms": 668.8496000133455,
+          "p95_ms": 2309.114500065334
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.672435371081034,
+        "max_queue": 1,
+        "drain_seconds": 3.227132700034417,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 2
+      },
+      "fast-1.2-1": {
+        "scenario": "fast",
+        "target_rps": 0.8871286257551428,
+        "observed_rps": 0.8997247719420638,
+        "accepted_rps": 0.8997247719420638,
+        "successful_per_minute": 53.98348631652382,
+        "completed_during_sampling": 31,
+        "planned_seconds": 40,
+        "actual_seconds": 40.012236100039445,
+        "submitted": 36,
+        "accepted": 36,
+        "completed": 36,
+        "statuses": {
+          "202": 36
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 36
+        },
+        "routes": {
+          "fast": 36
+        },
+        "submit": {
+          "n": 36,
+          "p50_ms": 82.0526999887079,
+          "p95_ms": 234.50499994214624
+        },
+        "queue": {
+          "n": 36,
+          "p50_ms": 1272.965908050537,
+          "p95_ms": 4311.814069747925
+        },
+        "execution": {
+          "n": 36,
+          "p50_ms": 2360.7990741729736,
+          "p95_ms": 3164.747953414917
+        },
+        "first_trace_sample": {
+          "n": 4,
+          "p50_ms": 861.8606000673026,
+          "p95_ms": 3121.298799989745
+        },
+        "mean_service_seconds": 2.4606071511904397,
+        "max_queue": 2,
+        "drain_seconds": 6.936158999917097,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 3
+      },
+      "fast-base": {
+        "scenario": "fast",
+        "target_rps": 0.29411764705882354,
+        "observed_rps": 0.3122929800070772,
+        "accepted_rps": 0.3122929800070772,
+        "successful_per_minute": 18.737578800424632,
+        "completed_during_sampling": 9,
+        "planned_seconds": 32,
+        "actual_seconds": 32.021212900057435,
+        "submitted": 10,
+        "accepted": 10,
+        "completed": 10,
+        "statuses": {
+          "202": 10
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 10
+        },
+        "routes": {
+          "fast": 10
+        },
+        "submit": {
+          "n": 10,
+          "p50_ms": 92.0802999753505,
+          "p95_ms": 390.5545000452548
+        },
+        "queue": {
+          "n": 10,
+          "p50_ms": 60.67705154418945,
+          "p95_ms": 670.727014541626
+        },
+        "execution": {
+          "n": 10,
+          "p50_ms": 2481.0800552368164,
+          "p95_ms": 3444.1089630126953
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 1004.4741999590769,
+          "p95_ms": 1004.4741999590769
+        },
+        "mean_service_seconds": 2.7053574085235597,
+        "max_queue": 0,
+        "drain_seconds": 1.2335140999639407
+      }
+    },
+    "capacity-c2-mixed": {
+      "mixed-0.5-1": {
+        "scenario": "mixed",
+        "target_rps": 0.2058825774385003,
+        "observed_rps": 0.22498722634986937,
+        "accepted_rps": 0.22498722634986937,
+        "successful_per_minute": 13.499233580992161,
+        "completed_during_sampling": 8,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00227100006305,
+        "submitted": 9,
+        "accepted": 9,
+        "completed": 9,
+        "statuses": {
+          "202": 9
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 9
+        },
+        "routes": {
+          "fast": 6,
+          "agent": 3
+        },
+        "submit": {
+          "n": 9,
+          "p50_ms": 111.58959998283535,
+          "p95_ms": 191.13749999087304
+        },
+        "queue": {
+          "n": 9,
+          "p50_ms": 75.54197311401367,
+          "p95_ms": 96.04001045227051
+        },
+        "execution": {
+          "n": 9,
+          "p50_ms": 2487.8618717193604,
+          "p95_ms": 10468.50609779358
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 278.8953999988735,
+          "p95_ms": 278.8953999988735
+        },
+        "mean_service_seconds": 4.877573887507121,
+        "max_queue": 0,
+        "drain_seconds": 9.60706259997096,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "mixed-0.8-1": {
+        "scenario": "mixed",
+        "target_rps": 0.32941212390160046,
+        "observed_rps": 0.349828467732981,
+        "accepted_rps": 0.349828467732981,
+        "successful_per_minute": 20.98970806397886,
+        "completed_during_sampling": 12,
+        "planned_seconds": 40,
+        "actual_seconds": 40.019613299984485,
+        "submitted": 14,
+        "accepted": 14,
+        "completed": 14,
+        "statuses": {
+          "202": 14
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 14
+        },
+        "routes": {
+          "fast": 10,
+          "agent": 4
+        },
+        "submit": {
+          "n": 14,
+          "p50_ms": 91.40340005978942,
+          "p95_ms": 223.9629999967292
+        },
+        "queue": {
+          "n": 14,
+          "p50_ms": 58.15291404724121,
+          "p95_ms": 176.09596252441406
+        },
+        "execution": {
+          "n": 14,
+          "p50_ms": 2648.9579677581787,
+          "p95_ms": 9785.52794456482
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 289.95030000805855,
+          "p95_ms": 318.94680007826537
+        },
+        "mean_service_seconds": 4.5389125517436435,
+        "max_queue": 0,
+        "drain_seconds": 6.0544188999338076,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "mixed-1.0-1": {
+        "scenario": "mixed",
+        "target_rps": 0.4117651548770006,
+        "observed_rps": 0.42493397482192413,
+        "accepted_rps": 0.42493397482192413,
+        "successful_per_minute": 25.496038489315445,
+        "completed_during_sampling": 14,
+        "planned_seconds": 40,
+        "actual_seconds": 40.0062150999438,
+        "submitted": 17,
+        "accepted": 17,
+        "completed": 17,
+        "statuses": {
+          "202": 17
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 17
+        },
+        "routes": {
+          "fast": 12,
+          "agent": 5
+        },
+        "submit": {
+          "n": 17,
+          "p50_ms": 97.75570000056177,
+          "p95_ms": 304.6629000455141
+        },
+        "queue": {
+          "n": 17,
+          "p50_ms": 344.6309566497803,
+          "p95_ms": 1090.5959606170654
+        },
+        "execution": {
+          "n": 17,
+          "p50_ms": 2629.390001296997,
+          "p95_ms": 11731.346845626831
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 328.0460999812931,
+          "p95_ms": 1284.9547999212518
+        },
+        "mean_service_seconds": 4.818655799416934,
+        "max_queue": 0,
+        "drain_seconds": 8.89621530007571,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "mixed-1.0-2": {
+        "scenario": "mixed",
+        "target_rps": 0.4117651548770006,
+        "observed_rps": 0.42511851241251164,
+        "accepted_rps": 0.42511851241251164,
+        "successful_per_minute": 25.507110744750698,
+        "completed_during_sampling": 14,
+        "planned_seconds": 40,
+        "actual_seconds": 39.98884900007397,
+        "submitted": 17,
+        "accepted": 17,
+        "completed": 17,
+        "statuses": {
+          "202": 17
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 17
+        },
+        "routes": {
+          "fast": 12,
+          "agent": 5
+        },
+        "submit": {
+          "n": 17,
+          "p50_ms": 114.6300999680534,
+          "p95_ms": 339.2269000178203
+        },
+        "queue": {
+          "n": 17,
+          "p50_ms": 460.7710838317871,
+          "p95_ms": 1534.121036529541
+        },
+        "execution": {
+          "n": 17,
+          "p50_ms": 2589.3959999084473,
+          "p95_ms": 10827.391862869263
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 221.36919992044568,
+          "p95_ms": 1611.955999978818
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 4.737399493946748,
+        "max_queue": 0,
+        "drain_seconds": 6.435464899986982,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "mixed-1.0-3": {
+        "scenario": "mixed",
+        "target_rps": 0.4117651548770006,
+        "observed_rps": 0.42480600702709387,
+        "accepted_rps": 0.42480600702709387,
+        "successful_per_minute": 25.488360421625632,
+        "completed_during_sampling": 14,
+        "planned_seconds": 40,
+        "actual_seconds": 40.018266499973834,
+        "submitted": 17,
+        "accepted": 17,
+        "completed": 17,
+        "statuses": {
+          "202": 17
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 17
+        },
+        "routes": {
+          "fast": 12,
+          "agent": 5
+        },
+        "submit": {
+          "n": 17,
+          "p50_ms": 89.78339994791895,
+          "p95_ms": 396.53999998699874
+        },
+        "queue": {
+          "n": 17,
+          "p50_ms": 445.4951286315918,
+          "p95_ms": 1372.4400997161865
+        },
+        "execution": {
+          "n": 17,
+          "p50_ms": 2745.2991008758545,
+          "p95_ms": 10397.926092147827
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 273.49880000110716,
+          "p95_ms": 803.7889000261202
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 4.762504227021162,
+        "max_queue": 0,
+        "drain_seconds": 8.10145439999178,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "mixed-1.2-1": {
+        "scenario": "mixed",
+        "target_rps": 0.4941181858524007,
+        "observed_rps": 0.5002251075517605,
+        "accepted_rps": 0.5002251075517605,
+        "successful_per_minute": 30.013506453105634,
+        "completed_during_sampling": 15,
+        "planned_seconds": 40,
+        "actual_seconds": 39.981999499956146,
+        "submitted": 20,
+        "accepted": 20,
+        "completed": 20,
+        "statuses": {
+          "202": 20
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 20
+        },
+        "routes": {
+          "fast": 14,
+          "agent": 6
+        },
+        "submit": {
+          "n": 20,
+          "p50_ms": 91.60489996429533,
+          "p95_ms": 222.91389992460608
+        },
+        "queue": {
+          "n": 20,
+          "p50_ms": 2829.4689655303955,
+          "p95_ms": 7289.12615776062
+        },
+        "execution": {
+          "n": 20,
+          "p50_ms": 2775.799036026001,
+          "p95_ms": 10204.262018203735
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 239.6599999628961,
+          "p95_ms": 3794.969499926083
+        },
+        "mean_service_seconds": 4.8689058184623715,
+        "max_queue": 2,
+        "drain_seconds": 14.94751810003072,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 3
+      },
+      "mixed-base": {
+        "scenario": "mixed",
+        "target_rps": 0.09046208991345575,
+        "observed_rps": 0.09519991762311145,
+        "accepted_rps": 0.09519991762311145,
+        "successful_per_minute": 5.7119950573866864,
+        "completed_during_sampling": 10,
+        "planned_seconds": 105.01636662483214,
+        "actual_seconds": 105.042107700021,
+        "submitted": 10,
+        "accepted": 10,
+        "completed": 10,
+        "statuses": {
+          "202": 10
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 10
+        },
+        "routes": {
+          "fast": 7,
+          "agent": 3
+        },
+        "submit": {
+          "n": 10,
+          "p50_ms": 105.5709000211209,
+          "p95_ms": 227.16060001403093
+        },
+        "queue": {
+          "n": 10,
+          "p50_ms": 91.63403511047363,
+          "p95_ms": 234.7738742828369
+        },
+        "execution": {
+          "n": 10,
+          "p50_ms": 2531.416893005371,
+          "p95_ms": 11156.454086303711
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 461.1710000317544,
+          "p95_ms": 461.1710000317544
+        },
+        "mean_service_seconds": 4.857137560844421,
+        "max_queue": 0,
+        "drain_seconds": 0.0004059999482706189
+      }
+    },
+    "capacity-c4": {
+      "agent-0.5-1": {
+        "scenario": "agent",
+        "target_rps": 0.21483086351803765,
+        "observed_rps": 0.22485116258367177,
+        "accepted_rps": 0.22485116258367177,
+        "successful_per_minute": 13.491069755020305,
+        "completed_during_sampling": 7,
+        "planned_seconds": 40,
+        "actual_seconds": 40.02647749998141,
+        "submitted": 9,
+        "accepted": 9,
+        "completed": 9,
+        "statuses": {
+          "202": 9
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 9
+        },
+        "routes": {
+          "agent": 9
+        },
+        "submit": {
+          "n": 9,
+          "p50_ms": 96.9897999893874,
+          "p95_ms": 336.254799971357
+        },
+        "queue": {
+          "n": 9,
+          "p50_ms": 59.91697311401367,
+          "p95_ms": 279.88386154174805
+        },
+        "execution": {
+          "n": 9,
+          "p50_ms": 9707.270860671997,
+          "p95_ms": 10731.24098777771
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 195.8642000099644,
+          "p95_ms": 195.8642000099644
+        },
+        "mean_service_seconds": 9.874104102452597,
+        "max_queue": 0,
+        "drain_seconds": 7.384614499984309,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "agent-0.8-1": {
+        "scenario": "agent",
+        "target_rps": 0.34372938162886024,
+        "observed_rps": 0.349948659032396,
+        "accepted_rps": 0.349948659032396,
+        "successful_per_minute": 20.99691954194376,
+        "completed_during_sampling": 11,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00586839998141,
+        "submitted": 14,
+        "accepted": 14,
+        "completed": 14,
+        "statuses": {
+          "202": 14
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 14
+        },
+        "routes": {
+          "agent": 14
+        },
+        "submit": {
+          "n": 14,
+          "p50_ms": 85.4585999622941,
+          "p95_ms": 131.73030002508312
+        },
+        "queue": {
+          "n": 14,
+          "p50_ms": 52.07109451293945,
+          "p95_ms": 98.39200973510742
+        },
+        "execution": {
+          "n": 14,
+          "p50_ms": 9118.070840835571,
+          "p95_ms": 9345.947980880737
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 203.06430000346154,
+          "p95_ms": 281.93129994906485
+        },
+        "mean_service_seconds": 9.164602177483696,
+        "max_queue": 0,
+        "drain_seconds": 7.296134899952449,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "agent-0.8-2": {
+        "scenario": "agent",
+        "target_rps": 0.34372938162886024,
+        "observed_rps": 0.34997499516160496,
+        "accepted_rps": 0.34997499516160496,
+        "successful_per_minute": 20.998499709696297,
+        "completed_during_sampling": 11,
+        "planned_seconds": 40,
+        "actual_seconds": 40.002857899991795,
+        "submitted": 14,
+        "accepted": 14,
+        "completed": 14,
+        "statuses": {
+          "202": 14
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 14
+        },
+        "routes": {
+          "agent": 14
+        },
+        "submit": {
+          "n": 14,
+          "p50_ms": 101.19459999259561,
+          "p95_ms": 358.4411999909207
+        },
+        "queue": {
+          "n": 14,
+          "p50_ms": 66.00308418273926,
+          "p95_ms": 257.5712203979492
+        },
+        "execution": {
+          "n": 14,
+          "p50_ms": 9492.707014083862,
+          "p95_ms": 10901.831865310669
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 232.99940000288188,
+          "p95_ms": 445.51930006127805
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 9.880433116640363,
+        "max_queue": 0,
+        "drain_seconds": 7.606391599983908,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "agent-0.8-3": {
+        "scenario": "agent",
+        "target_rps": 0.34372938162886024,
+        "observed_rps": 0.3501361889727189,
+        "accepted_rps": 0.3501361889727189,
+        "successful_per_minute": 21.008171338363134,
+        "completed_during_sampling": 11,
+        "planned_seconds": 40,
+        "actual_seconds": 39.98444159992505,
+        "submitted": 14,
+        "accepted": 14,
+        "completed": 14,
+        "statuses": {
+          "202": 14
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 14
+        },
+        "routes": {
+          "agent": 14
+        },
+        "submit": {
+          "n": 14,
+          "p50_ms": 158.8513000169769,
+          "p95_ms": 234.52669999096543
+        },
+        "queue": {
+          "n": 14,
+          "p50_ms": 100.79097747802734,
+          "p95_ms": 172.61981964111328
+        },
+        "execution": {
+          "n": 14,
+          "p50_ms": 9819.491863250732,
+          "p95_ms": 10483.259916305542
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 358.12519991304725,
+          "p95_ms": 488.5962000116706
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 9.85433622768947,
+        "max_queue": 0,
+        "drain_seconds": 8.762717599980533,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "agent-1.0-1": {
+        "scenario": "agent",
+        "target_rps": 0.4296617270360753,
+        "observed_rps": 0.4502051506088191,
+        "accepted_rps": 0.4502051506088191,
+        "successful_per_minute": 27.012309036529146,
+        "completed_during_sampling": 13,
+        "planned_seconds": 40,
+        "actual_seconds": 39.98177269997541,
+        "submitted": 18,
+        "accepted": 18,
+        "completed": 18,
+        "statuses": {
+          "202": 18
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 18
+        },
+        "routes": {
+          "agent": 18
+        },
+        "submit": {
+          "n": 18,
+          "p50_ms": 106.7635000217706,
+          "p95_ms": 201.05859998147935
+        },
+        "queue": {
+          "n": 18,
+          "p50_ms": 711.5578651428223,
+          "p95_ms": 2722.644090652466
+        },
+        "execution": {
+          "n": 18,
+          "p50_ms": 9713.517904281616,
+          "p95_ms": 10072.686910629272
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 206.85730001423508,
+          "p95_ms": 1205.1625999156386
+        },
+        "mean_service_seconds": 9.654871477021112,
+        "max_queue": 1,
+        "drain_seconds": 12.182113299961202,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "agent-1.0-2": {
+        "scenario": "agent",
+        "target_rps": 0.4296617270360753,
+        "observed_rps": 0.449844985666417,
+        "accepted_rps": 0.449844985666417,
+        "successful_per_minute": 26.99069913998502,
+        "completed_during_sampling": 12,
+        "planned_seconds": 40,
+        "actual_seconds": 40.01378380006645,
+        "submitted": 18,
+        "accepted": 18,
+        "completed": 18,
+        "statuses": {
+          "202": 18
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 18
+        },
+        "routes": {
+          "agent": 18
+        },
+        "submit": {
+          "n": 18,
+          "p50_ms": 111.70169990509748,
+          "p95_ms": 273.68129999376833
+        },
+        "queue": {
+          "n": 18,
+          "p50_ms": 1157.392978668213,
+          "p95_ms": 3658.745050430298
+        },
+        "execution": {
+          "n": 18,
+          "p50_ms": 10060.354948043823,
+          "p95_ms": 10628.824949264526
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 453.89550004620105,
+          "p95_ms": 1478.262300021015
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 10.075175695949131,
+        "max_queue": 1,
+        "drain_seconds": 13.219471300020814,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 2
+      },
+      "agent-1.0-3": {
+        "scenario": "agent",
+        "target_rps": 0.4296617270360753,
+        "observed_rps": 0.4498300845585414,
+        "accepted_rps": 0.4498300845585414,
+        "successful_per_minute": 26.989805073512482,
+        "completed_during_sampling": 12,
+        "planned_seconds": 40,
+        "actual_seconds": 40.01510929991491,
+        "submitted": 18,
+        "accepted": 18,
+        "completed": 18,
+        "statuses": {
+          "202": 18
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 18
+        },
+        "routes": {
+          "agent": 18
+        },
+        "submit": {
+          "n": 18,
+          "p50_ms": 150.10019997134805,
+          "p95_ms": 293.2792999781668
+        },
+        "queue": {
+          "n": 18,
+          "p50_ms": 1065.0439262390137,
+          "p95_ms": 4328.784942626953
+        },
+        "execution": {
+          "n": 18,
+          "p50_ms": 10068.955898284912,
+          "p95_ms": 10936.593055725098
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 213.36709999013692,
+          "p95_ms": 3078.4372000489384
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 10.132150650024414,
+        "max_queue": 1,
+        "drain_seconds": 13.74739120004233,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 2
+      },
+      "agent-1.2-1": {
+        "scenario": "agent",
+        "target_rps": 0.5155940724432904,
+        "observed_rps": 0.524693914557612,
+        "accepted_rps": 0.524693914557612,
+        "successful_per_minute": 31.481634873456724,
+        "completed_during_sampling": 13,
+        "planned_seconds": 40,
+        "actual_seconds": 40.02333440002985,
+        "submitted": 21,
+        "accepted": 21,
+        "completed": 21,
+        "statuses": {
+          "202": 21
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 21
+        },
+        "routes": {
+          "agent": 21
+        },
+        "submit": {
+          "n": 21,
+          "p50_ms": 103.24810002930462,
+          "p95_ms": 300.66479998640716
+        },
+        "queue": {
+          "n": 21,
+          "p50_ms": 4805.882215499878,
+          "p95_ms": 9365.084171295166
+        },
+        "execution": {
+          "n": 21,
+          "p50_ms": 9728.587865829468,
+          "p95_ms": 11296.000957489014
+        },
+        "first_trace_sample": {
+          "n": 3,
+          "p50_ms": 4102.752699982375,
+          "p95_ms": 11382.226700079627
+        },
+        "mean_service_seconds": 10.037060362952095,
+        "max_queue": 3,
+        "drain_seconds": 19.71631189994514,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 5
+      },
+      "agent-base": {
+        "scenario": "agent",
+        "target_rps": 0.07352941176470588,
+        "observed_rps": 0.09370876170234342,
+        "accepted_rps": 0.09370876170234342,
+        "successful_per_minute": 5.622525702140605,
+        "completed_during_sampling": 2,
+        "planned_seconds": 32,
+        "actual_seconds": 32.01408220001031,
+        "submitted": 3,
+        "accepted": 3,
+        "completed": 3,
+        "statuses": {
+          "202": 3
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 3
+        },
+        "routes": {
+          "agent": 3
+        },
+        "submit": {
+          "n": 3,
+          "p50_ms": 117.67389997839928,
+          "p95_ms": 118.70560003444552
+        },
+        "queue": {
+          "n": 3,
+          "p50_ms": 52.56390571594238,
+          "p95_ms": 52.65998840332031
+        },
+        "execution": {
+          "n": 3,
+          "p50_ms": 9321.698904037476,
+          "p95_ms": 9501.768112182617
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 193.02050000987947,
+          "p95_ms": 193.02050000987947
+        },
+        "mean_service_seconds": 9.309649308522543,
+        "max_queue": 0,
+        "drain_seconds": 4.55927490000613
+      },
+      "fast-0.5-1": {
+        "scenario": "fast",
+        "target_rps": 0.789183735714486,
+        "observed_rps": 0.7997190586944172,
+        "accepted_rps": 0.7997190586944172,
+        "successful_per_minute": 47.98314352166503,
+        "completed_during_sampling": 30,
+        "planned_seconds": 40,
+        "actual_seconds": 40.01405200001318,
+        "submitted": 32,
+        "accepted": 32,
+        "completed": 32,
+        "statuses": {
+          "202": 32
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 32
+        },
+        "routes": {
+          "fast": 32
+        },
+        "submit": {
+          "n": 32,
+          "p50_ms": 78.5533000016585,
+          "p95_ms": 139.03610000852495
+        },
+        "queue": {
+          "n": 32,
+          "p50_ms": 51.712989807128906,
+          "p95_ms": 80.46913146972656
+        },
+        "execution": {
+          "n": 32,
+          "p50_ms": 2404.386043548584,
+          "p95_ms": 2483.330011367798
+        },
+        "first_trace_sample": {
+          "n": 4,
+          "p50_ms": 201.03190001100302,
+          "p95_ms": 288.4327999781817
+        },
+        "mean_service_seconds": 2.4038213938474655,
+        "max_queue": 0,
+        "drain_seconds": 1.9436387000605464,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 0
+      },
+      "fast-0.5-2": {
+        "scenario": "fast",
+        "target_rps": 0.789183735714486,
+        "observed_rps": 0.8000699501174732,
+        "accepted_rps": 0.8000699501174732,
+        "successful_per_minute": 48.00419700704839,
+        "completed_during_sampling": 28,
+        "planned_seconds": 40,
+        "actual_seconds": 39.99650279991329,
+        "submitted": 32,
+        "accepted": 32,
+        "completed": 32,
+        "statuses": {
+          "202": 32
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 32
+        },
+        "routes": {
+          "fast": 32
+        },
+        "submit": {
+          "n": 32,
+          "p50_ms": 160.02519999165088,
+          "p95_ms": 455.9470999520272
+        },
+        "queue": {
+          "n": 32,
+          "p50_ms": 103.16801071166992,
+          "p95_ms": 328.25493812561035
+        },
+        "execution": {
+          "n": 32,
+          "p50_ms": 2767.8840160369873,
+          "p95_ms": 4407.600879669189
+        },
+        "first_trace_sample": {
+          "n": 4,
+          "p50_ms": 486.21270002331585,
+          "p95_ms": 793.573800008744
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 3.0164313167333603,
+        "max_queue": 0,
+        "drain_seconds": 3.299343300051987,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "fast-0.5-3": {
+        "scenario": "fast",
+        "target_rps": 0.789183735714486,
+        "observed_rps": 0.8000111081526712,
+        "accepted_rps": 0.8000111081526712,
+        "successful_per_minute": 48.00066648916027,
+        "completed_during_sampling": 30,
+        "planned_seconds": 40,
+        "actual_seconds": 39.99944460007828,
+        "submitted": 32,
+        "accepted": 32,
+        "completed": 32,
+        "statuses": {
+          "202": 32
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 32
+        },
+        "routes": {
+          "fast": 32
+        },
+        "submit": {
+          "n": 32,
+          "p50_ms": 132.0998000446707,
+          "p95_ms": 349.65930006001145
+        },
+        "queue": {
+          "n": 32,
+          "p50_ms": 84.49792861938477,
+          "p95_ms": 217.5600528717041
+        },
+        "execution": {
+          "n": 32,
+          "p50_ms": 2761.7058753967285,
+          "p95_ms": 3534.05499458313
+        },
+        "first_trace_sample": {
+          "n": 4,
+          "p50_ms": 303.5105000017211,
+          "p95_ms": 678.4255999373272
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.860626243054867,
+        "max_queue": 0,
+        "drain_seconds": 2.3441919999895617,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "fast-0.8-1": {
+        "scenario": "fast",
+        "target_rps": 1.2626939771431775,
+        "observed_rps": 1.2746564195479264,
+        "accepted_rps": 1.2746564195479264,
+        "successful_per_minute": 76.47938517287558,
+        "completed_during_sampling": 47,
+        "planned_seconds": 40,
+        "actual_seconds": 40.010781900025904,
+        "submitted": 51,
+        "accepted": 51,
+        "completed": 51,
+        "statuses": {
+          "202": 51
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 51
+        },
+        "routes": {
+          "fast": 51
+        },
+        "submit": {
+          "n": 51,
+          "p50_ms": 87.72379998117685,
+          "p95_ms": 146.1323999101296
+        },
+        "queue": {
+          "n": 51,
+          "p50_ms": 53.89285087585449,
+          "p95_ms": 127.45213508605957
+        },
+        "execution": {
+          "n": 51,
+          "p50_ms": 2537.0850563049316,
+          "p95_ms": 2738.301992416382
+        },
+        "first_trace_sample": {
+          "n": 6,
+          "p50_ms": 264.4778999965638,
+          "p95_ms": 389.13589995354414
+        },
+        "mean_service_seconds": 2.548787163753136,
+        "max_queue": 0,
+        "drain_seconds": 2.2583334000082687,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "fast-0.8-2": {
+        "scenario": "fast",
+        "target_rps": 1.2626939771431775,
+        "observed_rps": 1.274964657977735,
+        "accepted_rps": 1.274964657977735,
+        "successful_per_minute": 76.4978794786641,
+        "completed_during_sampling": 45,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00110880006105,
+        "submitted": 51,
+        "accepted": 51,
+        "completed": 51,
+        "statuses": {
+          "202": 51
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 51
+        },
+        "routes": {
+          "fast": 51
+        },
+        "submit": {
+          "n": 51,
+          "p50_ms": 161.17289999965578,
+          "p95_ms": 347.01449994463474
+        },
+        "queue": {
+          "n": 51,
+          "p50_ms": 100.92902183532715,
+          "p95_ms": 1238.5239601135254
+        },
+        "execution": {
+          "n": 51,
+          "p50_ms": 2703.688144683838,
+          "p95_ms": 4013.6759281158447
+        },
+        "first_trace_sample": {
+          "n": 6,
+          "p50_ms": 430.68099999800324,
+          "p95_ms": 2065.9340999554843
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.907400921279309,
+        "max_queue": 0,
+        "drain_seconds": 4.726833299966529,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 2
+      },
+      "fast-0.8-3": {
+        "scenario": "fast",
+        "target_rps": 1.2626939771431775,
+        "observed_rps": 1.2751442666344808,
+        "accepted_rps": 1.2751442666344808,
+        "successful_per_minute": 76.50865599806885,
+        "completed_during_sampling": 47,
+        "planned_seconds": 40,
+        "actual_seconds": 39.995474499999546,
+        "submitted": 51,
+        "accepted": 51,
+        "completed": 51,
+        "statuses": {
+          "202": 51
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 51
+        },
+        "routes": {
+          "fast": 51
+        },
+        "submit": {
+          "n": 51,
+          "p50_ms": 174.29519991856068,
+          "p95_ms": 407.20999997574836
+        },
+        "queue": {
+          "n": 51,
+          "p50_ms": 154.0811061859131,
+          "p95_ms": 1113.3520603179932
+        },
+        "execution": {
+          "n": 51,
+          "p50_ms": 2783.015012741089,
+          "p95_ms": 3568.3929920196533
+        },
+        "first_trace_sample": {
+          "n": 6,
+          "p50_ms": 411.1056999536231,
+          "p95_ms": 768.6275000451133
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.8603257104462267,
+        "max_queue": 1,
+        "drain_seconds": 2.418667700025253,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "fast-1.0-1": {
+        "scenario": "fast",
+        "target_rps": 1.578367471428972,
+        "observed_rps": 1.5997217563953121,
+        "accepted_rps": 1.5997217563953121,
+        "successful_per_minute": 95.98330538371873,
+        "completed_during_sampling": 59,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00695730000734,
+        "submitted": 64,
+        "accepted": 64,
+        "completed": 64,
+        "statuses": {
+          "202": 64
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 64
+        },
+        "routes": {
+          "fast": 64
+        },
+        "submit": {
+          "n": 64,
+          "p50_ms": 78.76569998916239,
+          "p95_ms": 146.19749994017184
+        },
+        "queue": {
+          "n": 64,
+          "p50_ms": 54.42094802856445,
+          "p95_ms": 752.1491050720215
+        },
+        "execution": {
+          "n": 64,
+          "p50_ms": 2431.2658309936523,
+          "p95_ms": 2721.972942352295
+        },
+        "first_trace_sample": {
+          "n": 7,
+          "p50_ms": 215.68020002450794,
+          "p95_ms": 921.8760000076145
+        },
+        "mean_service_seconds": 2.4787130914628506,
+        "max_queue": 1,
+        "drain_seconds": 4.130100999958813,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 2
+      },
+      "fast-1.0-2": {
+        "scenario": "fast",
+        "target_rps": 1.578367471428972,
+        "observed_rps": 1.599923343671146,
+        "accepted_rps": 1.599923343671146,
+        "successful_per_minute": 95.99540062026875,
+        "completed_during_sampling": 48,
+        "planned_seconds": 40,
+        "actual_seconds": 40.00191650004126,
+        "submitted": 64,
+        "accepted": 64,
+        "completed": 64,
+        "statuses": {
+          "202": 64
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 64
+        },
+        "routes": {
+          "fast": 64
+        },
+        "submit": {
+          "n": 64,
+          "p50_ms": 150.18889994826168,
+          "p95_ms": 378.53890005499125
+        },
+        "queue": {
+          "n": 64,
+          "p50_ms": 3616.5859699249268,
+          "p95_ms": 6922.197103500366
+        },
+        "execution": {
+          "n": 64,
+          "p50_ms": 2832.4899673461914,
+          "p95_ms": 3456.7461013793945
+        },
+        "first_trace_sample": {
+          "n": 7,
+          "p50_ms": 3848.605400067754,
+          "p95_ms": 7680.165700032376
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.895839635282755,
+        "max_queue": 11,
+        "drain_seconds": 9.1466343998909,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 10
+      },
+      "fast-1.0-3": {
+        "scenario": "fast",
+        "target_rps": 1.578367471428972,
+        "observed_rps": 1.600458559383525,
+        "accepted_rps": 1.600458559383525,
+        "successful_per_minute": 96.0275135630115,
+        "completed_during_sampling": 54,
+        "planned_seconds": 40,
+        "actual_seconds": 39.98853930004407,
+        "submitted": 64,
+        "accepted": 64,
+        "completed": 64,
+        "statuses": {
+          "202": 64
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 64
+        },
+        "routes": {
+          "fast": 64
+        },
+        "submit": {
+          "n": 64,
+          "p50_ms": 160.33620003145188,
+          "p95_ms": 380.11329993605614
+        },
+        "queue": {
+          "n": 64,
+          "p50_ms": 806.128978729248,
+          "p95_ms": 4184.095859527588
+        },
+        "execution": {
+          "n": 64,
+          "p50_ms": 2647.258996963501,
+          "p95_ms": 3391.075849533081
+        },
+        "first_trace_sample": {
+          "n": 7,
+          "p50_ms": 1453.0439999653026,
+          "p95_ms": 5093.3033000910655
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 2.752049718052149,
+        "max_queue": 5,
+        "drain_seconds": 7.000362499966286,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 5
+      },
+      "fast-1.2-1": {
+        "scenario": "fast",
+        "target_rps": 1.8940409657147663,
+        "observed_rps": 1.900748072665421,
+        "accepted_rps": 1.900748072665421,
+        "successful_per_minute": 114.04488435992526,
+        "completed_during_sampling": 59,
+        "planned_seconds": 40,
+        "actual_seconds": 39.9842573000351,
+        "submitted": 76,
+        "accepted": 76,
+        "completed": 76,
+        "statuses": {
+          "202": 76
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 76
+        },
+        "routes": {
+          "fast": 76
+        },
+        "submit": {
+          "n": 76,
+          "p50_ms": 127.23939993884414,
+          "p95_ms": 226.5064000384882
+        },
+        "queue": {
+          "n": 76,
+          "p50_ms": 3834.026098251343,
+          "p95_ms": 8397.532939910889
+        },
+        "execution": {
+          "n": 76,
+          "p50_ms": 2525.3429412841797,
+          "p95_ms": 2925.321102142334
+        },
+        "first_trace_sample": {
+          "n": 8,
+          "p50_ms": 3570.876599987969,
+          "p95_ms": 8089.220000081696
+        },
+        "mean_service_seconds": 2.5507043474598934,
+        "max_queue": 13,
+        "drain_seconds": 10.697628899943084,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 13
+      },
+      "fast-base": {
+        "scenario": "fast",
+        "target_rps": 0.29411764705882354,
+        "observed_rps": 0.31245388766480947,
+        "accepted_rps": 0.31245388766480947,
+        "successful_per_minute": 18.74723325988857,
+        "completed_during_sampling": 9,
+        "planned_seconds": 32,
+        "actual_seconds": 32.00472259998787,
+        "submitted": 10,
+        "accepted": 10,
+        "completed": 10,
+        "statuses": {
+          "202": 10
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 10
+        },
+        "routes": {
+          "fast": 10
+        },
+        "submit": {
+          "n": 10,
+          "p50_ms": 93.32280000671744,
+          "p95_ms": 137.65930000226945
+        },
+        "queue": {
+          "n": 10,
+          "p50_ms": 61.261892318725586,
+          "p95_ms": 226.45092010498047
+        },
+        "execution": {
+          "n": 10,
+          "p50_ms": 2439.6069049835205,
+          "p95_ms": 3315.211057662964
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 569.3644999992102,
+          "p95_ms": 569.3644999992102
+        },
+        "mean_service_seconds": 2.534264087677002,
+        "max_queue": 0,
+        "drain_seconds": 1.2394630000926554
+      }
+    },
+    "capacity-c4-mixed": {
+      "mixed-0.5-1": {
+        "scenario": "mixed",
+        "target_rps": 0.43739482206907604,
+        "observed_rps": 0.4501054675879665,
+        "accepted_rps": 0.4501054675879665,
+        "successful_per_minute": 27.006328055277987,
+        "completed_during_sampling": 15,
+        "planned_seconds": 40,
+        "actual_seconds": 39.99062729999423,
+        "submitted": 18,
+        "accepted": 18,
+        "completed": 18,
+        "statuses": {
+          "202": 18
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 18
+        },
+        "routes": {
+          "fast": 13,
+          "agent": 5
+        },
+        "submit": {
+          "n": 18,
+          "p50_ms": 270.9912999998778,
+          "p95_ms": 616.5345000335947
+        },
+        "queue": {
+          "n": 18,
+          "p50_ms": 206.5110206604004,
+          "p95_ms": 519.582986831665
+        },
+        "execution": {
+          "n": 18,
+          "p50_ms": 3622.6768493652344,
+          "p95_ms": 14710.78109741211
+        },
+        "first_trace_sample": {
+          "n": 2,
+          "p50_ms": 276.4519000193104,
+          "p95_ms": 1131.4653999870643
+        },
+        "mean_service_seconds": 6.004658712281121,
+        "max_queue": 0,
+        "drain_seconds": 5.600944599951617,
+        "acceptance_checks": {
+          "queue_stable": true,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 1
+      },
+      "mixed-0.8-1": {
+        "scenario": "mixed",
+        "target_rps": 0.6998317153105217,
+        "observed_rps": 0.6995750431394675,
+        "accepted_rps": 0.6995750431394675,
+        "successful_per_minute": 41.974502588368054,
+        "completed_during_sampling": 21,
+        "planned_seconds": 40,
+        "actual_seconds": 40.02429800003301,
+        "submitted": 28,
+        "accepted": 28,
+        "completed": 28,
+        "statuses": {
+          "202": 28
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 28
+        },
+        "routes": {
+          "fast": 20,
+          "agent": 8
+        },
+        "submit": {
+          "n": 28,
+          "p50_ms": 312.3206999152899,
+          "p95_ms": 545.7890999969095
+        },
+        "queue": {
+          "n": 28,
+          "p50_ms": 1859.2948913574219,
+          "p95_ms": 5730.845212936401
+        },
+        "execution": {
+          "n": 28,
+          "p50_ms": 3902.592897415161,
+          "p95_ms": 14084.385871887207
+        },
+        "first_trace_sample": {
+          "n": 3,
+          "p50_ms": 1008.3405000623316,
+          "p95_ms": 5094.252799986862
+        },
+        "mean_service_seconds": 6.272920591490609,
+        "max_queue": 3,
+        "drain_seconds": 12.917889600037597,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 4
+      },
+      "mixed-1.0-1": {
+        "scenario": "mixed",
+        "target_rps": 0.8747896441381521,
+        "observed_rps": 0.8747711664226046,
+        "accepted_rps": 0.8747711664226046,
+        "successful_per_minute": 52.48626998535627,
+        "completed_during_sampling": 28,
+        "planned_seconds": 40,
+        "actual_seconds": 40.010463700047694,
+        "submitted": 35,
+        "accepted": 35,
+        "completed": 35,
+        "statuses": {
+          "202": 35
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 35
+        },
+        "routes": {
+          "fast": 25,
+          "agent": 10
+        },
+        "submit": {
+          "n": 35,
+          "p50_ms": 135.47910004854202,
+          "p95_ms": 335.878900019452
+        },
+        "queue": {
+          "n": 35,
+          "p50_ms": 985.9230518341064,
+          "p95_ms": 3698.812961578369
+        },
+        "execution": {
+          "n": 35,
+          "p50_ms": 2797.9800701141357,
+          "p95_ms": 10762.861013412476
+        },
+        "first_trace_sample": {
+          "n": 4,
+          "p50_ms": 1022.5609999615699,
+          "p95_ms": 3944.981799926609
+        },
+        "mean_service_seconds": 4.834532288142613,
+        "max_queue": 2,
+        "drain_seconds": 10.673408800037578,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": false,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 4
+      },
+      "mixed-1.2-1": {
+        "scenario": "mixed",
+        "target_rps": 1.0497475729657826,
+        "observed_rps": 1.0501590702206824,
+        "accepted_rps": 1.0501590702206824,
+        "successful_per_minute": 63.00954421324095,
+        "completed_during_sampling": 31,
+        "planned_seconds": 40,
+        "actual_seconds": 39.993941099965014,
+        "submitted": 42,
+        "accepted": 42,
+        "completed": 42,
+        "statuses": {
+          "202": 42
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 42
+        },
+        "routes": {
+          "fast": 30,
+          "agent": 12
+        },
+        "submit": {
+          "n": 42,
+          "p50_ms": 111.52209993451834,
+          "p95_ms": 256.3170000212267
+        },
+        "queue": {
+          "n": 42,
+          "p50_ms": 3347.5608825683594,
+          "p95_ms": 7855.111837387085
+        },
+        "execution": {
+          "n": 42,
+          "p50_ms": 2714.2980098724365,
+          "p95_ms": 10717.750072479248
+        },
+        "first_trace_sample": {
+          "n": 5,
+          "p50_ms": 4058.120399946347,
+          "p95_ms": 10754.180199932307
+        },
+        "observation_errors": {},
+        "mean_service_seconds": 4.738007153783526,
+        "max_queue": 8,
+        "drain_seconds": 15.183123600087129,
+        "acceptance_checks": {
+          "queue_stable": false,
+          "accepted_success": true,
+          "unexpected_http_below_1pct": true,
+          "submit_p95_within_twice_baseline": true,
+          "no_admission_rejections": true,
+          "host_reached_target": true
+        },
+        "estimated_server_queue_second_half_max": 7
+      },
+      "mixed-base": {
+        "scenario": "mixed",
+        "target_rps": 0.08951285979918236,
+        "observed_rps": 0.09422604478941468,
+        "accepted_rps": 0.09422604478941468,
+        "successful_per_minute": 5.653562687364881,
+        "completed_during_sampling": 10,
+        "planned_seconds": 106.13000211715699,
+        "actual_seconds": 106.12776990002021,
+        "submitted": 10,
+        "accepted": 10,
+        "completed": 10,
+        "statuses": {
+          "202": 10
+        },
+        "admission_codes": {},
+        "terminal": {
+          "completed": 10
+        },
+        "routes": {
+          "fast": 7,
+          "agent": 3
+        },
+        "submit": {
+          "n": 10,
+          "p50_ms": 94.44240003358573,
+          "p95_ms": 139.59390006493777
+        },
+        "queue": {
+          "n": 10,
+          "p50_ms": 60.40787696838379,
+          "p95_ms": 240.19217491149902
+        },
+        "execution": {
+          "n": 10,
+          "p50_ms": 2484.4000339508057,
+          "p95_ms": 9833.33706855774
+        },
+        "first_trace_sample": {
+          "n": 1,
+          "p50_ms": 486.82210000697523,
+          "p95_ms": 486.82210000697523
+        },
+        "mean_service_seconds": 4.572527837753296,
+        "max_queue": 0,
+        "drain_seconds": 0.0007646000012755394
+      }
+    },
+    "capacity-confirmed.json": {}
+  },
+  "sse": [
+    {
+      "concurrency": 1,
+      "mode": "distinct",
+      "scenario": "fast",
+      "runs": 1,
+      "routes": {
+        "fast": 1
+      },
+      "tools": 0,
+      "complete": 1,
+      "connections": 1,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 1,
+        "p50_ms": 185.7933000428602,
+        "p95_ms": 185.7933000428602
+      },
+      "event_since_subscribe": {
+        "n": 5,
+        "p50_ms": 277.5713000446558,
+        "p95_ms": 2539.885399979539
+      },
+      "reconnect": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null
+      }
+    },
+    {
+      "concurrency": 10,
+      "mode": "distinct",
+      "scenario": "fast",
+      "runs": 10,
+      "routes": {
+        "fast": 10
+      },
+      "tools": 0,
+      "complete": 10,
+      "connections": 10,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 10,
+        "p50_ms": 2130.204200046137,
+        "p95_ms": 5121.826599934138
+      },
+      "event_since_subscribe": {
+        "n": 50,
+        "p50_ms": 2929.7108999453485,
+        "p95_ms": 6383.223699987866
+      },
+      "reconnect": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null
+      }
+    },
+    {
+      "concurrency": 25,
+      "mode": "distinct",
+      "scenario": "fast",
+      "runs": 25,
+      "routes": {
+        "fast": 25
+      },
+      "tools": 0,
+      "complete": 25,
+      "connections": 25,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 25,
+        "p50_ms": 6586.774000083096,
+        "p95_ms": 12335.031599970534
+      },
+      "event_since_subscribe": {
+        "n": 125,
+        "p50_ms": 7869.338399963453,
+        "p95_ms": 14697.59510003496
+      },
+      "reconnect": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null
+      }
+    },
+    {
+      "concurrency": 50,
+      "mode": "distinct",
+      "scenario": "fast",
+      "runs": 50,
+      "routes": {
+        "fast": 50
+      },
+      "tools": 0,
+      "complete": 50,
+      "connections": 50,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 50,
+        "p50_ms": 13409.138899995014,
+        "p95_ms": 26182.037099963054
+      },
+      "event_since_subscribe": {
+        "n": 250,
+        "p50_ms": 14614.564700052142,
+        "p95_ms": 26734.63860002812
+      },
+      "reconnect": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null
+      }
+    },
+    {
+      "concurrency": 1,
+      "mode": "reconnect",
+      "scenario": "agent",
+      "runs": 1,
+      "routes": {
+        "agent": 1
+      },
+      "tools": 1,
+      "complete": 1,
+      "connections": 1,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 1,
+        "p50_ms": 265.44740004464984,
+        "p95_ms": 265.44740004464984
+      },
+      "event_since_subscribe": {
+        "n": 15,
+        "p50_ms": 4739.963100058958,
+        "p95_ms": 9341.577799990773
+      },
+      "reconnect": {
+        "n": 1,
+        "p50_ms": 90.15960001852363,
+        "p95_ms": 90.15960001852363
+      }
+    },
+    {
+      "concurrency": 10,
+      "mode": "reconnect",
+      "scenario": "agent",
+      "runs": 1,
+      "routes": {
+        "agent": 1
+      },
+      "tools": 1,
+      "complete": 10,
+      "connections": 10,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 10,
+        "p50_ms": 190.91229990590364,
+        "p95_ms": 210.35219996701926
+      },
+      "event_since_subscribe": {
+        "n": 150,
+        "p50_ms": 4714.623400010169,
+        "p95_ms": 9401.855899952352
+      },
+      "reconnect": {
+        "n": 10,
+        "p50_ms": 105.42809998150915,
+        "p95_ms": 119.23750001005828
+      }
+    },
+    {
+      "concurrency": 25,
+      "mode": "reconnect",
+      "scenario": "agent",
+      "runs": 1,
+      "routes": {
+        "agent": 1
+      },
+      "tools": 1,
+      "complete": 25,
+      "connections": 25,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 25,
+        "p50_ms": 256.31570001132786,
+        "p95_ms": 289.29919993970543
+      },
+      "event_since_subscribe": {
+        "n": 375,
+        "p50_ms": 4887.566899997182,
+        "p95_ms": 9510.941499960609
+      },
+      "reconnect": {
+        "n": 25,
+        "p50_ms": 214.9696999695152,
+        "p95_ms": 239.6739999530837
+      }
+    },
+    {
+      "concurrency": 50,
+      "mode": "reconnect",
+      "scenario": "agent",
+      "runs": 1,
+      "routes": {
+        "agent": 1
+      },
+      "tools": 1,
+      "complete": 50,
+      "connections": 50,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 50,
+        "p50_ms": 526.5893000178039,
+        "p95_ms": 629.6177000040188
+      },
+      "event_since_subscribe": {
+        "n": 750,
+        "p50_ms": 5032.436400069855,
+        "p95_ms": 9582.283800002187
+      },
+      "reconnect": {
+        "n": 50,
+        "p50_ms": 261.5186999319121,
+        "p95_ms": 512.239099945873
+      }
+    },
+    {
+      "concurrency": 1,
+      "mode": "same",
+      "scenario": "agent",
+      "runs": 1,
+      "routes": {
+        "agent": 1
+      },
+      "tools": 1,
+      "complete": 1,
+      "connections": 1,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 1,
+        "p50_ms": 631.0239000013098,
+        "p95_ms": 631.0239000013098
+      },
+      "event_since_subscribe": {
+        "n": 15,
+        "p50_ms": 6307.923600077629,
+        "p95_ms": 11409.116800059564
+      },
+      "reconnect": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null
+      }
+    },
+    {
+      "concurrency": 10,
+      "mode": "same",
+      "scenario": "agent",
+      "runs": 1,
+      "routes": {
+        "agent": 1
+      },
+      "tools": 1,
+      "complete": 10,
+      "connections": 10,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 10,
+        "p50_ms": 331.52129990048707,
+        "p95_ms": 346.5854999376461
+      },
+      "event_since_subscribe": {
+        "n": 150,
+        "p50_ms": 4974.853199906647,
+        "p95_ms": 9739.07330003567
+      },
+      "reconnect": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null
+      }
+    },
+    {
+      "concurrency": 25,
+      "mode": "same",
+      "scenario": "agent",
+      "runs": 1,
+      "routes": {
+        "agent": 1
+      },
+      "tools": 1,
+      "complete": 25,
+      "connections": 25,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 25,
+        "p50_ms": 217.21650008112192,
+        "p95_ms": 237.825799966231
+      },
+      "event_since_subscribe": {
+        "n": 375,
+        "p50_ms": 4851.155500044115,
+        "p95_ms": 9552.676699939184
+      },
+      "reconnect": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null
+      }
+    },
+    {
+      "concurrency": 50,
+      "mode": "same",
+      "scenario": "agent",
+      "runs": 1,
+      "routes": {
+        "agent": 1
+      },
+      "tools": 1,
+      "complete": 50,
+      "connections": 50,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 50,
+        "p50_ms": 451.80200005415827,
+        "p95_ms": 1406.5597999142483
+      },
+      "event_since_subscribe": {
+        "n": 750,
+        "p50_ms": 5141.7059999657795,
+        "p95_ms": 9933.465600013733
+      },
+      "reconnect": {
+        "n": 0,
+        "p50_ms": null,
+        "p95_ms": null
+      }
+    }
+  ],
+  "resources": {
+    "worker": {
+      "samples": 1408,
+      "peak_cpu_percent": 234.06,
+      "peak_memory_percent": 25.93
+    },
+    "backend": {
+      "samples": 1413,
+      "peak_cpu_percent": 429.96,
+      "peak_memory_percent": 50.89
+    },
+    "mock": {
+      "samples": 1413,
+      "peak_cpu_percent": 232.76,
+      "peak_memory_percent": 28.29
+    },
+    "ingress": {
+      "samples": 1413,
+      "peak_cpu_percent": 38.94,
+      "peak_memory_percent": 25.63
+    },
+    "postgres": {
+      "samples": 1413,
+      "peak_cpu_percent": 191.32,
+      "peak_memory_percent": 25.97
+    },
+    "redis": {
+      "samples": 1413,
+      "peak_cpu_percent": 224.98,
+      "peak_memory_percent": 7.62
+    }
+  },
+  "external_models": 0,
+  "smoke": [
+    {
+      "concurrency": 1,
+      "mode": "reconnect",
+      "scenario": "fast",
+      "runs": 1,
+      "routes": {
+        "fast": 1
+      },
+      "tools": 0,
+      "complete": 1,
+      "connections": 1,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 1,
+        "p50_ms": 399.94209993164986,
+        "p95_ms": 399.94209993164986
+      },
+      "event_since_subscribe": {
+        "n": 5,
+        "p50_ms": 1000.6680999649689,
+        "p95_ms": 3130.0574999768287
+      },
+      "reconnect": {
+        "n": 1,
+        "p50_ms": 599.6562999207526,
+        "p95_ms": 599.6562999207526
+      }
+    },
+    {
+      "concurrency": 1,
+      "mode": "reconnect",
+      "scenario": "agent",
+      "runs": 1,
+      "routes": {
+        "agent": 1
+      },
+      "tools": 1,
+      "complete": 1,
+      "connections": 1,
+      "gaps": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "out_of_order": 0,
+      "errors": {},
+      "first": {
+        "n": 1,
+        "p50_ms": 458.25839997269213,
+        "p95_ms": 458.25839997269213
+      },
+      "event_since_subscribe": {
+        "n": 15,
+        "p50_ms": 6010.487499996088,
+        "p95_ms": 10848.14739995636
+      },
+      "reconnect": {
+        "n": 1,
+        "p50_ms": 312.08439997863024,
+        "p95_ms": 312.08439997863024
+      }
+    }
+  ],
+  "read_smoke": {
+    "concurrency": 1,
+    "mode": "read",
+    "warmup_seconds": 0,
+    "measured_seconds": 30,
+    "stopped": false,
+    "rps": 52.13333333333333,
+    "groups": {
+      "graph": {
+        "n": 312,
+        "p50_ms": 12.477400014176965,
+        "p95_ms": 16.886400058865547,
+        "statuses": {
+          "200": 312
+        }
+      },
+      "history": {
+        "n": 469,
+        "p50_ms": 10.813099914230406,
+        "p95_ms": 54.236400057561696,
+        "statuses": {
+          "200": 469
+        }
+      },
+      "projects": {
+        "n": 471,
+        "p50_ms": 10.670899995602667,
+        "p95_ms": 55.58050004765391,
+        "statuses": {
+          "200": 471
+        }
+      },
+      "task": {
+        "n": 312,
+        "p50_ms": 9.986800025217235,
+        "p95_ms": 54.58060000091791,
+        "statuses": {
+          "200": 312
+        }
+      }
+    },
+    "statuses": {
+      "200": 1564
+    }
+  },
+  "single_user": {
+    "statuses": {
+      "202": 4,
+      "429": 2
+    },
+    "codes": {
+      "null": 2
+    },
+    "terminal": {
+      "completed": 4
+    }
+  },
+  "capacity_confirmation": [
+    {
+      "worker": 1,
+      "scenario": "fast",
+      "confirmed_factor": 0.5,
+      "investigated": [
+        {
+          "factor": 1.0,
+          "passes": 2
+        },
+        {
+          "factor": 0.8,
+          "passes": 2
+        },
+        {
+          "factor": 0.5,
+          "passes": 3
+        }
+      ],
+      "target_rps": 0.2027898986001191
+    },
+    {
+      "worker": 1,
+      "scenario": "agent",
+      "confirmed_factor": null,
+      "investigated": [
+        {
+          "factor": 0.8,
+          "passes": 2
+        },
+        {
+          "factor": 0.5,
+          "passes": 2
+        }
+      ]
+    },
+    {
+      "worker": 1,
+      "scenario": "mixed",
+      "confirmed_factor": 1.2,
+      "investigated": [
+        {
+          "factor": 1.2,
+          "passes": 3
+        }
+      ],
+      "target_rps": 0.17438809375707495
+    },
+    {
+      "worker": 2,
+      "scenario": "fast",
+      "confirmed_factor": 1.0,
+      "investigated": [
+        {
+          "factor": 1.0,
+          "passes": 3
+        }
+      ],
+      "target_rps": 0.7392738547959523
+    },
+    {
+      "worker": 2,
+      "scenario": "agent",
+      "confirmed_factor": 0.8,
+      "investigated": [
+        {
+          "factor": 0.8,
+          "passes": 3
+        }
+      ],
+      "target_rps": 0.17368721263383505
+    },
+    {
+      "worker": 2,
+      "scenario": "mixed",
+      "confirmed_factor": 1.0,
+      "investigated": [
+        {
+          "factor": 1.0,
+          "passes": 3
+        }
+      ],
+      "target_rps": 0.4117651548770006
+    },
+    {
+      "worker": 4,
+      "scenario": "fast",
+      "confirmed_factor": null,
+      "investigated": [
+        {
+          "factor": 1.0,
+          "passes": 1
+        },
+        {
+          "factor": 0.8,
+          "passes": 1
+        },
+        {
+          "factor": 0.5,
+          "passes": 1
+        }
+      ]
+    },
+    {
+      "worker": 4,
+      "scenario": "agent",
+      "confirmed_factor": null,
+      "investigated": [
+        {
+          "factor": 1.0,
+          "passes": 1
+        },
+        {
+          "factor": 0.8,
+          "passes": 2
+        }
+      ]
+    },
+    {
+      "worker": 4,
+      "scenario": "mixed",
+      "confirmed_factor": null,
+      "investigated": []
+    }
+  ],
+  "final_active_tasks": 0,
+  "local_model_fixture": {
+    "total": 3231,
+    "by_stage": {
+      "direct": 1938,
+      "plan": 431,
+      "tool_choice": 431,
+      "finish": 431
+    },
+    "by_delay_seconds": {
+      "2": 3217,
+      "5": 14
+    }
+  },
+  "b14": {
+    "completed_index_tasks": 27,
+    "phases": [
+      {
+        "concurrency": 1,
+        "observed_http_requests": 20.0,
+        "requests_per_second": 23.23878748808208,
+        "accepted_tasks": 1
+      },
+      {
+        "concurrency": 4,
+        "observed_http_requests": 20.0,
+        "requests_per_second": 37.081184244794265,
+        "accepted_tasks": 1
+      }
+    ]
+  }
+}
