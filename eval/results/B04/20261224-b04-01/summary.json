@@ -1,0 +1,286 @@
+{
+  "run": "20261224-b04-01",
+  "reference": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "external_llm_calls": 0,
+  "external_embedding_calls": 0,
+  "limits": {
+    "lease_seconds": 12,
+    "heartbeat_seconds": 2,
+    "project_lock_seconds": 5,
+    "scanner_interval_seconds": 2,
+    "redis_visibility_seconds": 30,
+    "model_fault_timeout_seconds": 2,
+    "model_read_timeout_seconds": 15,
+    "queued_grace_seconds": 2,
+    "queued_backoff_max_seconds": 4,
+    "observation_seconds": 45
+  },
+  "fixture": {
+    "worker_concurrency": 4,
+    "active_task_quota": 4,
+    "agent_rate": 500
+  },
+  "races": {
+    "smoke": {
+      "quota": {
+        "rounds": 3,
+        "rounds_meeting_all_checks": 3,
+        "failed_checks": {},
+        "planned": 3,
+        "responses": {
+          "429": 138,
+          "202": 12
+        },
+        "peak_committed_active": 4,
+        "drain": {
+          "submitted": 12,
+          "terminal": {
+            "completed": 3,
+            "failed": 9
+          },
+          "active_after": 0,
+          "error_codes": {
+            "project_busy": 9
+          }
+        }
+      },
+      "idempotency": {
+        "rounds": 3,
+        "rounds_meeting_all_checks": 3,
+        "failed_checks": {},
+        "planned": 3,
+        "responses": {
+          "202": 60
+        },
+        "changed_payload_statuses": {
+          "409": 3
+        },
+        "second_owner_statuses": {
+          "202": 3
+        }
+      },
+      "version": {
+        "rounds": 3,
+        "rounds_meeting_all_checks": 3,
+        "failed_checks": {},
+        "planned": 3,
+        "cross_owner_requests": 12,
+        "cross_owner_statuses": {
+          "404": 12
+        },
+        "archive_analysis_and_reindex_statuses": {
+          "200/202/202": 1,
+          "200/202/409": 1,
+          "200/409/409": 1
+        }
+      }
+    },
+    "formal": {
+      "quota": {
+        "rounds": 100,
+        "rounds_meeting_all_checks": 100,
+        "failed_checks": {},
+        "planned": 100,
+        "responses": {
+          "429": 4600,
+          "202": 400
+        },
+        "peak_committed_active": 4,
+        "drain": {
+          "submitted": 400,
+          "terminal": {
+            "failed": 300,
+            "completed": 100
+          },
+          "active_after": 0,
+          "error_codes": {
+            "project_busy": 300
+          }
+        }
+      },
+      "idempotency": {
+        "rounds": 100,
+        "rounds_meeting_all_checks": 100,
+        "failed_checks": {},
+        "planned": 100,
+        "responses": {
+          "202": 2000
+        },
+        "changed_payload_statuses": {
+          "409": 100
+        },
+        "second_owner_statuses": {
+          "202": 100
+        }
+      },
+      "version": {
+        "rounds": 100,
+        "rounds_meeting_all_checks": 100,
+        "failed_checks": {},
+        "planned": 100,
+        "cross_owner_requests": 400,
+        "cross_owner_statuses": {
+          "404": 400
+        },
+        "archive_analysis_and_reindex_statuses": {
+          "200/202/202": 8,
+          "200/202/409": 3,
+          "200/409/202": 14,
+          "200/409/409": 75
+        }
+      }
+    }
+  },
+  "faults": {
+    "after-claim": {
+      "rounds": 5,
+      "rounds_meeting_all_checks": 5,
+      "failed_checks": {},
+      "planned": 5,
+      "terminal": {
+        "completed": 5
+      },
+      "error_codes": {},
+      "attempts": {
+        "2": 5
+      },
+      "minimum_seconds": 15.741214647016022,
+      "median_seconds": 15.89277523799683,
+      "maximum_seconds": 17.307369482994545
+    },
+    "during-model": {
+      "rounds": 5,
+      "rounds_meeting_all_checks": 5,
+      "failed_checks": {},
+      "planned": 5,
+      "terminal": {
+        "failed": 5
+      },
+      "error_codes": {
+        "worker_lost_after_agent_core": 5
+      },
+      "attempts": {
+        "1": 5
+      },
+      "minimum_seconds": 13.856410661013797,
+      "median_seconds": 14.023505466000643,
+      "maximum_seconds": 15.044400321989087
+    },
+    "before-write": {
+      "rounds": 5,
+      "rounds_meeting_all_checks": 5,
+      "failed_checks": {},
+      "planned": 5,
+      "terminal": {
+        "failed": 5
+      },
+      "error_codes": {
+        "worker_lost_after_agent_core": 5
+      },
+      "attempts": {
+        "1": 5
+      },
+      "minimum_seconds": 13.895528238994302,
+      "median_seconds": 14.022317006980302,
+      "maximum_seconds": 14.056191646988736
+    },
+    "publish-down": {
+      "rounds": 5,
+      "rounds_meeting_all_checks": 5,
+      "failed_checks": {},
+      "planned": 5,
+      "terminal": {
+        "completed": 5
+      },
+      "error_codes": {},
+      "attempts": {
+        "1": 5
+      },
+      "minimum_seconds": 5.670807193993824,
+      "median_seconds": 5.911585613997886,
+      "maximum_seconds": 6.928349046007497,
+      "publication_attempts": {
+        "2": 5
+      }
+    },
+    "stream-down": {
+      "rounds": 5,
+      "rounds_meeting_all_checks": 5,
+      "failed_checks": {},
+      "planned": 5,
+      "terminal": {
+        "completed": 5
+      },
+      "error_codes": {},
+      "attempts": {
+        "1": 5
+      },
+      "minimum_seconds": 0.6904806739767082,
+      "median_seconds": 0.847699574980652,
+      "maximum_seconds": 1.6846446490089875,
+      "live_gaps": 5,
+      "terminal_replay_gaps": 0
+    },
+    "model-timeout": {
+      "rounds": 5,
+      "rounds_meeting_all_checks": 5,
+      "failed_checks": {},
+      "planned": 5,
+      "terminal": {
+        "failed": 5
+      },
+      "error_codes": {
+        "model_timeout": 5
+      },
+      "attempts": {
+        "1": 5
+      },
+      "minimum_seconds": 3.0138208940043114,
+      "median_seconds": 3.1265539420128334,
+      "maximum_seconds": 3.3933661010232754,
+      "healthy_control_terminal": {
+        "completed": 5
+      }
+    },
+    "model-invalid": {
+      "rounds": 5,
+      "rounds_meeting_all_checks": 5,
+      "failed_checks": {},
+      "planned": 5,
+      "terminal": {
+        "failed": 5
+      },
+      "error_codes": {
+        "model_failed": 5
+      },
+      "attempts": {
+        "1": 5
+      },
+      "minimum_seconds": 1.2294073129887693,
+      "median_seconds": 1.3544178740121424,
+      "maximum_seconds": 1.8930929600028321,
+      "healthy_control_terminal": {
+        "completed": 5
+      }
+    }
+  },
+  "final_state": {
+    "active_runs": 0,
+    "terminal_task_leases": 0,
+    "run_task_mismatches": 0,
+    "duplicate_run_tasks": 0,
+    "duplicate_trace_sequences": 0,
+    "duplicate_terminal_events": 0,
+    "duplicate_project_snapshots": 0,
+    "active_tasks": 0,
+    "task_statuses": {
+      "completed": 672,
+      "failed": 341
+    },
+    "broker": {
+      "queued": 0,
+      "unacknowledged": 0,
+      "unacknowledged_index": 0
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "run": "20261224-b04-01",
+  "reference": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "workspace_head": "59e699b",
+  "environment": {
+    "platform": "Docker Desktop on Windows",
+    "backend_image": "pycode-backend:local",
+    "postgres_image": "postgres:16-alpine",
+    "redis_image": "redis:7-alpine",
+    "formal_client": "Dedicated client container on the Compose internal network",
+    "worker_pool": "prefork",
+    "worker_concurrency": 4,
+    "active_task_quota": 4,
+    "agent_request_rate_limit": 500,
+    "retrieval": "keyword",
+    "embedding_enabled": false,
+    "generation": "Local HTTP fixture",
+    "external_llm_calls": 0,
+    "external_embedding_calls": 0
+  },
+  "source_fixture": {
+    "revision_one": "ca488cec75c4d89a87445c7255df0f53324fe373",
+    "revision_two": "d46ff840fc2350fbefa96859289821ebe38314d4"
+  },
+  "limits_seconds": {
+    "worker_lease": 12,
+    "worker_heartbeat": 2,
+    "project_lock": 5,
+    "scanner_interval": 2,
+    "redis_visibility": 30,
+    "normal_model_read_timeout": 15,
+    "fault_model_read_timeout": 2,
+    "queued_publication_grace": 2,
+    "queued_publication_backoff_maximum": 4,
+    "fault_observation": 45
+  },
+  "planned_rounds": {
+    "smoke_per_race": 3,
+    "formal_per_race": 100,
+    "per_fault": 5
+  }
+}

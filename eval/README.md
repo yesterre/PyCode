@@ -7,7 +7,7 @@
 | B01 环境与数据 | [本轮报告](results/B01/20261223-offline-05/README.md) · [首次离线核验](results/B01/20261223-offline-03/README.md) | 四库静态兼容性通过，模拟链路有降级，标注待复核，真实向量未测 |
 | B02 索引、图谱、RAG | [静态基线](results/B02/20261223-static-01/README.md) · [四库检索](results/B02/20261224-retrieval-01/README.md) · [Flask 单库](results/B02/20261224-flask-4b-01/README.md) | 四库 A/C 各 32 题，Flask A–E 各 8 题，其他库的真实向量组待测 |
 | B03 API、Worker、SSE | [本机隔离压测](results/B03/20261224-b03-01/README.md) | 五档读接口、登录、SSE 及三轮容量确认完成，真实模型请求 0 |
-| B04 一致性与恢复 | results/B04/ | 待测 |
+| B04 一致性与恢复 | [并发与故障报告](results/B04/20261224-b04-01/README.md) | 三项竞态各 100 轮、七类故障各 5 轮，遗留活动任务 0，真实模型请求 0 |
 | B05 真实问答及路由 | results/B05/ | 待测 |
 
 [完整计划](protocol/PyCode_综合量化评测与性能压测计划.md) · [固定抽样](protocol/PyCode_SWE-QA_抽样清单_v1.json) · [执行约定](RUNBOOK.md)
