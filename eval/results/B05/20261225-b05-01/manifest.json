@@ -1,0 +1,30 @@
+{
+  "run": "20261225-b05-01",
+  "reference": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "workspace_head": "7ad0e78",
+  "snapshot_run": "20261223-offline-05",
+  "execution_surface": "Common PyCode core engine and production preflight logic",
+  "retrieval": "keyword with static graph",
+  "embedding_enabled": false,
+  "shared_memory_enabled": false,
+  "target_repo_execution_enabled": false,
+  "model_provider": "Tencent Cloud TokenHub",
+  "requested_model": "hy3",
+  "reasoning_configuration": "Provider default, no reasoning parameter override",
+  "endpoint_protocol": "chat-completions",
+  "approved_scope": {
+    "live_smoke_tasks": 4,
+    "total_generation_requests": 24,
+    "generation_requests_per_task": 6,
+    "max_output_tokens_per_request": 2048,
+    "transport_retries": 0,
+    "task_replays": 0,
+    "formal_generation_approved": false
+  },
+  "formal_input_ids": {
+    "flask": [19, 2, 3, 10, 5, 25],
+    "pytest": [13, 20, 1, 7, 32, 45],
+    "sqlfluff": [41, 14, 11, 36, 31, 27],
+    "xarray": [10, 3, 1, 47, 38, 42]
+  }
+}

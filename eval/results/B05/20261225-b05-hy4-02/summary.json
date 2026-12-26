@@ -1,0 +1,2059 @@
+{
+  "manifest": {
+    "run": "20261225-b05-hy4-02",
+    "reference": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+    "model": "hy4",
+    "api_type": "chat",
+    "task_limits": {
+      "PYCODE_AGENT_MAX_RUNTIME_SECONDS": "900",
+      "PYCODE_AGENT_MAX_TURNS": "10",
+      "PYCODE_AGENT_MAX_MODEL_CALLS": "24",
+      "PYCODE_LLM_READ_TIMEOUT_SECONDS": "300"
+    },
+    "source_commits": {
+      "flask": "85c5d93cbd049c4bd0679c36fd1ddcae8c37b642",
+      "pytest": "5989efe3efec31a9d14f550d89903b6311dfc828",
+      "sqlfluff": "db9801b7eb7fd014e765117f63ee1b0675fa9f87",
+      "xarray": "40119bf35c53fc222934894d842cfc07b2e264bf",
+      "pycode": "7341abe7cba8d7a050cf44b7806dd45b96403e25"
+    },
+    "fixture_egress": "worker only",
+    "question_count": 24,
+    "supplemental_count": 8
+  },
+  "phases": {
+    "smoke": {
+      "planned": 4,
+      "tasks": 3,
+      "statuses": {
+        "failed": 2,
+        "answered": 1
+      },
+      "routes": {
+        "auto:agent->agent": 1,
+        "always-agent:agent->agent": 1,
+        "auto:fast->fast": 1
+      },
+      "strategy_metrics": {
+        "auto": {
+          "requests": 3,
+          "usage_known": 3,
+          "input_tokens": 19326,
+          "output_tokens": 24301,
+          "cached_input_tokens": 0,
+          "cache_usage_known": 3,
+          "median_elapsed_seconds": 385.0568
+        },
+        "always-agent": {
+          "requests": 1,
+          "usage_known": 1,
+          "input_tokens": 3643,
+          "output_tokens": 4422,
+          "cached_input_tokens": 0,
+          "cache_usage_known": 1,
+          "median_elapsed_seconds": 157.0465
+        }
+      },
+      "rows": [
+        {
+          "case": "flask-08",
+          "repo": "pallets/flask",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 496.1799,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 2,
+          "usage_known": 2,
+          "provider_profiles": [
+            "default"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 2,
+          "input_tokens": 10214,
+          "output_tokens": 15512
+        },
+        {
+          "case": "pycode-fast-file",
+          "repo": "pycode",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 157.0465,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "no_progress",
+          "preflight_reasons": [],
+          "requests": 1,
+          "usage_known": 1,
+          "provider_profiles": [
+            "default"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 1,
+          "input_tokens": 3643,
+          "output_tokens": 4422
+        },
+        {
+          "case": "pycode-fast-file",
+          "repo": "pycode",
+          "strategy": "auto",
+          "initial": "fast",
+          "final": "fast",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 273.9337,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 1,
+          "usage_known": 1,
+          "provider_profiles": [
+            "default"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 1,
+          "input_tokens": 9112,
+          "output_tokens": 8789
+        }
+      ]
+    },
+    "smoke-main": {
+      "planned": 4,
+      "tasks": 4,
+      "statuses": {
+        "answered": 4
+      },
+      "routes": {
+        "always-agent:agent->agent": 2,
+        "auto:agent->agent": 1,
+        "auto:fast->fast": 1
+      },
+      "strategy_metrics": {
+        "always-agent": {
+          "requests": 18,
+          "usage_known": 18,
+          "input_tokens": 427170,
+          "output_tokens": 5362,
+          "cached_input_tokens": 4352,
+          "cache_usage_known": 18,
+          "median_elapsed_seconds": 134.1711
+        },
+        "auto": {
+          "requests": 10,
+          "usage_known": 10,
+          "input_tokens": 257595,
+          "output_tokens": 7739,
+          "cached_input_tokens": 768,
+          "cache_usage_known": 10,
+          "median_elapsed_seconds": 133.5194
+        }
+      },
+      "rows": [
+        {
+          "case": "flask-08",
+          "repo": "pallets/flask",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 124.9576,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4352,
+          "cache_usage_known": 10,
+          "input_tokens": 273514,
+          "output_tokens": 2478
+        },
+        {
+          "case": "flask-08",
+          "repo": "pallets/flask",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 113.3857,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 9,
+          "usage_known": 9,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 768,
+          "cache_usage_known": 9,
+          "input_tokens": 248480,
+          "output_tokens": 2125
+        },
+        {
+          "case": "pycode-fast-file",
+          "repo": "pycode",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 143.3846,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 8,
+          "usage_known": 8,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 8,
+          "input_tokens": 153656,
+          "output_tokens": 2884
+        },
+        {
+          "case": "pycode-fast-file",
+          "repo": "pycode",
+          "strategy": "auto",
+          "initial": "fast",
+          "final": "fast",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 153.653,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 1,
+          "usage_known": 1,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 1,
+          "input_tokens": 9115,
+          "output_tokens": 5614
+        }
+      ]
+    },
+    "supplement": {
+      "planned": 16,
+      "tasks": 16,
+      "statuses": {
+        "answered": 13,
+        "failed": 3
+      },
+      "routes": {
+        "always-agent:agent->agent": 8,
+        "auto:fast->fast": 6,
+        "auto:fast->agent": 2
+      },
+      "strategy_metrics": {
+        "always-agent": {
+          "requests": 33,
+          "usage_known": 33,
+          "input_tokens": 235390,
+          "output_tokens": 10276,
+          "cached_input_tokens": 3456,
+          "cache_usage_known": 33,
+          "median_elapsed_seconds": 66.233
+        },
+        "auto": {
+          "requests": 17,
+          "usage_known": 17,
+          "input_tokens": 169111,
+          "output_tokens": 6053,
+          "cached_input_tokens": 1216,
+          "cache_usage_known": 17,
+          "median_elapsed_seconds": 33.3363
+        }
+      },
+      "rows": [
+        {
+          "case": "fast-constants",
+          "repo": "pycode",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 48.1971,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 3,
+          "usage_known": 3,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 576,
+          "cache_usage_known": 3,
+          "input_tokens": 14218,
+          "output_tokens": 633
+        },
+        {
+          "case": "fast-constants",
+          "repo": "pycode",
+          "strategy": "auto",
+          "initial": "fast",
+          "final": "fast",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 30.2635,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 1,
+          "usage_known": 1,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 1,
+          "input_tokens": 1069,
+          "output_tokens": 283
+        },
+        {
+          "case": "fast-flask-context",
+          "repo": "flask",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 96.8857,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 6,
+          "usage_known": 6,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 448,
+          "cache_usage_known": 6,
+          "input_tokens": 43901,
+          "output_tokens": 2741
+        },
+        {
+          "case": "fast-flask-context",
+          "repo": "flask",
+          "strategy": "auto",
+          "initial": "fast",
+          "final": "fast",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 18.2751,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 1,
+          "usage_known": 1,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 1,
+          "input_tokens": 2899,
+          "output_tokens": 390
+        },
+        {
+          "case": "fast-flask-main",
+          "repo": "flask",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 39.487,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 4,
+          "usage_known": 4,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 576,
+          "cache_usage_known": 4,
+          "input_tokens": 24345,
+          "output_tokens": 779
+        },
+        {
+          "case": "fast-flask-main",
+          "repo": "flask",
+          "strategy": "auto",
+          "initial": "fast",
+          "final": "fast",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 16.9728,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 1,
+          "usage_known": 1,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 1,
+          "input_tokens": 561,
+          "output_tokens": 317
+        },
+        {
+          "case": "fast-flask-typing",
+          "repo": "flask",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 33.1795,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 3,
+          "usage_known": 3,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 3,
+          "input_tokens": 14763,
+          "output_tokens": 535
+        },
+        {
+          "case": "fast-flask-typing",
+          "repo": "flask",
+          "strategy": "auto",
+          "initial": "fast",
+          "final": "fast",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 15.1443,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 1,
+          "usage_known": 1,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 1,
+          "input_tokens": 1963,
+          "output_tokens": 203
+        },
+        {
+          "case": "fast-parse",
+          "repo": "pycode",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 63.2266,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 3,
+          "usage_known": 3,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 256,
+          "cache_usage_known": 3,
+          "input_tokens": 27468,
+          "output_tokens": 1359
+        },
+        {
+          "case": "fast-parse",
+          "repo": "pycode",
+          "strategy": "auto",
+          "initial": "fast",
+          "final": "fast",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 60.2231,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 1,
+          "usage_known": 1,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 1,
+          "input_tokens": 9127,
+          "output_tokens": 1651
+        },
+        {
+          "case": "fast-scan",
+          "repo": "pycode",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 85.7547,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 4,
+          "usage_known": 4,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 320,
+          "cache_usage_known": 4,
+          "input_tokens": 23287,
+          "output_tokens": 1280
+        },
+        {
+          "case": "fast-scan",
+          "repo": "pycode",
+          "strategy": "auto",
+          "initial": "fast",
+          "final": "fast",
+          "status": "answered",
+          "expected": "fast",
+          "elapsed_seconds": 36.4092,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 1,
+          "usage_known": 1,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 0,
+          "cache_usage_known": 1,
+          "input_tokens": 2049,
+          "output_tokens": 489
+        },
+        {
+          "case": "upgrade-entry",
+          "repo": "pycode",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": "upgrade",
+          "elapsed_seconds": 99.325,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 4,
+          "usage_known": 4,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 128,
+          "cache_usage_known": 4,
+          "input_tokens": 51390,
+          "output_tokens": 1963
+        },
+        {
+          "case": "upgrade-entry",
+          "repo": "pycode",
+          "strategy": "auto",
+          "initial": "fast",
+          "final": "agent",
+          "status": "failed",
+          "expected": "upgrade",
+          "elapsed_seconds": 99.3405,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [
+            "budget_limited"
+          ],
+          "requests": 4,
+          "usage_known": 4,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 320,
+          "cache_usage_known": 4,
+          "input_tokens": 97658,
+          "output_tokens": 1155
+        },
+        {
+          "case": "upgrade-missing",
+          "repo": "pycode",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": "upgrade",
+          "elapsed_seconds": 69.2394,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "no_progress",
+          "preflight_reasons": [],
+          "requests": 6,
+          "usage_known": 6,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1152,
+          "cache_usage_known": 6,
+          "input_tokens": 36018,
+          "output_tokens": 986
+        },
+        {
+          "case": "upgrade-missing",
+          "repo": "pycode",
+          "strategy": "auto",
+          "initial": "fast",
+          "final": "agent",
+          "status": "failed",
+          "expected": "upgrade",
+          "elapsed_seconds": 85.8038,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "required_tool_failed",
+          "preflight_reasons": [
+            "evidence_empty",
+            "relations_unconfirmed"
+          ],
+          "requests": 7,
+          "usage_known": 7,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 896,
+          "cache_usage_known": 7,
+          "input_tokens": 53785,
+          "output_tokens": 1565
+        }
+      ]
+    },
+    "batch1": {
+      "planned": 24,
+      "tasks": 24,
+      "statuses": {
+        "answered": 9,
+        "failed": 15
+      },
+      "routes": {
+        "always-agent:agent->agent": 12,
+        "auto:agent->agent": 12
+      },
+      "strategy_metrics": {
+        "always-agent": {
+          "requests": 100,
+          "usage_known": 100,
+          "input_tokens": 1915903,
+          "output_tokens": 24996,
+          "cached_input_tokens": 46080,
+          "cache_usage_known": 100,
+          "median_elapsed_seconds": 109.8181
+        },
+        "auto": {
+          "requests": 103,
+          "usage_known": 103,
+          "input_tokens": 2116868,
+          "output_tokens": 29721,
+          "cached_input_tokens": 29504,
+          "cache_usage_known": 103,
+          "median_elapsed_seconds": 131.7718
+        }
+      },
+      "rows": [
+        {
+          "case": "flask-02",
+          "repo": "pallets/flask",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 67.8463,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 6,
+          "usage_known": 6,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 832,
+          "cache_usage_known": 6,
+          "input_tokens": 108249,
+          "output_tokens": 1455
+        },
+        {
+          "case": "flask-02",
+          "repo": "pallets/flask",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 73.7035,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 7,
+          "usage_known": 7,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4864,
+          "cache_usage_known": 7,
+          "input_tokens": 135450,
+          "output_tokens": 1610
+        },
+        {
+          "case": "flask-03",
+          "repo": "pallets/flask",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 106.7751,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 9,
+          "usage_known": 9,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5120,
+          "cache_usage_known": 9,
+          "input_tokens": 170303,
+          "output_tokens": 2544
+        },
+        {
+          "case": "flask-03",
+          "repo": "pallets/flask",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 99.2112,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 8,
+          "usage_known": 8,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1152,
+          "cache_usage_known": 8,
+          "input_tokens": 184057,
+          "output_tokens": 2572
+        },
+        {
+          "case": "flask-19",
+          "repo": "pallets/flask",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 88.8027,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5248,
+          "cache_usage_known": 10,
+          "input_tokens": 188719,
+          "output_tokens": 1450
+        },
+        {
+          "case": "flask-19",
+          "repo": "pallets/flask",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 125.2652,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 9,
+          "usage_known": 9,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1152,
+          "cache_usage_known": 9,
+          "input_tokens": 171967,
+          "output_tokens": 3147
+        },
+        {
+          "case": "pytest-01",
+          "repo": "pytest-dev/pytest",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 104.0634,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 7,
+          "usage_known": 7,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4736,
+          "cache_usage_known": 7,
+          "input_tokens": 135046,
+          "output_tokens": 1995
+        },
+        {
+          "case": "pytest-01",
+          "repo": "pytest-dev/pytest",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 133.8412,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 9,
+          "usage_known": 9,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1408,
+          "cache_usage_known": 9,
+          "input_tokens": 233608,
+          "output_tokens": 3115
+        },
+        {
+          "case": "pytest-13",
+          "repo": "pytest-dev/pytest",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 117.2447,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 8,
+          "usage_known": 8,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5312,
+          "cache_usage_known": 8,
+          "input_tokens": 213336,
+          "output_tokens": 2108
+        },
+        {
+          "case": "pytest-13",
+          "repo": "pytest-dev/pytest",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 129.7025,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 8,
+          "usage_known": 8,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1216,
+          "cache_usage_known": 8,
+          "input_tokens": 221802,
+          "output_tokens": 2310
+        },
+        {
+          "case": "pytest-20",
+          "repo": "pytest-dev/pytest",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 152.1382,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "required_tool_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1600,
+          "cache_usage_known": 10,
+          "input_tokens": 192424,
+          "output_tokens": 3292
+        },
+        {
+          "case": "pytest-20",
+          "repo": "pytest-dev/pytest",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 157.872,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "required_tool_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5568,
+          "cache_usage_known": 10,
+          "input_tokens": 227719,
+          "output_tokens": 3575
+        },
+        {
+          "case": "sqlfluff-11",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 112.8229,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5376,
+          "cache_usage_known": 10,
+          "input_tokens": 159750,
+          "output_tokens": 1512
+        },
+        {
+          "case": "sqlfluff-11",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 115.7733,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1728,
+          "cache_usage_known": 10,
+          "input_tokens": 161881,
+          "output_tokens": 1332
+        },
+        {
+          "case": "sqlfluff-14",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 89.0081,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 5,
+          "usage_known": 5,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 576,
+          "cache_usage_known": 5,
+          "input_tokens": 66403,
+          "output_tokens": 1080
+        },
+        {
+          "case": "sqlfluff-14",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 85.7832,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 4,
+          "usage_known": 4,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4096,
+          "cache_usage_known": 4,
+          "input_tokens": 41419,
+          "output_tokens": 621
+        },
+        {
+          "case": "sqlfluff-41",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 106.8133,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "required_tool_failed",
+          "preflight_reasons": [],
+          "requests": 7,
+          "usage_known": 7,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5248,
+          "cache_usage_known": 7,
+          "input_tokens": 120797,
+          "output_tokens": 1900
+        },
+        {
+          "case": "sqlfluff-41",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 141.7082,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1216,
+          "cache_usage_known": 10,
+          "input_tokens": 192947,
+          "output_tokens": 2152
+        },
+        {
+          "case": "xarray-01",
+          "repo": "pydata/xarray",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 118.8028,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "required_tool_failed",
+          "preflight_reasons": [],
+          "requests": 8,
+          "usage_known": 8,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5376,
+          "cache_usage_known": 8,
+          "input_tokens": 191897,
+          "output_tokens": 1788
+        },
+        {
+          "case": "xarray-01",
+          "repo": "pydata/xarray",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 178.8699,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 9,
+          "usage_known": 9,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 960,
+          "cache_usage_known": 9,
+          "input_tokens": 153289,
+          "output_tokens": 3661
+        },
+        {
+          "case": "xarray-03",
+          "repo": "pydata/xarray",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 179.0473,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "required_tool_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1472,
+          "cache_usage_known": 10,
+          "input_tokens": 198406,
+          "output_tokens": 3486
+        },
+        {
+          "case": "xarray-03",
+          "repo": "pydata/xarray",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 166.9094,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "required_tool_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5376,
+          "cache_usage_known": 10,
+          "input_tokens": 199088,
+          "output_tokens": 3199
+        },
+        {
+          "case": "xarray-10",
+          "repo": "pydata/xarray",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 148.903,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "required_tool_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5184,
+          "cache_usage_known": 10,
+          "input_tokens": 170573,
+          "output_tokens": 2386
+        },
+        {
+          "case": "xarray-10",
+          "repo": "pydata/xarray",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 171.6538,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "required_tool_failed",
+          "preflight_reasons": [],
+          "requests": 9,
+          "usage_known": 9,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 768,
+          "cache_usage_known": 9,
+          "input_tokens": 193641,
+          "output_tokens": 2427
+        }
+      ]
+    },
+    "batch2": {
+      "planned": 24,
+      "tasks": 24,
+      "statuses": {
+        "answered": 18,
+        "failed": 6
+      },
+      "routes": {
+        "always-agent:agent->agent": 12,
+        "auto:agent->agent": 12
+      },
+      "strategy_metrics": {
+        "always-agent": {
+          "requests": 92,
+          "usage_known": 91,
+          "input_tokens": 1983823,
+          "output_tokens": 23942,
+          "cached_input_tokens": 27968,
+          "cache_usage_known": 91,
+          "median_elapsed_seconds": 116.6296
+        },
+        "auto": {
+          "requests": 87,
+          "usage_known": 87,
+          "input_tokens": 1768370,
+          "output_tokens": 24556,
+          "cached_input_tokens": 49408,
+          "cache_usage_known": 87,
+          "median_elapsed_seconds": 100.0075
+        }
+      },
+      "rows": [
+        {
+          "case": "flask-05",
+          "repo": "pallets/flask",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 109.8746,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 9,
+          "usage_known": 9,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5376,
+          "cache_usage_known": 9,
+          "input_tokens": 233616,
+          "output_tokens": 2208
+        },
+        {
+          "case": "flask-05",
+          "repo": "pallets/flask",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 96.2642,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1600,
+          "cache_usage_known": 10,
+          "input_tokens": 298286,
+          "output_tokens": 1566
+        },
+        {
+          "case": "flask-10",
+          "repo": "pallets/flask",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 103.9704,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 9,
+          "usage_known": 9,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1216,
+          "cache_usage_known": 9,
+          "input_tokens": 218781,
+          "output_tokens": 1977
+        },
+        {
+          "case": "flask-10",
+          "repo": "pallets/flask",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 136.8083,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 8,
+          "usage_known": 8,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4480,
+          "cache_usage_known": 8,
+          "input_tokens": 190484,
+          "output_tokens": 3515
+        },
+        {
+          "case": "flask-25",
+          "repo": "pallets/flask",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 75.2243,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 6,
+          "usage_known": 6,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 896,
+          "cache_usage_known": 6,
+          "input_tokens": 117554,
+          "output_tokens": 1622
+        },
+        {
+          "case": "flask-25",
+          "repo": "pallets/flask",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 95.2846,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 7,
+          "usage_known": 7,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 7680,
+          "cache_usage_known": 7,
+          "input_tokens": 134429,
+          "output_tokens": 2149
+        },
+        {
+          "case": "pytest-07",
+          "repo": "pytest-dev/pytest",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 125.3226,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 7,
+          "usage_known": 7,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 832,
+          "cache_usage_known": 7,
+          "input_tokens": 177093,
+          "output_tokens": 3002
+        },
+        {
+          "case": "pytest-07",
+          "repo": "pytest-dev/pytest",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 150.2981,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 8,
+          "usage_known": 8,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4800,
+          "cache_usage_known": 8,
+          "input_tokens": 182223,
+          "output_tokens": 3400
+        },
+        {
+          "case": "pytest-32",
+          "repo": "pytest-dev/pytest",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 123.3846,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 8,
+          "usage_known": 8,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4544,
+          "cache_usage_known": 8,
+          "input_tokens": 162200,
+          "output_tokens": 2401
+        },
+        {
+          "case": "pytest-32",
+          "repo": "pytest-dev/pytest",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 75.2076,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 6,
+          "usage_known": 6,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 896,
+          "cache_usage_known": 6,
+          "input_tokens": 41018,
+          "output_tokens": 1447
+        },
+        {
+          "case": "pytest-45",
+          "repo": "pytest-dev/pytest",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 103.7375,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 6,
+          "usage_known": 6,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 640,
+          "cache_usage_known": 6,
+          "input_tokens": 103969,
+          "output_tokens": 1715
+        },
+        {
+          "case": "pytest-45",
+          "repo": "pytest-dev/pytest",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 66.1876,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 5,
+          "usage_known": 5,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 7168,
+          "cache_usage_known": 5,
+          "input_tokens": 72709,
+          "output_tokens": 1028
+        },
+        {
+          "case": "sqlfluff-27",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 124.8354,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 9,
+          "usage_known": 9,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1472,
+          "cache_usage_known": 9,
+          "input_tokens": 224623,
+          "output_tokens": 2025
+        },
+        {
+          "case": "sqlfluff-27",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 154.7869,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 7,
+          "usage_known": 7,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5888,
+          "cache_usage_known": 7,
+          "input_tokens": 134514,
+          "output_tokens": 2866
+        },
+        {
+          "case": "sqlfluff-31",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 97.7051,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 6,
+          "usage_known": 6,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4864,
+          "cache_usage_known": 6,
+          "input_tokens": 92682,
+          "output_tokens": 1474
+        },
+        {
+          "case": "sqlfluff-31",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 103.7508,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 6,
+          "usage_known": 6,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 896,
+          "cache_usage_known": 6,
+          "input_tokens": 141546,
+          "output_tokens": 1764
+        },
+        {
+          "case": "sqlfluff-36",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 85.0393,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 6,
+          "usage_known": 6,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 704,
+          "cache_usage_known": 6,
+          "input_tokens": 120834,
+          "output_tokens": 1101
+        },
+        {
+          "case": "sqlfluff-36",
+          "repo": "sqlfluff/sqlfluff",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 69.4112,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 5,
+          "usage_known": 5,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4480,
+          "cache_usage_known": 5,
+          "input_tokens": 93571,
+          "output_tokens": 763
+        },
+        {
+          "case": "xarray-38",
+          "repo": "pydata/xarray",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 144.2994,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 8,
+          "usage_known": 8,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4672,
+          "cache_usage_known": 8,
+          "input_tokens": 159572,
+          "output_tokens": 2021
+        },
+        {
+          "case": "xarray-38",
+          "repo": "pydata/xarray",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 147.405,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "tool",
+          "trace_failure_code": "required_tool_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1600,
+          "cache_usage_known": 10,
+          "input_tokens": 127287,
+          "output_tokens": 2032
+        },
+        {
+          "case": "xarray-42",
+          "repo": "pydata/xarray",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "answered",
+          "expected": null,
+          "elapsed_seconds": 151.8832,
+          "db_status": "completed",
+          "error": null,
+          "trace_failure_stage": null,
+          "trace_failure_code": null,
+          "preflight_reasons": [],
+          "requests": 8,
+          "usage_known": 8,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1280,
+          "cache_usage_known": 8,
+          "input_tokens": 148986,
+          "output_tokens": 2929
+        },
+        {
+          "case": "xarray-42",
+          "repo": "pydata/xarray",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 84.4577,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 5,
+          "usage_known": 5,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 4416,
+          "cache_usage_known": 5,
+          "input_tokens": 87121,
+          "output_tokens": 864
+        },
+        {
+          "case": "xarray-47",
+          "repo": "pydata/xarray",
+          "strategy": "always-agent",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 139.1761,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 9,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 1472,
+          "cache_usage_known": 9,
+          "input_tokens": 223913,
+          "output_tokens": 1467
+        },
+        {
+          "case": "xarray-47",
+          "repo": "pydata/xarray",
+          "strategy": "auto",
+          "initial": "agent",
+          "final": "agent",
+          "status": "failed",
+          "expected": null,
+          "elapsed_seconds": 181.8964,
+          "db_status": "failed",
+          "error": "agent_run_failed",
+          "trace_failure_stage": "agent_core",
+          "trace_failure_code": "agent_run_failed",
+          "preflight_reasons": [],
+          "requests": 10,
+          "usage_known": 10,
+          "provider_profiles": [
+            "no_think"
+          ],
+          "cached_input_tokens": 5504,
+          "cache_usage_known": 10,
+          "input_tokens": 265182,
+          "output_tokens": 3162
+        }
+      ]
+    }
+  },
+  "embedding_calls": 0,
+  "total_requests": 464,
+  "total_provider_responses": 464,
+  "requests_with_output_cap": 0,
+  "provider_models": {
+    "hy4": 463
+  },
+  "provider_http_statuses": {
+    "200": 463,
+    "503": 1
+  },
+  "database": {
+    "active_tasks": 0,
+    "active_runs": 0,
+    "question_tasks": 71,
+    "hy4_runs": 71,
+    "answered_runs": 45,
+    "task_run_mismatches": 0,
+    "orphan_runs": 0,
+    "ready_projects": 7
+  },
+  "quality": {
+    "notes": "Single source reviewer; answer-level evidence support",
+    "groups": {
+      "batch2/always-agent": {
+        "attempted": 12,
+        "reviewed_answers": 11,
+        "source_supported_answers": 10,
+        "fact_coverage_sum": 9.833333333333332,
+        "quality_success": 9,
+        "execution_failed": 1
+      },
+      "batch2/auto": {
+        "attempted": 12,
+        "execution_failed": 5,
+        "quality_success": 6,
+        "reviewed_answers": 7,
+        "source_supported_answers": 7,
+        "fact_coverage_sum": 6.5
+      },
+      "supplement/auto": {
+        "attempted": 8,
+        "reviewed_answers": 6,
+        "source_supported_answers": 6,
+        "fact_coverage_sum": 6.0,
+        "quality_success": 6,
+        "execution_failed": 2
+      },
+      "batch1/auto": {
+        "attempted": 12,
+        "reviewed_answers": 5,
+        "source_supported_answers": 5,
+        "fact_coverage_sum": 5.0,
+        "quality_success": 5,
+        "execution_failed": 7
+      },
+      "batch1/always-agent": {
+        "attempted": 12,
+        "reviewed_answers": 4,
+        "source_supported_answers": 4,
+        "fact_coverage_sum": 4.0,
+        "quality_success": 4,
+        "execution_failed": 8
+      },
+      "supplement/always-agent": {
+        "attempted": 8,
+        "reviewed_answers": 7,
+        "source_supported_answers": 6,
+        "fact_coverage_sum": 6.0,
+        "quality_success": 6,
+        "execution_failed": 1
+      }
+    },
+    "pairs": {
+      "batch2": {
+        "agent_only": 3,
+        "both_failed": 3,
+        "both_success": 6
+      },
+      "formal": {
+        "agent_only": 5,
+        "both_failed": 8,
+        "both_success": 8,
+        "auto_only": 3
+      },
+      "supplement": {
+        "both_success": 6,
+        "both_failed": 2
+      },
+      "batch1": {
+        "both_success": 2,
+        "both_failed": 5,
+        "agent_only": 2,
+        "auto_only": 3
+      }
+    },
+    "formal_quality_delta": {
+      "pairs": 24,
+      "auto_minus_agent": -0.08333333333333333,
+      "stratified_bootstrap_95": [
+        -0.2916666666666667,
+        0.16666666666666666
+      ],
+      "resamples": 2000
+    }
+  },
+  "formal_strategy_totals": {
+    "always-agent": {
+      "requests": 192,
+      "usage_known": 191,
+      "input_tokens": 3899726,
+      "output_tokens": 48938,
+      "cached_input_tokens": 74048,
+      "cache_usage_known": 191,
+      "returned_answers": 15,
+      "quality_success": 13,
+      "end_to_end_median_seconds": 111.349,
+      "by_repo": {
+        "pallets/flask": 5,
+        "pydata/xarray": 2,
+        "pytest-dev/pytest": 5,
+        "sqlfluff/sqlfluff": 3
+      },
+      "catalog_known_usage_cny": 23.857166,
+      "catalog_cost_partial": true,
+      "catalog_known_usage_cny_per_success": 1.835167
+    },
+    "auto": {
+      "requests": 190,
+      "usage_known": 190,
+      "input_tokens": 3885238,
+      "output_tokens": 54277,
+      "cached_input_tokens": 78912,
+      "cache_usage_known": 190,
+      "returned_answers": 12,
+      "quality_success": 11,
+      "end_to_end_median_seconds": 127.484,
+      "by_repo": {
+        "pallets/flask": 4,
+        "pydata/xarray": 1,
+        "pytest-dev/pytest": 4,
+        "sqlfluff/sqlfluff": 3
+      },
+      "catalog_known_usage_cny": 23.838616,
+      "catalog_cost_partial": false,
+      "catalog_known_usage_cny_per_success": 2.167147
+    }
+  },
+  "formal_failure_codes": {
+    "agent_run_failed": 12,
+    "required_tool_failed": 9
+  }
+}

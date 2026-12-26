@@ -1,0 +1,119 @@
+{
+  "reference": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "formal_questions": 24,
+  "smoke_tasks": 4,
+  "request_limit": 24,
+  "max_output_tokens": 2048,
+  "task_request_limit": 6,
+  "selection_sha256": "c368bbb9d76df30f5add3347be7a4bee37a580e6402e7c30daed727c6f94ac75",
+  "formal_rubrics_frozen": false,
+  "embedding_calls": 0,
+  "formal_offline_routes": {
+    "agent->agent": 24
+  },
+  "qt03_initial_routes": {
+    "development": {
+      "agent": 25,
+      "fast": 3
+    },
+    "validation": {
+      "agent": 11,
+      "fast": 1
+    }
+  },
+  "formal_tasks_executed": 0,
+  "offline_smoke_passed": 4,
+  "offline_transport_halts": {
+    "http_429": true,
+    "missing_usage": true
+  },
+  "live": {
+    "requests": 15,
+    "responses": 15,
+    "usage_known": 15,
+    "tasks": [
+      {
+        "case": "flask-08",
+        "strategy": "always-agent",
+        "status": "failed",
+        "stop_reason": "empty_answer",
+        "requests": 5,
+        "elapsed_seconds": 154.8879,
+        "route": "agent",
+        "metered_requests": 5,
+        "input_tokens": 24663,
+        "output_tokens": 10240,
+        "finish_reasons": {
+          "length": 5
+        }
+      },
+      {
+        "case": "flask-08",
+        "strategy": "auto",
+        "status": "failed",
+        "stop_reason": "budget_models",
+        "requests": 6,
+        "elapsed_seconds": 157.3276,
+        "route": "agent",
+        "metered_requests": 6,
+        "input_tokens": 37310,
+        "output_tokens": 10884,
+        "finish_reasons": {
+          "length": 3,
+          "stop": 3
+        }
+      },
+      {
+        "case": "pycode-fast-file",
+        "strategy": "always-agent",
+        "status": "failed",
+        "stop_reason": "required_tool_failed",
+        "requests": 3,
+        "elapsed_seconds": 74.5766,
+        "route": "agent",
+        "metered_requests": 3,
+        "input_tokens": 13811,
+        "output_tokens": 4468,
+        "finish_reasons": {
+          "stop": 2,
+          "length": 1
+        }
+      },
+      {
+        "case": "pycode-fast-file",
+        "strategy": "auto",
+        "status": "failed",
+        "stop_reason": "empty_answer",
+        "requests": 1,
+        "elapsed_seconds": 33.2514,
+        "route": "fast",
+        "metered_requests": 1,
+        "input_tokens": 9129,
+        "output_tokens": 2048,
+        "finish_reasons": {
+          "length": 1
+        }
+      }
+    ],
+    "http_statuses": {
+      "200": 15
+    },
+    "length_responses": 10,
+    "response_models": [
+      "hy3"
+    ],
+    "halts": {},
+    "known_usage": {
+      "input_tokens": 84913,
+      "output_tokens": 27640,
+      "cached_input_tokens": {
+        "tokens": 8896,
+        "with_field": 15
+      },
+      "reasoning_tokens": {
+        "tokens": 26786,
+        "with_field": 15
+      }
+    }
+  }
+}

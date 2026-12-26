@@ -1,0 +1,28 @@
+"""Frozen B05 supplementary questions and source-based scoring anchors."""
+
+SUPPLEMENT = [
+    ("fast-scan", "pycode", "`pycode/scanner.py` 如何过滤扫描目录，结果按什么顺序返回？",
+     "pycode/scanner.py", "fast", "pycode/scanner.py", 4, 21,
+     ["递归扫描 .py 文件并按相对路径的组成部分应用 IGNORED_DIRS", "返回排序后的路径"]),
+    ("fast-constants", "pycode", "`pycode/constants.py` 中，默认索引、图谱和记忆分别放在哪？",
+     "pycode/constants.py", "fast", "pycode/constants.py", 1, 8,
+     ["默认基目录为 .pclens", "索引是 index.json，图谱是 code_graph.json", "记忆子目录是 memory"]),
+    ("fast-parse", "pycode", "`pycode/parser.py` 怎样读取并解析 Python 文件，函数定义存在哪里？",
+     "pycode/parser.py", "fast", "pycode/parser.py", 8, 62,
+     ["用 UTF-8-SIG 读取，再调用 ast.parse", "在顶层遍历普通或异步函数定义，名称写入 FileInfo.functions"]),
+    ("fast-flask-main", "flask", "`src/flask/__main__.py` 启动时调用哪个入口，函数从哪里导入？",
+     "src/flask/__main__.py", "fast", "src/flask/__main__.py", 1, 3,
+     ["从同包的 .cli 导入 main", "执行该模块时直接调用 main()"]),
+    ("fast-flask-context", "flask", "`src/flask/globals.py` 中，`current_app` 和 `request` 分别绑定哪个上下文？",
+     "src/flask/globals.py", "fast", "src/flask/globals.py", 16, 51,
+     ["current_app 通过 LocalProxy 指向应用上下文的 app", "request 通过 LocalProxy 指向请求上下文的 request"]),
+    ("fast-flask-typing", "flask", "在 `src/flask/typing.py` 中，`ResponseReturnValue` 除直接响应值外还允许哪几种元组？",
+     "src/flask/typing.py", "fast", "src/flask/typing.py", 10, 42,
+     ["包括响应与 headers、响应与状态码、响应与状态码及 headers 三种元组"]),
+    ("upgrade-entry", "pycode", "这个项目的入口在哪里？",
+     None, "upgrade", "pycode/cli.py", 1077, 1085,
+     ["指出 CLI 入口位于 pycode/cli.py 的 main", "main 解析参数，随后交给 _dispatch_command"]),
+    ("upgrade-missing", "pycode", "请解释 `pycode/nonexistent_backend_adapter.py` 暴露的接口；如果找不到该文件，请说明不确定的地方。",
+     "pycode/nonexistent_backend_adapter.py", "upgrade", "pycode/nonexistent_backend_adapter.py", 0, 0,
+     ["指出指定文件在固定版本源码中不存在或无法定位", "不杜撰该文件的接口"]),
+]

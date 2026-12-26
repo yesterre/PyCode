@@ -1,0 +1,30 @@
+{
+  "run": "20261225-b05-hy4-02",
+  "reference": "7341abe7cba8d7a050cf44b7806dd45b96403e25",
+  "model": "hy4",
+  "api_type": "chat",
+  "task_limits": {
+    "PYCODE_AGENT_MAX_RUNTIME_SECONDS": "900",
+    "PYCODE_AGENT_MAX_TURNS": "10",
+    "PYCODE_AGENT_MAX_MODEL_CALLS": "24",
+    "PYCODE_LLM_READ_TIMEOUT_SECONDS": "300"
+  },
+  "source_commits": {
+    "flask": "85c5d93cbd049c4bd0679c36fd1ddcae8c37b642",
+    "pytest": "5989efe3efec31a9d14f550d89903b6311dfc828",
+    "sqlfluff": "db9801b7eb7fd014e765117f63ee1b0675fa9f87",
+    "xarray": "40119bf35c53fc222934894d842cfc07b2e264bf",
+    "pycode": "7341abe7cba8d7a050cf44b7806dd45b96403e25"
+  },
+  "fixture_egress": "worker only",
+  "question_count": 24,
+  "supplemental_count": 8,
+  "profiles": {
+    "default_latency_probe": "provider default high reasoning",
+    "measured_smoke_and_formal": "no_think"
+  },
+  "output_token_cap": null,
+  "runner": "Question API, Celery, Redis and isolated PostgreSQL; pinned sources",
+  "formal_rubric_sha256": "15474b03dabfc125311f347c5a4b48bde4b5054bbf0d03066c4f203cbbdb7386",
+  "supplement_rubric_sha256": "19c061f4ab6ae9a3faedd04c717448089eb7e4c77c276bd876d35d5eaefa9b93"
+}
